@@ -20,7 +20,7 @@ D. Updates to this Privacy Notice
 I. Overview
 Scope
 This notice applies when you use Uber’s apps or websites to request or receive products or services, including rides or deliveries.
-This notice describes how we collect and use your data if you request or receive products or services through Uber’s apps or websites, except when you use Uber Freight, TrendyolGo App/website or Careem Rides.
+This notice describes how we collect and use your data if you request or receive products or services through Uber’s apps or websites, except when you use Uber Freight, TrendyolGo App/website, Careem Rides or Blacklane App/website.
 This notice specifically applies if you:
 Request or receive mobility services, including rides, via your Uber account (a “Rider”).
 Request or receive food, packages or other products and services for delivery, pickup or return, including via Uber Courier, your Uber Eats or Postmates account, or through the guest checkout features that allow you to access delivery or pickup services without creating and/or signing into your account (an “Order Recipient”).

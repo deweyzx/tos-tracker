@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-01",
+  "changes": [
+    {
+      "company": "google",
+      "doc": "privacy",
+      "date": "2026-12-01",
+      "source": "daily",
+      "file": "policies/google/privacy.txt",
+      "changed_words": 84,
+      "hunks": [
+        {
+          "removed": [
+            "You can use our services in a variety of ways to manage your privacy. For example, you can sign up for a Google Account if you want to create and manage content like emails and photos, or see more relevant search results. And you can use many Google services when you’re signed out or without creating an account at all, like searching on Google or watching YouTube videos. You can also choose to browse the web in a private mode, like Chrome Incognito mode, which helps keep your browsing private from other people who use your device. And across our services, you can adjust your privacy settings (like history and personalization controls) to make choices about whether we save some types of data to your Google account and how we use it."
+          ],
+          "added": [
+            "You can use our services in a variety of ways to manage your privacy. For example, you can sign up for a Google Account if you want to create and manage content like emails and photos, or see more relevant search results. And you can use many Google services when you’re signed out or without creating an account at all, like searching on Google or watching YouTube videos. You can also choose to browse the web in a private mode, like Chrome Incognito mode, which helps keep your browsing private from other people who use your device. And across our services, you can adjust your privacy settings (like history and personalization settings) to make choices about whether we save some types of data to your Google Account and how we use it."
+          ],
+          "context_before": [
+            "Products that are integrated into third-party apps and sites, like ads, analytics, and embedded Google Maps"
+          ],
+          "context_after": [
+            "To help explain things as clearly as possible, we’ve added examples, explanatory videos, and definitions for key terms. And if you have any questions about this Privacy Policy, you can contact us."
+          ],
+          "changed_words": 4
+        },
+        {
+          "removed": [
+            "Activity on Google services, such as from your searches or places you label like home or work"
+          ],
+          "added": [
+            "Activity on Google services, such as from your searches",
+            "Places you label like home or work"
+          ],
+          "context_before": [
+            "IP address"
+          ],
+          "context_after": [
+            "Information about things near your device, such as Wi-Fi access points, cell towers, and Bluetooth-enabled devices"
+          ],
+          "changed_words": 3
+        },
+        {
+          "removed": [
+            "Across many of our services, you can adjust history and personalization controls to make choices about whether we save some types of data in your Google Account and how we use it to personalize your experience. For example, if you have YouTube History turned on, the videos you watch and the things you search for are saved in your account so you can get better recommendations and remember where you left off. Saving activity from services like Search, Maps, and Shopping to your Search Services History lets you do things like resume an AI Mode interaction where you left off or see past searches as Autocomplete suggestions. When Personalized Recommendations in Search services is on, these services can provide results, curated feeds, and AI responses that are personalized to you based on info in your Google Account, including Search Services History. And if you have Web & App Activity turned on, your activity from some other Google services are saved in your account so you can get more personalized experiences. Web & App Activity also has a subsetting that lets you control whether some information about your activity on other sites, apps, and devices that use Google services is saved with Web & App Activity in your Google Account and used to improve Google services."
+          ],
+          "added": [
+            "Across many of our services, you can adjust history and personalization controls to make choices about whether we save some types of data in your Google Account and how we use it to personalize your experience. For example, if you have YouTube History turned on, the videos you watch and the things you search for are saved in your account so you can get better recommendations and remember where you left off. Saving activity from services like Search, Maps, and Shopping to your Search Services History lets you do things like resume an AI Mode interaction where you left off or see past searches as Autocomplete suggestions. When Search Services Personalization is on, these services can provide results, curated feeds, and AI responses that are personalized to you based on info in your Google Account, including Search Services History. And if you have Web & App Activity turned on, your activity from some other Google services is saved in your account so you can get more personalized experiences. Web & App Activity also has a subsetting that lets you control whether some information about your activity on other sites, apps, and devices that use Google services, such as visits to websites that partner with Google to run ads, is saved with Web & App Activity in your Google Account and used to improve Google services."
+          ],
+          "context_before": [
+            "Personalization and Activity Controls"
+          ],
+          "context_after": [
+            "Go to My Activity and Personalization Settings"
+          ],
+          "changed_words": 22
+        },
+        {
+          "removed": [
+            "For example, if you’re signed in to your Google Account and have Search Services History or Web & App Activity turned on, your activity data on Google sites, apps, and services that use those settings may be saved as history in your Google Account. Some activity may include information about the general area you were in when using the Google service. When you search for something using a general area, your search will use an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people. This helps protect your privacy.",
+            "In some cases, depending on your personalization settings like Personalized Recommendations in Search services, areas that you have searched from in the past may be used to estimate a relevant location for your search. For example, if you search for coffee shops while in Chelsea, Google might show results for Chelsea in future searches."
+          ],
+          "added": [
+            "For example, if you’re signed in to your Google Account and have Search Services History or Web & App Activity turned on, your activity data on Google sites, apps, and services that use those settings may be saved as history in your Google Account. Some activity may include information about the general area you were in when using the Google service. Location data saved in your history will be an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people. This helps protect your privacy.",
+            "In some cases, depending on your personalization settings like Search Services Personalization, areas that you have searched from in the past may be used to estimate a relevant location for your search. For example, if you search for coffee shops while in Chelsea, Google might show results for Chelsea in future searches."
+          ],
+          "context_before": [
+            "Activity on Google Services"
+          ],
+          "context_after": [
+            "You can view and control your Search Services History and Web & App Activity at My Activity."
+          ],
+          "changed_words": 23
+        },
+        {
+          "removed": [
+            "For example, when you’re signed in to your Google Account and have the Personalized Recommendations in Search services control enabled, you can get more relevant search results that are based on your previous searches and activity from other Google services. Learn more about Personalized Recommendations in Search services. You may also get customized search results even when you’re signed out. If you don’t want this level of search customization, you can search and browse privately or turn off signed-out search customization."
+          ],
+          "added": [
+            "For example, when you’re signed in to your Google Account and have the Search Services Personalization control enabled, you can get more relevant search results that are based on your previous searches and activity from other Google services. You can learn more here. You may also get customized search results even when you’re signed out. If you don’t want this level of search customization, you can search and browse privately or turn off signed-out search customization."
+          ],
+          "context_before": [
+            "search results"
+          ],
+          "context_after": [
+            "sensitive categories"
+          ],
+          "changed_words": 17
+        },
+        {
+          "removed": [
+            "The Google app can use data that you have stored in other Google products to show you personalized content, depending on your settings. For example, if you have searches stored in your Search Services History and have turned on your Personalized Recommendations in Search services setting, the Google app can show you news articles and other information about your interests, like sports scores, based on your activity."
+          ],
+          "added": [
+            "The Google app can use data that you have saved in other Google products to personalize your experience, depending on your settings. For example, if you have searches stored in your Search Services History and have turned on your Search Services Personalization setting, the Google app can show you news articles and other information about your interests, like sports scores, based on your activity."
+          ],
+          "context_before": [
+            "If you have communicated with someone via Gmail and want to add them to a Google Doc or an event in Google Calendar, Google makes it easy to do so by autocompleting their email address when you start to type in their name. This feature makes it easier to share things with people you know. Learn more"
+          ],
+          "context_after": [
+            "If you connect your Google Account to your Google Home, you can manage your information and get things done through the Google Assistant. For example, you can add events to your Google Calendar or get your schedule for the day, ask for status updates on your upcoming flight, or send information like driving directions to your phone. Learn more"
+          ],
+          "changed_words": 15
+        }
+      ],
+      "ai": {
+        "headline": "Google renames personalization settings and adds ad-partner site activity detail",
+        "summary": "Google mostly renamed its privacy controls (for example, \"Personalized Recommendations in Search services\" is now \"Search Services Personalization\") and clarified that activity saved under Web & App Activity can include visits to websites that partner with Google to run ads. Google also now says location data saved in your history is an area of at least 3 sq km, with the rest of the location-related wording largely unchanged.",
+        "severity": "minor",
+        "categories": [
+          "data_collection",
+          "advertising",
+          "account"
+        ],
+        "what_you_can_do": "Go to My Activity and Personalization Settings to view and control your Search Services History and Web & App Activity.",
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "meta",
+      "doc": "privacy",
+      "date": "2026-12-01",
+      "source": "daily",
+      "file": "policies/meta/privacy.txt",
+      "changed_words": 51,
+      "hunks": [
+        {
+          "removed": [
+            "Read the United States Regional Privacy Notice for more details about how we handle Personal Information and how to exercise your rights."
+          ],
+          "added": [],
+          "context_before": [
+            "What is the Privacy Policy and what does it cover?"
+          ],
+          "context_after": [
+            "Highlights"
+          ],
+          "changed_words": 22
+        },
+        {
+          "removed": [
+            "Privacy notice for United States residents",
+            "You can learn more about the consumer privacy rights that may be available to you by reviewing the United States Regional Privacy Notice."
+          ],
+          "added": [],
+          "context_before": [
+            "We'll notify you before we make material changes to this Policy. You’ll have the opportunity to review the revised Policy before you choose to continue using our Products."
+          ],
+          "context_after": [
+            "How to contact Meta with questions"
+          ],
+          "changed_words": 29
+        }
+      ],
+      "ai": {
+        "headline": "Meta removes links to its United States privacy notice from its main privacy policy",
+        "summary": "Meta removed two references in its Privacy Policy that pointed US users to a separate United States Regional Privacy Notice explaining their state-level privacy rights. The removed text only pointed to that other notice; it does not show that Meta's data practices or user rights themselves changed.",
+        "severity": "minor",
+        "categories": [
+          "your_rights",
+          "legal"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "meta",
+      "doc": "terms",
+      "date": "2026-12-01",
+      "source": "daily",
+      "file": "policies/meta/terms.txt",
+      "changed_words": 227,
+      "hunks": [
+        {
+          "removed": [
+            "We work constantly to improve our services and develop new features to make our Products better for you and our community. As a result, we may need to update these Terms from time to time to accurately reflect our services and practices, to promote a safe and secure experience on our Products and services, and/or to comply with applicable law. Unless otherwise required by law, we will notify you before we make changes to these Terms and give you an opportunity to review them before they go into effect. Once any updated Terms are in effect, you will be bound by them if you continue to access or use our Products.",
+            "We hope that you will continue using our Products, but if you do not agree to our updated Terms or wish to terminate your agreement to this contract, you can delete your account at any time and you must also stop accessing, or using Facebook and the other Meta Products."
+          ],
+          "added": [
+            "We work constantly to improve our services and develop new features to make our Products better for you and our community. As a result, we may need to update these Terms from time to time to accurately reflect our services and practices, to promote a safe and secure experience on our Products and services, and/or to comply with applicable law. We will only make any changes if the provisions are no longer appropriate or if they are incomplete, and only if the changes are reasonable and take due account of your interests or if the changes are required for safety and security purposes or to comply with applicable law.",
+            "We will notify you (for example, by email or through our Products) at least 30 days before we make changes to these Terms and give you an opportunity to review them before they go into effect, unless changes are required by law. Once any updated Terms are in effect, you will be bound by them if you continue to access or use our Products.",
+            "We hope that you will continue using our Products, but if you do not agree to our updated Terms, or wish to terminate your agreement to this contract, you can delete your account at any time and you must also stop accessing, or using Facebook and the other Meta Products."
+          ],
+          "context_before": [
+            "4.1 Updating our Terms"
+          ],
+          "context_after": [
+            "4.2 Account suspension or termination"
+          ],
+          "changed_words": 76
+        },
+        {
+          "removed": [
+            "We work hard to provide the best Products we can and to specify clear guidelines for everyone who uses them. Our Products, however, are provided \"as is,\" and we make no guarantees that they always will be safe, secure, or error-free, or that they will function without disruptions, delays, or imperfections. To the extent permitted by law, we also DISCLAIM ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. We do not control or direct what people and others do or say, and we are not responsible for their actions or conduct (whether online or offline) or any content they share (including offensive, inappropriate, obscene, unlawful, and other objectionable content).",
+            "We cannot predict when issues might arise with our Products. Accordingly, our liability shall be limited to the fullest extent permitted by applicable law, and under no circumstance will we be liable to you for any lost profits, revenues, information, or data, or consequential, special, indirect, exemplary, punitive, or incidental damages arising out of or related to these Terms or the Meta Products (however caused and on any theory of liability, including negligence), even if we have been advised of the possibility of such damages. Our aggregate liability arising out of or relating to these Terms or the Meta Products will not exceed the greater of $100 or the amount you have paid us in the past twelve months."
+          ],
+          "added": [
+            "We work hard to provide the best Products we can and to specify clear guidelines for everyone who uses them. Our Products, however, are provided \"as is,\" and to the extent permissible by law, we make no guarantees that they always will be safe, secure, or error-free, or that they will function without disruptions, delays, or imperfections. To the extent permitted by law, we also DISCLAIM ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. We do not control or direct what people and others do or say, and we are not responsible for their actions or conduct (whether online or offline) or any content they share (including offensive, inappropriate, obscene, unlawful, and other objectionable content).",
+            "We cannot predict when issues might arise with our Products. Accordingly, our liability shall be limited to the fullest extent permitted by applicable law. To the fullest extent permitted by applicable law under no circumstance will we be liable to you for any lost profits, revenues, information, or data, or consequential, special, indirect, exemplary, punitive, or incidental damages arising out of or related to these Terms or the Meta Products (however caused and on any theory of liability, including negligence), even if we have been advised of the possibility of such damages."
+          ],
+          "context_before": [
+            "4.3 Limits on liability"
+          ],
+          "context_after": [
+            "4.4 Disputes"
+          ],
+          "changed_words": 51
+        },
+        {
+          "removed": [
+            "You and Meta each agree that any claim, cause of action, or dispute between us that arises out of or relates to these Terms or your access or use of the Meta Products shall be resolved exclusively in the U.S. District Court for the Northern District of California or a state court located in San Mateo County. You also agree to submit to the personal jurisdiction of either of these courts for the purpose of litigating any such claim, and that the laws of the State of California will govern these Terms and any claim, cause of action, or dispute without regard to conflict of law provisions. Without prejudice to the foregoing, you agree that, in its sole discretion, Meta may bring any claim, cause of action, or dispute we have against you in any competent court in the country in which you reside that has jurisdiction over the claim."
+          ],
+          "added": [
+            "If you are a consumer, or where required by applicable law, the laws of the country in which you reside will apply to any claim, cause of action, or dispute you have against us that arises out of or relates to these Terms or the Meta Products, and you may resolve your claim in any competent court in that country that has jurisdiction over the claim. In all other cases, and for any claim, cause of action, or dispute that Meta files against you, you and Meta agree that any such claim, cause of action or dispute must be resolved exclusively in the U.S. District Court for the Northern District of California or a state court located in San Mateo County. You also agree that you submit to the personal jurisdiction of either of these courts for the purpose of litigating any such claim, and that the laws of the State of California will govern these Terms and any claim, cause of action, or dispute without regard to conflict of law provisions. Without prejudice to the foregoing, you agree that, in its sole discretion, Meta may bring any claim, cause of action, or dispute we have against you in any competent court in the country in which you reside that has jurisdiction over the claim."
+          ],
+          "context_before": [
+            "We try to provide clear rules so that we can limit or hopefully avoid disputes between you and us. If a dispute does arise, however, it's useful to know up front where it can be resolved and what laws will apply."
+          ],
+          "context_after": [
+            "4.5 Miscellaneous"
+          ],
+          "changed_words": 95
+        },
+        {
+          "removed": [
+            "No Third-party Beneficiaries: These Terms do not confer any third-party beneficiary rights. All of our rights and obligations under these Terms are freely assignable by us in connection with a merger, acquisition, or sale of assets, or by operation of law or otherwise.",
+            "User Name Change: We may need to change the username for your account in certain circumstances (for example, if someone else claims the username and it appears unrelated to the name you use in everyday life)."
+          ],
+          "added": [
+            "No Third-party Beneficiaries Terms: These Terms do not confer any third-party beneficiary rights. All of our rights and obligations under these Terms are freely assignable by us in connection with a merger, acquisition, or sale of assets, or by operation of law or otherwise.",
+            "User Name Change: We may change the username for your account in certain circumstances (for example, if someone else claims the username and it appears unrelated to the name you use in everyday life)."
+          ],
+          "context_before": [
+            "Legacy Contact: You may designate a person (called a legacy contact) to manage your account if it is memorialized. If you enable it in your settings, only your legacy contact or a person who you have identified in a valid will or similar legal document expressing clear consent to disclose your content to that person upon death or incapacity will be able to seek limited disclosure of information from your account after it is memorialized."
+          ],
+          "context_after": [
+            "Feedback: We always appreciate your feedback and other suggestions about our products and services. But we may use feedback and other suggestions without any restriction or obligation to compensate you, and we are under no obligation to keep them confidential."
+          ],
+          "changed_words": 5
+        }
+      ],
+      "ai": {
+        "headline": "Meta will give 30 days' notice before changing its Terms",
+        "summary": "Meta now says it will notify users at least 30 days before Terms changes take effect, by email or in its Products, and will only make changes that are reasonable, necessary for safety or legal compliance, or no longer appropriate. Previously it only promised to notify users before changes without a set timeframe.",
+        "severity": "minor",
+        "categories": [
+          "your_rights"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "uber",
+      "doc": "privacy",
+      "date": "2026-12-01",
+      "source": "daily",
+      "file": "policies/uber/privacy.txt",
+      "changed_words": 8,
+      "hunks": [
+        {
+          "removed": [
+            "This notice describes how we collect and use your data if you request or receive products or services through Uber’s apps or websites, except when you use Uber Freight, TrendyolGo App/website or Careem Rides."
+          ],
+          "added": [
+            "This notice describes how we collect and use your data if you request or receive products or services through Uber’s apps or websites, except when you use Uber Freight, TrendyolGo App/website, Careem Rides or Blacklane App/website."
+          ],
+          "context_before": [
+            "This notice applies when you use Uber’s apps or websites to request or receive products or services, including rides or deliveries."
+          ],
+          "context_after": [
+            "This notice specifically applies if you:"
+          ],
+          "changed_words": 8
+        }
+      ],
+      "ai": {
+        "headline": "Uber's privacy notice now excludes Blacklane apps and websites",
+        "summary": "Uber's privacy notice now says it does not cover use of Blacklane's apps or websites, in addition to the services already excluded (Uber Freight, TrendyolGo, and Careem Rides). This means Uber's privacy notice does not describe how data is handled when you use Blacklane's apps or websites.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    }
+  ]
+}
