@@ -173,3 +173,6 @@ The Platform contains certain open source software. Each item of open source sof
 In short: These Terms are assignable by us. Even if there is a dispute about one part of the Terms, this does not change that we both agree that the rest of these Terms, as written, are the agreement between us.
 10. Contacting TikTok USDS Joint Venture
 You can contact us, including to ask questions about these Terms, here.
+{"slardarClient":"slardarClient","bid":"tiktok_article_legal","env":"production","disableInit":true,"plugins":{"fmp":{"renderType":"SSR"},"tti":true,"performance":{"fp":true,"fcp":true,"fid":true,"mpfid":true,"lcp":true,"cls":true,"longtask":true},"jsError":{"onerror":true,"onunhandledrejection":true}},"sdkUrl":"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js","domain":"https://mon16-normal-useast5.tiktokv.us","pluginPathPrefix":"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins","pid":"legal"}
+{"region":"US-TTP","locale":"en","isCookieBannerDisabled":false}
+{"state":{},"config":{"url":"https://www.tiktok.com/api/legal-pages"}}

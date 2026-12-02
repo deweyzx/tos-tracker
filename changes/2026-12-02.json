@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-02",
+  "changes": [
+    {
+      "company": "tiktok",
+      "doc": "privacy",
+      "date": "2026-12-02",
+      "source": "daily",
+      "file": "policies/tiktok/privacy.txt",
+      "changed_words": 3,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\",\"domain\":\"https://mon16-normal-useast5.tiktokv.us\",\"pluginPathPrefix\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}",
+            "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}",
+            "{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}"
+          ],
+          "context_before": [
+            "Mailing Address: TikTok USDS Joint Venture LLC, Attn: Privacy Policy Inquiry, 5800 Bristol Parkway, Suite 300, Culver City, CA 90230"
+          ],
+          "context_after": [],
+          "changed_words": 3
+        }
+      ],
+      "ai": {
+        "headline": "TikTok's privacy policy page adds only website monitoring and page-setup code",
+        "summary": "TikTok's privacy policy page shows new embedded technical code, such as performance-monitoring settings and page configuration data, but no new rules about users' data, rights, or content. This change does not alter how TikTok uses or shares personal information.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "tiktok",
+      "doc": "terms",
+      "date": "2026-12-02",
+      "source": "daily",
+      "file": "policies/tiktok/terms.txt",
+      "changed_words": 3,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\",\"domain\":\"https://mon16-normal-useast5.tiktokv.us\",\"pluginPathPrefix\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}",
+            "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}",
+            "{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}"
+          ],
+          "context_before": [
+            "You can contact us, including to ask questions about these Terms, here."
+          ],
+          "context_after": [],
+          "changed_words": 3
+        }
+      ],
+      "ai": {
+        "headline": "TikTok's terms page change is only embedded website code, not new rules",
+        "summary": "TikTok's Terms page change only adds website technical code, such as analytics and monitoring settings and a regional display setting. It does not add or change any rules about user data, content, or rights.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    }
+  ]
+}

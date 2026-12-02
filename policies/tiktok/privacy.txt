@@ -108,3 +108,6 @@ Contact Us
 Questions, comments and requests regarding this Privacy Policy should be addressed to:
 Webform: https://www.tiktok.com/legal/report/privacy
 Mailing Address: TikTok USDS Joint Venture LLC, Attn: Privacy Policy Inquiry, 5800 Bristol Parkway, Suite 300, Culver City, CA 90230
+{"slardarClient":"slardarClient","bid":"tiktok_article_legal","env":"production","disableInit":true,"plugins":{"fmp":{"renderType":"SSR"},"tti":true,"performance":{"fp":true,"fcp":true,"fid":true,"mpfid":true,"lcp":true,"cls":true,"longtask":true},"jsError":{"onerror":true,"onunhandledrejection":true}},"sdkUrl":"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js","domain":"https://mon16-normal-useast5.tiktokv.us","pluginPathPrefix":"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins","pid":"legal"}
+{"region":"US-TTP","locale":"en","isCookieBannerDisabled":false}
+{"state":{},"config":{"url":"https://www.tiktok.com/api/legal-pages"}}
