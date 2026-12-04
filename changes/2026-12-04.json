@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-04",
+  "changes": [
+    {
+      "company": "tiktok",
+      "doc": "privacy",
+      "date": "2026-12-04",
+      "source": "daily",
+      "file": "policies/tiktok/privacy.txt",
+      "changed_words": 2,
+      "hunks": [
+        {
+          "removed": [
+            "{\"region\":\"US-TTP2\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "added": [
+            "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "context_before": [
+            "{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\",\"domain\":\"https://mon16-normal-useast5.tiktokv.us\",\"pluginPathPrefix\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}"
+          ],
+          "context_after": [
+            "{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}"
+          ],
+          "changed_words": 2
+        }
+      ],
+      "ai": {
+        "headline": "TikTok's privacy page region code changed from US-TTP2 to US-TTP",
+        "summary": "The only change in this page is a region code in the page's technical settings, changed from \"US-TTP2\" to \"US-TTP\". This appears to be a website configuration update and does not describe any change to how TikTok handles users' data or rights.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "tiktok",
+      "doc": "terms",
+      "date": "2026-12-04",
+      "source": "daily",
+      "file": "policies/tiktok/terms.txt",
+      "changed_words": 2,
+      "hunks": [
+        {
+          "removed": [
+            "{\"region\":\"US-TTP2\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "added": [
+            "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "context_before": [
+            "{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\",\"domain\":\"https://mon16-normal-useast5.tiktokv.us\",\"pluginPathPrefix\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}"
+          ],
+          "context_after": [
+            "{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}"
+          ],
+          "changed_words": 2
+        }
+      ],
+      "ai": {
+        "headline": "TikTok changed a regional code in its Terms page settings",
+        "summary": "The only difference in this change is an internal region code on the Terms page, changing from \"US-TTP2\" to \"US-TTP\". The text provided describes no new rules, data uses, or user rights, so this appears to be a technical update with no effect on users.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "venmo",
+      "doc": "terms",
+      "date": "2026-12-04",
+      "source": "daily",
+      "file": "policies/venmo/terms.txt",
+      "changed_words": 31,
+      "hunks": [
+        {
+          "removed": [
+            "Privacy Statement",
+            "User Agreement",
+            "Venmo Long Form Disclosure",
+            "Licenses",
+            "Consent",
+            "Cookies",
+            "Helpful Information",
+            "Approved Business Account Addendum",
+            "Mastercard Cardholder Agreement",
+            "Venmo Mastercard Privacy Policy",
+            "Cryptocurrency Terms & Conditions",
+            "Open Source Attribution"
+          ],
+          "added": [],
+          "context_before": [
+            "Venmo Legal Agreements"
+          ],
+          "context_after": [
+            "User Agreement"
+          ],
+          "changed_words": 31
+        }
+      ],
+      "ai": {
+        "headline": "Venmo reorganizes its legal agreements menu, no new rules",
+        "summary": "Venmo removed a long list of links from its Legal Agreements section, such as the Privacy Statement, Cookies, and Cryptocurrency Terms, while the User Agreement heading remains. This appears to be a menu or page layout change only, with no new rules described in this text.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    }
+  ]
+}
