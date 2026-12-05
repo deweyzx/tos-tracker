@@ -1,0 +1,1896 @@
+{
+  "date": "2026-12-05",
+  "changes": [
+    {
+      "company": "tiktok",
+      "doc": "privacy",
+      "date": "2026-12-05",
+      "source": "daily",
+      "file": "policies/tiktok/privacy.txt",
+      "changed_words": 2,
+      "hunks": [
+        {
+          "removed": [
+            "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "added": [
+            "{\"region\":\"US-TTP2\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "context_before": [
+            "{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\",\"domain\":\"https://mon16-normal-useast5.tiktokv.us\",\"pluginPathPrefix\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}"
+          ],
+          "context_after": [
+            "{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}"
+          ],
+          "changed_words": 2
+        }
+      ],
+      "ai": {
+        "headline": "TikTok's privacy policy page region code changed from US-TTP to US-TTP2",
+        "summary": "The only change in this excerpt is a region identifier in the page's embedded configuration, changed from \"US-TTP\" to \"US-TTP2.\" This is a technical page setting, not a change to how TikTok handles user data or rights.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "tiktok",
+      "doc": "terms",
+      "date": "2026-12-05",
+      "source": "daily",
+      "file": "policies/tiktok/terms.txt",
+      "changed_words": 2,
+      "hunks": [
+        {
+          "removed": [
+            "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "added": [
+            "{\"region\":\"US-TTP2\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "context_before": [
+            "{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\",\"domain\":\"https://mon16-normal-useast5.tiktokv.us\",\"pluginPathPrefix\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}"
+          ],
+          "context_after": [
+            "{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}"
+          ],
+          "changed_words": 2
+        }
+      ],
+      "ai": {
+        "headline": "TikTok changed a regional code in its terms page settings, with no user-facing change",
+        "summary": "The only change in this diff is a regional code in the website's configuration data, changing from \"US-TTP\" to \"US-TTP2\". The text provided does not describe any new rules, data uses, or user rights, so this appears to be a technical update with no change for users.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "uber",
+      "doc": "privacy",
+      "date": "2026-12-05",
+      "source": "daily",
+      "file": "policies/uber/privacy.txt",
+      "changed_words": 3011,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "To learn about how Uber’s pricing works, see Uber’s pricing process here."
+          ],
+          "context_before": [
+            "This notice describes the personal data (“data”) we collect, how it’s used and shared, and your choices regarding this data. We recommend that you read this along with our privacy overview, which highlights key points about our privacy practices."
+          ],
+          "context_after": [
+            "Uber Privacy Notice: Drivers and Delivery People"
+          ],
+          "changed_words": 12
+        },
+        {
+          "removed": [
+            "Previous version of the Privacy Notice"
+          ],
+          "added": [
+            "Privacy Notice: Uber for teens"
+          ],
+          "context_before": [
+            "Uber Privacy Notice: Drivers and Delivery People"
+          ],
+          "context_after": [
+            "I. Overview"
+          ],
+          "changed_words": 9
+        },
+        {
+          "removed": [
+            "Request or receive mobility services, including rides, via your Uber account (a “Rider”).",
+            "Request or receive food, packages or other products and services for delivery, pickup or return, including via Uber Courier, your Uber Eats or Postmates account, or through the guest checkout features that allow you to access delivery or pickup services without creating and/or signing into your account (an “Order Recipient”).",
+            "Receive services through Uber’s apps or websites requested by others (a “Guest User”). This includes those who receive ride or delivery services ordered by Uber Health, Central, Uber Direct or Uber for Business customers (collectively, “Enterprise Customers”), or by friends, family members or other individual account owners, including via Uber Connect. This also includes those who receive Uber gift cards."
+          ],
+          "added": [
+            "Request, receive or rent mobility services, including rides, via your Uber account (a “Rider”)",
+            "Request or receive food, packages or other products and services for delivery, pickup or return, including via Uber Courier, your Uber Eats or Postmates account, or through the guest checkout features that allow you to access delivery or pickup services without creating and/or signing into your account (an “Order Recipient”)",
+            "Receive services through Uber’s apps or websites requested by others (a “Guest User”). This includes those who receive ride or delivery services ordered by Uber Health, Central, Uber Direct or Uber for Business customers (collectively, “Enterprise Customers”), or by friends, family members or other individual account owners, including via Uber Courier. This also includes those who receive Uber gift cards."
+          ],
+          "context_before": [
+            "This notice specifically applies if you:"
+          ],
+          "context_after": [
+            "This notice does not describe Uber’s collection and use of your data if you use Uber to provide (instead of request or receive) services through Uber’s app or websites, including as a driver or delivery person. Uber’s notice describing our collection and use of such data is available here. Those who use Uber to either request, receive or provide services are referred to as “users” in this notice."
+          ],
+          "changed_words": 11
+        },
+        {
+          "removed": [
+            "BrazilPlease go here for information regarding Uber’s privacy practices as relates to Brazil’s General Data Protection Law (Lei Geral de Proteção de Dados - LGPD)."
+          ],
+          "added": [
+            "BrazilPlease go here for information regarding Uber’s privacy practices as relates to Brazil’s General Data Protection Law (Lei Geral de Proteção de Dados)."
+          ],
+          "context_before": [
+            "AustraliaYou may contact Uber here regarding our compliance with the Australian Privacy Principles. Such contacts will be addressed by Uber’s customer service and/or relevant privacy teams within a reasonable timeframe. You may also contact the Office of the Australian Information Commissioner here with concerns regarding such compliance."
+          ],
+          "context_after": [
+            "Colombia, Honduras and Jamaica“Riders” and “drivers” as used in this notice are known respectively as “lessees” and “lessors.”"
+          ],
+          "changed_words": 4
+        },
+        {
+          "removed": [
+            "European Economic Area (“EEA”), United Kingdom (“UK”), and SwitzerlandDue to data protection and other laws in these regions, including the European Union’s General Data Protection Regulation (“GDPR”), Uber does not perform some of the data collections and uses described in this notice in the EEA, UK or Switzerland. Such data collections and uses are indicated with an asterisk (*). If you use Uber outside of these regions, your data may be collected and used for the purposes indicated with an asterisk."
+          ],
+          "added": [
+            "European Economic Area (“EEA”), United Kingdom (“UK”), and SwitzerlandDue to data protection and other laws in these regions, including the General Data Protection Regulation (“GDPR”), Uber does not collect certain data, or engage in certain data uses, that are described in this notice in the EEA, UK or Switzerland. Data collections and uses NOT performed in these regions are marked with an asterisk (*). If you use Uber outside of these regions, your data may be collected and used as indicated with an asterisk."
+          ],
+          "context_before": [
+            "Colombia, Honduras and Jamaica“Riders” and “drivers” as used in this notice are known respectively as “lessees” and “lessors.”"
+          ],
+          "context_after": [
+            "In addition, for users in Switzerland, Uber Switzerland GmbH (Stockerstrasse 33 8002 Zürich, Switzerland) is Uber’s appointed representative for purposes of the Federal Act on Data Protection and may be contacted here or by mail as relates to that act."
+          ],
+          "changed_words": 33
+        },
+        {
+          "removed": [],
+          "added": [
+            "GhanaYou may contact Uber here with questions regarding Uber’s compliance with, or to request exercise of your rights under, Ghana’s Data Protection Act of 2012. You may also contact the Data Protection Commission here with concerns regarding such compliance or exercise of your rights. Uber Technologies Systems Ghana Ltd. acts as the local representative of the data controller, i.e., Uber Technologies, Inc."
+          ],
+          "context_before": [
+            "You also have the right to contact the data protection authority (“DPA”) in your country via the contact information listed here if you have concerns regarding our handling of your data."
+          ],
+          "context_after": [
+            "KenyaYou may contact Uber here with questions regarding Uber’s compliance with, or to request exercise of your rights under, Kenya’s Data Protection Act of 2019. You may also contact the Office of the Data Protection Commissioner here with concerns regarding such compliance or exercise of your rights."
+          ],
+          "changed_words": 62
+        },
+        {
+          "removed": [
+            "Kingdom of Saudi ArabiaThe Saudi Personal Data Protection Law (PDPL) applies to our processing of personal data within the Kingdom of Saudi Arabia. In accordance with the PDPL, Uber Saudi Limited acts as the local representative of the data controller i.e. Uber Technologies Inc.",
+            "You have the right to be informed, access, correct, or request the destruction of your personal data. You may also withdraw consent where applicable. Please refer to our Privacy Notice for further information about your rights."
+          ],
+          "added": [
+            "Kingdom of Saudi ArabiaThe Saudi Personal Data Protection Law (PDPL) applies to our processing of personal data within the Kingdom of Saudi Arabia. In accordance with the PDPL, Uber Saudi Limited acts as the local representative of the data controller, i.e., Uber Technologies, Inc.",
+            "You have the right to be informed, access, correct, or request the destruction of your personal data. You may also withdraw consent where applicable. Please see Section III, \"Choice and transparency,\" below for further information about your rights."
+          ],
+          "context_before": [
+            "KenyaYou may contact Uber here with questions regarding Uber’s compliance with, or to request exercise of your rights under, Kenya’s Data Protection Act of 2019. You may also contact the Office of the Data Protection Commissioner here with concerns regarding such compliance or exercise of your rights."
+          ],
+          "context_after": [
+            "To exercise these rights or contact Uber’s Data Protection Officer (DPO), please click here."
+          ],
+          "changed_words": 18
+        },
+        {
+          "removed": [
+            "If you have any questions, comments and requests related to the Privacy Notice, you may also contact Uber by mail to:",
+            "Local Office: Uber Saudi Limited, Building No. 6247, Al Olaya St., Al Muruj Dist., Riyadh 12281 - 2783, Kingdom of Saudi Arabia (Short Address: RHGA6247).",
+            "Global HQ: Uber Technologies, Inc., 1725 3rd Street, San Francisco, CA 94158."
+          ],
+          "added": [
+            "If you have any questions, comments and requests related to the Privacy Notice, you may also contact Uber by mail to Uber Technologies, Inc. (See Section IV. Legal information) or to its local representative’s office at: Uber Saudi Limited, Building No. 6247, Al Olaya St., Al Muruj Dist., Riyadh 12281 - 2783, Kingdom of Saudi Arabia (Short Address: RHGA6247)."
+          ],
+          "context_before": [
+            "If you believe your data has been handled in violation of the PDPL, you have the right to lodge a complaint with the Saudi Data & Artificial Intelligence Authority (SDAIA) here."
+          ],
+          "context_after": [
+            "MexicoPlease go here for information regarding Uber’s privacy practices as relates to Mexico’s Personal Data Protection Law (Ley Federal de Protección de Datos Personales en Posesión de los Particulares), and here for information regarding Uber Money's processing of personal data."
+          ],
+          "changed_words": 31
+        },
+        {
+          "removed": [
+            "PeruYou may contact Uber here to exercise your rights under Peruvian Data Protection Law or contact Uber's Data Protection Officer (DPO). You may also contact the data controller by mail at: Uber Technologies, Inc., 1725 3rd Street, San Francisco, CA 94158, United States."
+          ],
+          "added": [
+            "PeruYou may contact Uber here to exercise your rights under Peruvian Data Protection Law or contact Uber's Data Protection Officer (DPO)."
+          ],
+          "context_before": [
+            "NigeriaYou may contact Uber here regarding Uber’s compliance with, or to request exercise of your rights under Nigeria’s Data Protection Act of 2023. You may also contact the Nigeria Data Protection Commission here with concerns regarding such compliance."
+          ],
+          "context_after": [
+            "Quebec, CanadaYou may contact Uber here with questions about Uber’s use of your data for purposes of automated decision making, including regarding the factors considered in connection with such decision, to request correction of any personal data relating to such decisions, and to request review of any such decisions by Uber personnel."
+          ],
+          "changed_words": 22
+        },
+        {
+          "removed": [
+            "TaiwanPlease see here for information on the measures adopted by Uber when conducting cross-border data transfers in accordance with Taiwan’s Personal Data Protection Act and its relevant regulations, as well as other related information.",
+            "Please go here for information on the Taiwan Payment Data Privacy Notice, which describes how we collect, use and share your payments related personal data."
+          ],
+          "added": [
+            "TaiwanPlease go here for information on the measures adopted by Uber when conducting cross-border data transfers in accordance with Taiwan’s Personal Data Protection Act and its relevant regulations, as well as other related information, and here for the Taiwan Payment Data Privacy Notice, which describes how we collect, use and share your payments related personal data."
+          ],
+          "context_before": [
+            "South KoreaUber does not perform some of the data collections and uses described in this notice in South Korea. Please go here for information regarding Uber’s privacy practices as relates to South Korea’s Personal Information Protection Act."
+          ],
+          "context_after": [
+            "TürkiyePlease go here for additional information regarding Uber's privacy practices in Türkiye and the processing of personal data under the Turkish Law on the Protection of Personal Data No. 6698 (\"KVKK\")."
+          ],
+          "changed_words": 9
+        },
+        {
+          "removed": [
+            "1. That you provide",
+            "2. When you use our services",
+            "3. From other sources"
+          ],
+          "added": [
+            "That you provide",
+            "When you use our services",
+            "From other sources"
+          ],
+          "context_before": [
+            "Uber collects data:"
+          ],
+          "context_after": [
+            "Please go here for a summary of the data we collect and how we use it."
+          ],
+          "changed_words": 3
+        },
+        {
+          "removed": [
+            "Address"
+          ],
+          "added": [],
+          "context_before": [
+            "a. Account information. We collect data when you create or update your Uber account."
+          ],
+          "context_after": [
+            "Contact info (i.e., email or phone number)"
+          ],
+          "changed_words": 1
+        },
+        {
+          "removed": [
+            "Login name and password",
+            "Phone number"
+          ],
+          "added": [
+            "Login name and user ID",
+            "Password"
+          ],
+          "context_before": [
+            "First and last name"
+          ],
+          "context_after": [
+            "Payment method (including related payment verification information)"
+          ],
+          "changed_words": 6
+        },
+        {
+          "removed": [
+            "Settings (including accessibility settings) and preferences"
+          ],
+          "added": [
+            "Addresses you save",
+            "Settings (including disability self-ID, accessibility settings and account-related preferences)",
+            "Account type, including whether you are in a Family Profile or if you are an Uber for teens or Uber for seniors user"
+          ],
+          "context_before": [
+            "Profile photo"
+          ],
+          "context_after": [
+            "Uber partner loyalty program information"
+          ],
+          "changed_words": 33
+        },
+        {
+          "removed": [],
+          "added": [
+            "Membership information, such as whether you are an Uber One or Uber One for Students member",
+            "Tax ID (only in certain jurisdictions, where required by local regulations)"
+          ],
+          "context_before": [
+            "Uber partner loyalty program information"
+          ],
+          "context_after": [
+            "b. Demographic data. We collect demographic data if necessary to enable certain features. For example:"
+          ],
+          "changed_words": 27
+        },
+        {
+          "removed": [
+            "We collect or infer your gender to enable Women Rider Preference, and for marketing and advertising."
+          ],
+          "added": [
+            "We collect or infer your gender to enable Women Preferences, and for marketing and advertising."
+          ],
+          "context_before": [
+            "We collect your date of birth and/or age to verify your eligibility to use age-restricted products or services, such as Uber for teens, or if you purchase alcohol, tobacco or cannabis products."
+          ],
+          "context_after": [
+            "Age or date of birth"
+          ],
+          "changed_words": 3
+        },
+        {
+          "removed": [
+            "c. Identity verification information. This refers to the data that we collect to verify your account or identity. This may include biometric data that allows you to be identified based on your physical or biological characteristics. For example, biometric data is generated when we use facial verification technology to confirm that your account is not being used by anyone other than you, your age, or to prevent creation of fraudulent accounts.",
+            "Government-issued identification documents, such as driver’s licenses or passports (which may contain identification photos and numbers, expiration date, and demographics)"
+          ],
+          "added": [
+            "c. Identity verification information. This refers to the data that we collect to verify your account, your age, identity, or eligibility for certain products. This may include biometric data that allows your identity to be verified based on your physical or biological characteristics. For example, biometric data is generated when we use facial verification technology to confirm that your account is not being used by anyone other than you, or to prevent creation of fraudulent accounts.",
+            "Government-issued identification documents, such as driver’s licenses, passports or ID cards (which may contain photos and identification numbers, expiration dates, and demographic data)"
+          ],
+          "context_before": [
+            "Gender or inferred gender (using first name)"
+          ],
+          "context_after": [
+            "User-submitted selfies"
+          ],
+          "changed_words": 30
+        },
+        {
+          "removed": [
+            "Facial verification information"
+          ],
+          "added": [
+            "Facial verification information (including biometric data)",
+            "Payment method"
+          ],
+          "context_before": [
+            "User-submitted selfies"
+          ],
+          "context_after": [
+            "d. User content. This refers to the data that we collect when you:"
+          ],
+          "changed_words": 5
+        },
+        {
+          "removed": [
+            "Use features that enable you to create Lists or reviews of restaurants or merchants.",
+            "Upload photos and recordings (including those submitted for purposes of customer support).",
+            "Provide ratings or feedback for drivers, delivery people, restaurants or merchants, or they provide feedback regarding you.",
+            "Please go here for more information about how ratings provided by other users are determined and used.",
+            "Respond to a survey.",
+            "Ratings or feedback",
+            "User created Lists or reviews of restaurants or merchants",
+            "Uploaded photos and audio or video recordings, including in-app audio recordings, and user generated content"
+          ],
+          "added": [
+            "Use features that enable you to create Lists or reviews of restaurants or merchants",
+            "Interact with Uber’s voice assistants, such as a voice booking agent",
+            "Upload photos and recordings",
+            "Provide ratings and/or feedback for drivers, delivery people or Merchants (or when they provide feedback regarding you)",
+            "Please go here for more information about how ratings provided by other users are determined and used",
+            "Respond to a survey",
+            "Ratings and/or feedback",
+            "User-created Lists or reviews of restaurants or merchants",
+            "Voice recordings and transcripts",
+            "User-generated content"
+          ],
+          "context_before": [
+            "d. User content. This refers to the data that we collect when you:"
+          ],
+          "context_after": [
+            "Survey responses"
+          ],
+          "changed_words": 59
+        },
+        {
+          "removed": [
+            "2. Data collected when you use our services: This includes:"
+          ],
+          "added": [
+            "Uploaded photos, audio and video recordings",
+            "2. Data collected when you use our services. This includes:"
+          ],
+          "context_before": [
+            "Survey responses"
+          ],
+          "context_after": [
+            "Data category"
+          ],
+          "changed_words": 8
+        },
+        {
+          "removed": [
+            "See “Choice and transparency” section below for information on how to control whether Uber may collect your precise location data."
+          ],
+          "added": [
+            "See “Choice and transparency” below for information on how to control whether Uber may collect your precise location data."
+          ],
+          "context_before": [
+            "You can use Uber without letting us collect your precise location. However, it may be less convenient for you, including because you will have to type your location into your phone instead of allowing us to detect it for you."
+          ],
+          "context_after": [
+            "Approximate location"
+          ],
+          "changed_words": 1
+        },
+        {
+          "removed": [
+            "b. Trip/order information. This refers to the details we collect about your trip or order, including orders placed via guest checkout features."
+          ],
+          "added": [
+            "b. Trip/order information. This refers to the details we collect about your requested trips, orders (including orders placed via guest checkout features) or reservations (including reservations on car rentals and hotels).",
+            "Tax ID (only in certain jurisdictions, where required by local regulations)"
+          ],
+          "context_before": [
+            "Precise location"
+          ],
+          "context_after": [
+            "Payment information (including amount charged and payment method)"
+          ],
+          "changed_words": 30
+        },
+        {
+          "removed": [
+            "Statistics derived from past trip/order information, such as Averages, such as average order size"
+          ],
+          "added": [
+            "Statistics derived from past trip/order information, such as:Averages, such as average order size"
+          ],
+          "context_before": [
+            "Special instructions, allergies or food preferences"
+          ],
+          "context_after": [
+            "Cancellation rates"
+          ],
+          "changed_words": 3
+        },
+        {
+          "removed": [
+            "Trip or order details, including Date and time"
+          ],
+          "added": [
+            "Trip or order details, including:Date and time"
+          ],
+          "context_before": [
+            "Total trips/orders"
+          ],
+          "context_after": [
+            "Requested pickup and dropoff addresses"
+          ],
+          "changed_words": 3
+        },
+        {
+          "removed": [],
+          "added": [
+            "Reservations, including hotels and car rentals"
+          ],
+          "context_before": [
+            "Requested pickup and dropoff addresses"
+          ],
+          "context_after": [
+            "Distance traveled"
+          ],
+          "changed_words": 6
+        },
+        {
+          "removed": [
+            "Tax ID (where required by local regulations)",
+            "c. Usage data. This refers to data about how you interact with Uber’s apps and websites."
+          ],
+          "added": [
+            "c. Usage data. This refers to data about how you engage and interact with Uber’s apps and websites."
+          ],
+          "context_before": [
+            "Order value"
+          ],
+          "context_after": [
+            "App crashes and other system activity"
+          ],
+          "changed_words": 9
+        },
+        {
+          "removed": [
+            "Access dates and times",
+            "App features or pages viewed",
+            "Uber search history"
+          ],
+          "added": [
+            "In-app/Uber website navigation and browsing history, including search history",
+            "App feature usage",
+            "Engagement and interaction data, including:Scrolling activity",
+            "Session dates, times, frequency, duration, variability and patterns",
+            "Time spent in the app"
+          ],
+          "context_before": [
+            "App crashes and other system activity"
+          ],
+          "context_after": [
+            "Data regarding your interactions with marketing and advertising campaigns"
+          ],
+          "changed_words": 37
+        },
+        {
+          "removed": [
+            "Advertising identifiers"
+          ],
+          "added": [
+            "Advertising identifiers, such as mobile advertising ID"
+          ],
+          "context_before": [
+            "d. Device data. This refers to data about the device(s) you use to access Uber."
+          ],
+          "context_after": [
+            "Browser type"
+          ],
+          "changed_words": 7
+        },
+        {
+          "removed": [
+            "e. Communications data. This refers to the data we collect when you (i) contact Uber for customer support, to report a safety concern, or other inquiries and (ii) communicate with drivers and delivery people through Uber’s apps."
+          ],
+          "added": [
+            "e. Communications data. This refers to the data we collect when you (i) contact Uber for customer support, to report a safety concern, or other inquiries and (ii) communicate with drivers, delivery people and merchants through Uber’s apps. Learn more about communications intelligence at Uber here."
+          ],
+          "context_before": [
+            "Preferred languages"
+          ],
+          "context_after": [
+            "Communication type (phone or text message)"
+          ],
+          "changed_words": 13
+        },
+        {
+          "removed": [
+            "Content (including audio recordings, recordings of phone calls, call transcripts, and chat logs)"
+          ],
+          "added": [
+            "Communication content (including recordings of phone calls, call transcripts and chat logs)",
+            "Uploaded photos and audio or video recordings, including in-app audio recordings"
+          ],
+          "context_before": [
+            "Communication type (phone or text message)"
+          ],
+          "context_after": [
+            "Date and time"
+          ],
+          "changed_words": 18
+        },
+        {
+          "removed": [
+            "f. In-Vehicle Recordings. If you take a ride in an autonomous vehicle, we will collect videos of you taken by in-cabin cameras. We may also collect audio recordings, such as when you contact Uber during a trip for customer support purposes."
+          ],
+          "added": [
+            "f. Autonomous Vehicle Recordings. If you take a ride in an autonomous vehicle through the Uber apps, we may collect videos of you taken by in-cabin cameras as well as audio recordings, such as when you contact Uber for support during your trip. We may also process video and audio data from external cameras and sensors when necessary to provide assistance. Learn more about autonomous mobility and delivery here."
+          ],
+          "context_before": [
+            "Date and time"
+          ],
+          "context_after": [
+            "Visual and/or audio recordings"
+          ],
+          "changed_words": 56
+        },
+        {
+          "removed": [],
+          "added": [
+            "Government-issued identification documents"
+          ],
+          "context_before": [
+            "Contact info"
+          ],
+          "context_after": [
+            "Information relating to law enforcement, health or other investigations"
+          ],
+          "changed_words": 3
+        },
+        {
+          "removed": [
+            "Usage data, including your engagement with marketing and advertising campaigns",
+            "Contact"
+          ],
+          "added": [
+            "Usage data, including browsing history and your engagement with marketing and advertising campaigns",
+            "Contact info"
+          ],
+          "context_before": [
+            "b. Marketing partners, advertisers, and service providers. This includes banks in connection with cash back programs,* and data resellers.*"
+          ],
+          "context_after": [
+            "Device"
+          ],
+          "changed_words": 4
+        },
+        {
+          "removed": [
+            "Government-issued identification documents such as driver’s licenses or passports, and related information (such as identification numbers, expiration date, and demographics)",
+            "d. Uber account owners. This refers to Uber account owners who request services for you (such as friends or family members), or who enable you to request services through their accounts (such as Enterprise Customers)."
+          ],
+          "added": [
+            "Government-issued identification documents",
+            "d. Uber account owners. This refers to Uber account owners who request services for you (such as friends or family members) or who enable you to request services through their accounts (such as Enterprise Customers)."
+          ],
+          "context_before": [
+            "Information relating to the wireless carrier associated with your phone, such as carrier name and network type"
+          ],
+          "context_after": [
+            "Name"
+          ],
+          "changed_words": 19
+        },
+        {
+          "removed": [],
+          "added": [
+            "Demographics",
+            "Uber School users’ identification documents"
+          ],
+          "context_before": [
+            "Trip/order info"
+          ],
+          "context_after": [
+            "e. Uber business partners (account creation and access, and APIs). Uber may receive your data from business partners through which you create or access your Uber account, such as payment providers, social media services, loyalty program partners, or apps or websites that use Uber’s APIs or whose APIs Uber uses."
+          ],
+          "changed_words": 6
+        },
+        {
+          "removed": [
+            "Varies depending on the business partner you use to create or access your Uber account, or the API used."
+          ],
+          "added": [
+            "The information received from Uber business partners varies depending on which partners you use to create or access your Uber account, or the API used."
+          ],
+          "context_before": [
+            "e. Uber business partners (account creation and access, and APIs). Uber may receive your data from business partners through which you create or access your Uber account, such as payment providers, social media services, loyalty program partners, or apps or websites that use Uber’s APIs or whose APIs Uber uses."
+          ],
+          "context_after": [
+            "f. Uber business partners (debit or credit cards). Uber may receive your data from business partners in connection with debit or credit cards issued by a financial institution in partnership with Uber to the extent disclosed in the terms and conditions for the card."
+          ],
+          "changed_words": 14
+        },
+        {
+          "removed": [
+            "Evidence relating to accidents, conflicts, claims or disputes (which may include photos or recordings of you, including dashcam footage and videos that Drivers submit via the Record My Ride feature or video recordings shared by fleet partners)"
+          ],
+          "added": [
+            "Audio and video recordings, which include photos or recordings of you, including dashcam footage and recordings that Uber receives via the Record My Ride feature, or video recordings shared by fleet partners",
+            "Evidence relating to accidents, conflicts, claims or disputes"
+          ],
+          "context_before": [
+            "Name"
+          ],
+          "context_after": [
+            "h. Users participating in Uber’s referral programs. For example, if you are referred to Uber by another user, we receive your data from that user."
+          ],
+          "changed_words": 33
+        },
+        {
+          "removed": [],
+          "added": [
+            "First and last name"
+          ],
+          "context_before": [
+            "h. Users participating in Uber’s referral programs. For example, if you are referred to Uber by another user, we receive your data from that user."
+          ],
+          "context_after": [
+            "Contact info"
+          ],
+          "changed_words": 4
+        },
+        {
+          "removed": [
+            "First and last name"
+          ],
+          "added": [
+            "i. Third-party fleet/taxi operators. When you request a trip operated by a third-party fleet/taxi operator, we may receive booking and trip data to allow Uber to collect relevant fees.",
+            "Date and time",
+            "Pickup and dropoff addresses",
+            "Distance traveled"
+          ],
+          "context_before": [
+            "Contact info"
+          ],
+          "context_after": [
+            "B. How we use data"
+          ],
+          "changed_words": 40
+        },
+        {
+          "removed": [
+            "For marketing and advertising"
+          ],
+          "added": [
+            "For marketing and advertising, and tailored and relevant promotions"
+          ],
+          "context_before": [
+            "To enhance the safety and security of our users and services, and to prevent and detect fraud"
+          ],
+          "context_after": [
+            "To enable communications between users"
+          ],
+          "changed_words": 7
+        },
+        {
+          "removed": [
+            "1. To provide our services. Uber uses data to provide, personalize, maintain, and improve our products and services."
+          ],
+          "added": [
+            "1. To provide our products and services. Uber uses data to provide, personalize, maintain, and improve our products and services. To learn about how Uber’s pricing works, see Uber’s pricing process here."
+          ],
+          "context_before": [
+            "In connection with legal proceedings"
+          ],
+          "context_after": [
+            "Data uses"
+          ],
+          "changed_words": 14
+        },
+        {
+          "removed": [],
+          "added": [
+            "Enabling Women Preferences",
+            "Enabling age-restricted services, such as Uber for teens and Uber Kids, or delivery of age-restricted items"
+          ],
+          "context_before": [
+            "Enabling accessibility features"
+          ],
+          "context_after": [
+            "Enabling features that involve account linking, such as linking with Uber partners’ loyalty programs"
+          ],
+          "changed_words": 19
+        },
+        {
+          "removed": [
+            "Ratings"
+          ],
+          "added": [
+            "Identity verification information",
+            "Location",
+            "User contentRatings and/or feedback"
+          ],
+          "context_before": [
+            "Device"
+          ],
+          "context_after": [
+            "c. Calculating rider/recipient prices and driver/delivery person fares."
+          ],
+          "changed_words": 9
+        },
+        {
+          "removed": [
+            "Trip/order"
+          ],
+          "added": [
+            "Trip or order detailsDate and time",
+            "Requested pickup and dropoff addresses",
+            "Estimated time and distance",
+            "Restaurant or merchant location",
+            "Order value"
+          ],
+          "context_before": [
+            "Location"
+          ],
+          "context_after": [
+            "d. Processing payments and enabling payment and e-money products such as Uber Money."
+          ],
+          "changed_words": 22
+        },
+        {
+          "removed": [
+            "Account"
+          ],
+          "added": [
+            "AccountTax ID (only in certain jurisdictions, where required by local regulations)"
+          ],
+          "context_before": [
+            "d. Processing payments and enabling payment and e-money products such as Uber Money."
+          ],
+          "context_after": [
+            "Data from other sources"
+          ],
+          "changed_words": 12
+        },
+        {
+          "removed": [
+            "Trip/order"
+          ],
+          "added": [
+            "Trip/order info",
+            "Device (including IP address, where required by local regulations)"
+          ],
+          "context_before": [
+            "Demographics"
+          ],
+          "context_after": [
+            "e. Personalizing your account. For example, we may present you with personalized restaurant or food recommendations, or trip suggestions, based on your prior orders, trips and delivery location."
+          ],
+          "changed_words": 10
+        },
+        {
+          "removed": [
+            "Trip/order",
+            "Usage"
+          ],
+          "added": [
+            "Trip/order info",
+            "Usage data",
+            "Demographics (including age and gender)"
+          ],
+          "context_before": [
+            "Location"
+          ],
+          "context_after": [
+            "f. Providing you with trip or delivery updates and generating receipts."
+          ],
+          "changed_words": 7
+        },
+        {
+          "removed": [],
+          "added": [
+            "Account Tax ID (only in certain jurisdictions, where required by local regulations)",
+            "Trip/order info",
+            "g. Informing you of changes to our terms, services or policies."
+          ],
+          "context_before": [
+            "f. Providing you with trip or delivery updates and generating receipts."
+          ],
+          "context_after": [
+            "Account"
+          ],
+          "changed_words": 25
+        },
+        {
+          "removed": [
+            "Trip/order",
+            "g. Informing you of changes to our terms, services, or policies.",
+            "Account",
+            "Trip/order"
+          ],
+          "added": [
+            "Trip/order info"
+          ],
+          "context_before": [
+            "Account"
+          ],
+          "context_after": [
+            "h. Performing necessary operations to maintain our services, including to troubleshoot software bugs and operational problems."
+          ],
+          "changed_words": 14
+        },
+        {
+          "removed": [
+            "Usage",
+            "2. For safety, security, and fraud prevention and detection. We use data to help maintain the safety and security of our services and users."
+          ],
+          "added": [
+            "Usage data",
+            "2. For safety, security, and fraud prevention and detection. We use your data to help maintain the safety and security of our services and users."
+          ],
+          "context_before": [
+            "Device"
+          ],
+          "context_after": [
+            "Data uses"
+          ],
+          "changed_words": 2
+        },
+        {
+          "removed": [
+            "a. Verifying your account, identity or compliance with safety requirements. This includes:"
+          ],
+          "added": [
+            "a. Verifying your account, identity, eligibility or compliance with safety requirements. This includes:"
+          ],
+          "context_before": [
+            "Data used includes"
+          ],
+          "context_after": [
+            "Verifying that you are who you say you are by using the account information you provide during signup (such as name, contact information, date of birth or payment information) alongside insights from identity and fraud prevention third-party databases"
+          ],
+          "changed_words": 3
+        },
+        {
+          "removed": [
+            "Verifying your age and that your account is being used by you and not someone else by:Collecting your ID number and/or a photo of your ID, and completing a verification to confirm that the ID is valid, unaltered and that no other account is associated with that document*",
+            "Collecting a real-time selfie that we compare against the photo on your ID or your profile photo to confirm that the photos are of the the same person*",
+            "Verifying your identity and/or age by collecting a photo of your ID when you rent a bike or scooter, receive delivery of age-restricted items like alcohol, tobacco or cannabis, or use products like Uber Rent and Uber Connect"
+          ],
+          "added": [
+            "Verifying your age and that your account is being used by you and not someone else by:",
+            "Collecting your ID number and/or a photo of your ID, and completing a verification to confirm that the ID is valid, unaltered and that no other account is associated with that document*",
+            "Collecting a real-time selfie that we compare against the photo on your ID or your profile photo to confirm that the photos are of the same person*",
+            "Verifying your age by collecting age signals from mobile operating systems or app stores",
+            "Verifying your identity and/or age by collecting a photo of your ID when you rent a bike or scooter, receive delivery of age-restricted items like alcohol, tobacco or cannabis, or use products like Uber Rent and Uber Courier"
+          ],
+          "context_before": [
+            "Verifying that you are who you say you are by using the account information you provide during signup (such as name, contact information, date of birth or payment information) alongside insights from identity and fraud prevention third-party databases"
+          ],
+          "context_after": [
+            "Verifying, when you rent a bike or scooter through Uber, that you are wearing a helmet, or other mandatory safety gear, by collecting a real-time selfie and using object verification technology"
+          ],
+          "changed_words": 20
+        },
+        {
+          "removed": [
+            "Account",
+            "Data from other sources (third-party databases)",
+            "Demographics",
+            "Identity verificationIn-vehicle recordings",
+            "User content",
+            "b. Preventing, detecting, and combating fraud, including by Guest Users.",
+            "Account",
+            "Communications between users",
+            "Data from other sources (driver data)",
+            "Demographics",
+            "Device",
+            "Identity verification",
+            "Location",
+            "Trip/order",
+            "Usage",
+            "c. Predicting and helping avoid pairings of users that may result in increased risk of conflict,* or where one user has previously given the other a low (for instance, one star) rating.",
+            "Account",
+            "Trip/order (including cancellation rates)",
+            "Usage",
+            "User content (ratings and reported incidents)",
+            "d. Providing live support from safety experts during trips or deliveries.",
+            "Account (phone, user name, vehicle details)",
+            "Location",
+            "Trip/order",
+            "User content",
+            "e. Enforcing Uber’s Terms and Conditions, Community Guidelines, and other policies and standards that are communicated to you.",
+            "Account",
+            "Communications",
+            "Data from other sources (driver data)",
+            "Device",
+            "Identity verification",
+            "In-vehicle recordings",
+            "Location",
+            "Trip/order",
+            "Usage",
+            "3. For marketing and advertising. Uber uses data (except Guest Users’ data) to market its services, and those of Uber partners.",
+            "Data uses",
+            "Data used includes",
+            "a. Personalizing marketing and ads relating to Uber products and services, and those offered by other companies. For example, Uber may:",
+            "Use your personal data to understand your interests, preferences, or characteristics about you, and personalize ads we show you.",
+            "Send push notifications suggesting your favorite destinations or merchants, or in-app messages offering discounts or promotions for products or merchants similar to those you’ve previously ordered.",
+            "Display personalized ads on Uber or other companies’ apps or websites. To do this, Uber builds groups, or audiences, based on your interests, preferences, or characteristics, and prioritizes what ad to show you based on what audience our advertisers want to reach.",
+            "Personalize sponsored listings, discounts or promotions for restaurants and merchants available on Uber."
+          ],
+          "added": [
+            "Verifying your compliance with autonomous mobility safety requirements"
+          ],
+          "context_before": [
+            "Verifying your eligibility to subscribe to an Uber One for Students membership"
+          ],
+          "context_after": [
+            "Account"
+          ],
+          "changed_words": 292
+        },
+        {
+          "removed": [
+            "Demographics (including inferred gender)",
+            "Device",
+            "Location",
+            "Trip/order",
+            "Usage",
+            "b. Displaying ads that are targeted based on data about your current trip or delivery request, including time of request and services requested. For example, if you request a trip to a supermarket, we may display in-app ads for third-party products that may be available at that supermarket.",
+            "Account",
+            "Data from other sources",
+            "Demographics (including inferred gender)",
+            "Device",
+            "Location",
+            "Trip/order info",
+            "Usage",
+            "c. Measuring the effectiveness of marketing and ads, and optimizing our advertising and marketing campaigns. For example, Uber may:",
+            "Use your data to determine whether your usage of our apps and websites can be attributed to specific marketing campaigns about Uber products and services.",
+            "Use data about your interaction with ads to help our advertisers understand the performance of their ad campaigns served by Uber.",
+            "Account",
+            "Device",
+            "Usage",
+            "4. To enable communications between users.",
+            "Data uses",
+            "Data used includes",
+            "For example, a driver may message or call you to confirm a pickup location, you may call a driver to retrieve a lost item, or a restaurant or delivery person may contact you with information about your order.",
+            "Account",
+            "Device",
+            "Usage",
+            "5. For customer support.",
+            "Data uses",
+            "Data used includes",
+            "This includes investigating and addressing user concerns, including investigating user reported misconduct (such as inappropriate messages or fraud), monitoring and improving our customer support responses and processes, and identifying potential participants in research studies relating to customer support issues. Uber may use GenAI tools for these purposes.",
+            "Account",
+            "Communications",
+            "Device",
+            "Identity verification info",
+            "Data from other sources",
+            "Location",
+            "Usage",
+            "User content",
+            "Trip/order",
+            "In-vehicle recordings",
+            "6. For research and development.",
+            "Data uses",
+            "Data used includes",
+            "We use data for analysis, research and product development, including training machine learning models. This helps us make our services more convenient and easy to use, enhance the safety and security of our services, and develop new services and features."
+          ],
+          "added": [
+            "Demographics",
+            "Identity verification",
+            "Autonomous vehicle recordings",
+            "b. Preventing, detecting, and combating fraud, including by Guest Users. This includes:",
+            "Conducting document and identity verification checks to prevent fraudulent account creation",
+            "Cross-comparing user-submitted ID documents, profile photos and selfies to detect duplicate accounts and prevent previously deactivated users from regaining access to our platforms"
+          ],
+          "context_before": [
+            "Data from other sources"
+          ],
+          "context_after": [
+            "Account"
+          ],
+          "changed_words": 355
+        },
+        {
+          "removed": [
+            "Usage"
+          ],
+          "added": [
+            "Trip/order info",
+            "Usage data",
+            "c. Predicting and helping avoid pairings of users that may result in increased risk of conflict,* or where one user has previously given the other a low (for instance, one-star) rating.",
+            "Account",
+            "Location",
+            "Trip/order info",
+            "Usage data",
+            "User contentRatings and/or feedback",
+            "Communications",
+            "d. Providing live support, including from safety experts during trips or deliveries.",
+            "Account",
+            "Location",
+            "Trip/order info",
+            "Communications",
+            "Autonomous vehicle recordings",
+            "e. Enforcing Uber’s Terms and Conditions, Community Guidelines, and other policies and standards that are communicated to you.",
+            "Account",
+            "Communications",
+            "Data from other sources (including driver data)",
+            "Device",
+            "Identity verification",
+            "Autonomous vehicle recordings",
+            "Location",
+            "Trip/order info",
+            "Usage data"
+          ],
+          "context_before": [
+            "Location"
+          ],
+          "context_after": [
+            "User content"
+          ],
+          "changed_words": 103
+        },
+        {
+          "removed": [
+            "Trip/order",
+            "In-vehicle recordings"
+          ],
+          "added": [
+            "3. For marketing, advertising, and promotions. Uber uses data (except Guest Users’ data) to market its services, and those of Uber partners, and to provide tailored and relevant promotions. You can opt out of such uses via the settings described in Section III, \"Choice and Transparency.\"",
+            "Data uses",
+            "Data used includes",
+            "a. Personalizing ads relating to Uber products and services, and those offered by other companies. Learn more about ads here. For example, Uber may:",
+            "Use your personal data to understand your interests, preferences, or characteristics about you, and personalize ads we show you on Uber's or our partner's apps and websites",
+            "To do this, Uber builds groups, or audiences, based on your interests, preferences, or characteristics, and prioritizes what ad to show you based on what audience our advertisers want to reach. This may involve sharing data with ad partners, as described in the “Data sharing and disclosures” section below",
+            "Personalize sponsored listings for restaurants and merchants available on Uber",
+            "Account",
+            "Demographics (including age and inferred gender)",
+            "Device",
+            "Location",
+            "Trip/order info",
+            "Data from other sources",
+            "Usage data",
+            "b. Displaying ads that are targeted based on data about your current trip or delivery request, including time of request and services requested. For example, if you request a trip to a supermarket, we may display in-app ads for third-party products that may be available at that supermarket.",
+            "Account",
+            "Device",
+            "Location",
+            "Trip/order info",
+            "c. Personalizing marketing campaigns and marketing communications (email, in app, push, etc.) regarding Uber’s products and services (other than promotions or discounts). For example, Uber may use your personal data to:",
+            "Announce the launch of new products or features that may be of interest to you",
+            "Recommend products and services that you have not used, or have not used recently, that may be of interest to you",
+            "Account",
+            "Location",
+            "Device",
+            "Data from other sources",
+            "Demographics (including age and inferred gender)",
+            "Trip/order info",
+            "Usage data",
+            "d. Measuring the effectiveness of marketing and ads, and optimizing our advertising and marketing campaigns. For example, Uber may:",
+            "Use your data to determine whether your usage of our apps and websites can be attributed to specific marketing campaigns about Uber products and services",
+            "Use data about your interaction with ads to help our advertisers understand the performance of their ad campaigns served by Uber",
+            "Account",
+            "Device",
+            "Usage data",
+            "e. Personalizing promotions and discounts relating to Uber products and services, and those offered in connection with merchants and other partners. Uber does not use protected or sensitive characteristics—such as race, ethnicity, gender, disability status, or political affiliation—as inputs to set promotions. For example, Uber may:",
+            "Use your trip or order history and your usage data to offer you personalized promotions and discounts on rides and orders, including to determine which promotional offers may be most relevant to you",
+            "Share your preferences and relevant order history with merchants on our platform to enable them to offer you relevant promotions and discounts for their offerings",
+            "Offer promotions in connection with merchants or other partners based on eligibility criteria applicable to the offer, which may include the products or services you use",
+            "Account",
+            "Location",
+            "Trip/order info",
+            "Usage data",
+            "Data from other sources",
+            "Device Operating systems and versions",
+            "User content",
+            "Communications",
+            "4. To enable communications between users.",
+            "Data uses",
+            "Data used includes",
+            "For example, a driver may message or call you to confirm a pickup location, you may call a driver to retrieve a lost item, or a restaurant or delivery person may contact you with information about your order.",
+            "Account",
+            "Device",
+            "Communications",
+            "Trip/order info",
+            "Usage data",
+            "5. For customer support.",
+            "Data uses",
+            "Data used includes",
+            "This includes investigating and addressing user questions and concerns, including investigating user reported misconduct (such as inappropriate messages or fraud), monitoring and improving our customer support responses and processes, and identifying potential participants in research studies relating to customer support issues. Uber may use GenAI tools for these purposes.",
+            "Account",
+            "Communications",
+            "Data from other sources",
+            "Device",
+            "Identity verification",
+            "Location",
+            "Usage data",
+            "User content",
+            "Trip/order info",
+            "Autonomous vehicle recordings",
+            "6. For research and development.",
+            "Data uses",
+            "Data used includes",
+            "We use data for analysis, research and product development, including training machine learning models. This includes developing AI tools to help autonomous vehicles available on the Uber platform recognize objects and motion, helping ensure a safer rider experience and enabling fast, effective remote assistance and in-cabin support at scale.",
+            "This helps us make our services more convenient and easy to use, enhance the safety and security of our services, and develop new services and features.",
+            "Account",
+            "Communications",
+            "Data from other sources",
+            "Demographics",
+            "Device",
+            "Identity verification",
+            "Location",
+            "Usage data",
+            "User content",
+            "Trip/order info",
+            "Autonomous vehicle recordings"
+          ],
+          "context_before": [
+            "User content"
+          ],
+          "context_after": [
+            "7. For non-marketing communications."
+          ],
+          "changed_words": 769
+        },
+        {
+          "removed": [
+            "Usage"
+          ],
+          "added": [
+            "Usage data"
+          ],
+          "context_before": [
+            "Location"
+          ],
+          "context_after": [
+            "User content"
+          ],
+          "changed_words": 1
+        },
+        {
+          "removed": [
+            "Trip/order",
+            "In-vehicle recordings"
+          ],
+          "added": [
+            "Trip/order info",
+            "Autonomous vehicle recordings"
+          ],
+          "context_before": [
+            "User content"
+          ],
+          "context_after": [
+            "C. Core automated processes"
+          ],
+          "changed_words": 4
+        },
+        {
+          "removed": [
+            "Uber relies on automated processes to enable essential parts of our services, including matching (pairing users requesting and providing transportation and/or delivery services), pricing (calculating the amount owed for such services) and fraud detection and prevention. These processes allow Uber to provide a seamless, and safe, experience to millions of users globally every day.",
+            "This section describes how automated matching, pricing, and fraud prevention and detection processes work, including how they impact your Uber experience and the personal and non-personal data used to enable these processes."
+          ],
+          "added": [
+            "Uber relies on automated processes to enable essential parts of our services, including matching (pairing users requesting and providing transportation and/or delivery services), pricing (calculating the fare for a service and fraud detection and prevention. These processes allow Uber to provide a seamless, and safe, experience to millions of users globally every day.",
+            "This section gives an overview of how automated matching, pricing, and fraud prevention and detection processes work, including how they impact your Uber experience and the personal and non-personal data used to enable these processes."
+          ],
+          "context_before": [
+            "Uber uses automated processes to enable certain parts of our products and services, including functions essential for service delivery and user safety such as matching, pricing and fraud prevention and detection."
+          ],
+          "context_after": [
+            "You may contact Uber here if you have questions or concerns regarding these processes."
+          ],
+          "changed_words": 12
+        },
+        {
+          "removed": [
+            "The trip or delivery request is then communicated to the driver/delivery person matched through this process. Once a trip or order is accepted, we send confirmation of the match to you and the driver/delivery person.",
+            "We are constantly refining our matching process to provide the best experience to all users on our platform and may consider different factors depending on the location where you use Uber."
+          ],
+          "added": [
+            "The trip or delivery request is then communicated to the drivers/delivery people matched through this process. Once a trip or order is accepted, we send confirmation of the match to you and the driver/delivery person.",
+            "We continually refine our matching process to provide the best experience to all users on our platform and may consider different factors depending on the location where you use Uber."
+          ],
+          "context_before": [
+            "The matching process is triggered when you request transportation or deliveries. Our algorithms then evaluate various factors to determine the best match, including your location, requested destination, the proximity and availability of drivers or delivery people, traffic conditions, and historical data (including, in some markets, whether you and a driver have previously reported having negative experiences with each other)."
+          ],
+          "context_after": [
+            "Additional information on Uber’s matching process is available here."
+          ],
+          "changed_words": 9
+        },
+        {
+          "removed": [],
+          "added": [
+            "Real-time demand"
+          ],
+          "context_before": [
+            "Availability and proximity of drivers or delivery people"
+          ],
+          "context_after": [
+            "Time of day"
+          ],
+          "changed_words": 2
+        },
+        {
+          "removed": [
+            "Historical data such as traffic patterns and seasonal trends",
+            "Your price may also vary depending on tolls or surcharges incurred, tips, discounts, promotions and subscriptions, and route-based adjustments.",
+            "The price may also vary depending on surge pricing, which automatically goes into effect when there are more Riders in a given area than available drivers. This encourages more drivers to serve the busy area over time and shifts Rider demand, to maintain reliability and restore balance."
+          ],
+          "added": [
+            "Historical data such as traffic patterns, seasonal trends, and long-term rider demand patterns across routes and areas of a city.",
+            "The price may vary depending on surge pricing, which automatically goes into effect when there are more Riders in a given area than available drivers. This encourages more drivers to serve the busy area over time and shifts Rider demand, to maintain reliability and restore balance."
+          ],
+          "context_before": [
+            "Traffic conditions"
+          ],
+          "context_after": [
+            "Additional information on Uber’s pricing process is available here."
+          ],
+          "changed_words": 35
+        },
+        {
+          "removed": [
+            "These tools look for patterns that may indicate fraudulent behavior, such as those that vary significantly from typical user behavior. To do this, Uber performs real-time monitoring of information collected from or generated by users, including location data, payment information, and Uber usage. We also examine historical data and compare it against real-time data to help detect suspicious behavior."
+          ],
+          "added": [
+            "These tools look for patterns that may indicate fraudulent behavior, such as those that vary significantly from typical user behavior. To do this, Uber performs real-time monitoring of information collected from or generated by users, including location data, payment information, and usage data. We also examine historical data and compare it against real-time data to help detect suspicious behavior."
+          ],
+          "context_before": [
+            "3. Fraud prevention and detectionUber uses algorithms to prevent and detect fraud against Uber or our users. This includes efforts to monitor for account takeovers, suspicious user behaviors, and unauthorized access attempts, including by third-party aggregators."
+          ],
+          "context_after": [
+            "Uber may limit your access to its services, or require that you undertake a particular action such as verifying your identity before allowing such access, if it detects potential fraudulent activity."
+          ],
+          "changed_words": 4
+        },
+        {
+          "removed": [
+            "Rating"
+          ],
+          "added": [
+            "Profile photo",
+            "Phone number",
+            "Account type",
+            "Settings",
+            "Ratings"
+          ],
+          "context_before": [
+            "Account First name"
+          ],
+          "context_after": [
+            "Pickup and/or dropoff locations"
+          ],
+          "changed_words": 9
+        },
+        {
+          "removed": [
+            "Settings (including accessibility settings) and preferences"
+          ],
+          "added": [],
+          "context_before": [
+            "Pickup and/or dropoff locations"
+          ],
+          "context_after": [
+            "Other Riders during shared rides or gift recipients"
+          ],
+          "changed_words": 6
+        },
+        {
+          "removed": [],
+          "added": [
+            "Phone Number"
+          ],
+          "context_before": [
+            "AccountName"
+          ],
+          "context_after": [
+            "Order infoDelivery address (including with restaurants/merchants that use their own delivery people to fulfill your order)"
+          ],
+          "changed_words": 2
+        },
+        {
+          "removed": [
+            "User content Feedback"
+          ],
+          "added": [
+            "User content Ratings and/or feedback"
+          ],
+          "context_before": [
+            "Special instructions, allergies or food preferences"
+          ],
+          "context_after": [
+            "Photos submitted for purposes of customer support"
+          ],
+          "changed_words": 4
+        },
+        {
+          "removed": [
+            "Ratings"
+          ],
+          "added": [
+            "Tip amount"
+          ],
+          "context_before": [
+            "Photos submitted for purposes of customer support"
+          ],
+          "context_after": [
+            "The owner of any Uber account you use. This includes if you use a Senior account, an Uber for teens account, or any account linked to a Family profile. This also includes if you request or receive a ride or delivery service as a Guest User."
+          ],
+          "changed_words": 3
+        },
+        {
+          "removed": [],
+          "added": [
+            "For voucher and other sponsored ride programs, we may share information with the sponsoring organization where necessary to administer benefits, prevent fraud (including in healthcare or pharmaceutical programs), or satisfy applicable government programs or other legal requirements."
+          ],
+          "context_before": [
+            "In addition, if you create an account using an email address affiliated with an Uber for Business account owner (i.e., your employer), we may share your account data (such as name and email address) with such account owner, to help you expense trips or orders to that Uber for Business account.* We may also share information with that account owner about issues involving your trip, such as safety incidents or complaints."
+          ],
+          "context_after": [
+            "Account"
+          ],
+          "changed_words": 37
+        },
+        {
+          "removed": [
+            "Trip/order"
+          ],
+          "added": [
+            "Trip/order info",
+            "Location",
+            "Communications",
+            "DemographicsAge or date of birth"
+          ],
+          "context_before": [
+            "Account"
+          ],
+          "context_after": [
+            "Other recipients in your group order"
+          ],
+          "changed_words": 8
+        },
+        {
+          "removed": [
+            "People who refer you to Uber. We may share your data as necessary to determine their referral bonus",
+            "Trip/orderTrip count"
+          ],
+          "added": [
+            "People who refer you to Uber. We may share your data as necessary to determine their referral bonus.",
+            "Trip/order infoTotal trips/orders"
+          ],
+          "context_before": [
+            "Special instructions or allergies information"
+          ],
+          "context_after": [
+            "Other Uber Eats users. We share your data if you post a review of a restaurant or create a List of your favorite restaurants on Uber Eats and set sharing of the List to “Public.”"
+          ],
+          "changed_words": 7
+        },
+        {
+          "removed": [
+            "User contentUser created Lists or reviews",
+            "2. Upon request or with your consent",
+            "This may include sharing data with:"
+          ],
+          "added": [
+            "User contentUser-created Lists or reviews",
+            "2. Upon request or with your consent. This may include sharing data with:"
+          ],
+          "context_before": [
+            "Account First name"
+          ],
+          "context_after": [
+            "Recipient"
+          ],
+          "changed_words": 5
+        },
+        {
+          "removed": [
+            "Trip/order",
+            "Uber business partners. We share data with companies whose apps or websites you access through Uber, including for purposes of promotions, contests or specialized services.",
+            "Depending on the app or website you access through Uber, and for what purpose, may include:",
+            "Account",
+            "Device",
+            "Trip/order",
+            "Emergency services. We enable you to share your data with police, fire, and ambulance services in the event of an emergency or after certain incidents."
+          ],
+          "added": [
+            "Trip/order info",
+            "Uber business partners. We share data with companies whose apps or websites you access through Uber, or that integrate with our services. This includes sharing data for purposes of promotions or contests, or specialized services provided by micromobility operators, delivery service providers, and other third-party mobile applications.",
+            "The information shared with business partners varies depending on the specific app, website, or integration you access or use through Uber. Uber will inform you of the categories of data shared and the corresponding processing purposes prior to or at the time of sharing.",
+            "Third-party fleet/taxi operators. When you request a ride operated by a third-party fleet/taxi operator, we may share your trip details with them and their drivers so they can fulfill your ride.",
+            "Account Name",
+            "Phone number",
+            "Trip/order infoRequested pickup/dropoff",
+            "Emergency services. We enable you to share your data with police, fire and ambulance services in the event of an emergency or after certain incidents."
+          ],
+          "context_before": [
+            "Location"
+          ],
+          "context_after": [
+            "For more information, please go to the “Choice and transparency” and “Emergency data sharing” sections below."
+          ],
+          "changed_words": 114
+        },
+        {
+          "removed": [
+            "Trip/orderRequested pickup/dropoff",
+            "Insurance companies. If you are involved in an incident, or report or submit a claim to an insurance company relating to Uber’s services, Uber will share data with that insurance company for the purpose of adjusting or handling that claim."
+          ],
+          "added": [
+            "Trip/order infoRequested pickup/dropoff",
+            "Insurance companies. If you are involved in an incident, or report or submit a claim to an insurance company relating to Uber’s services, Uber will share data with that insurance company and/or Uber’s insurance carriers for the purpose of adjusting or handling that claim."
+          ],
+          "context_before": [
+            "Location"
+          ],
+          "context_after": [
+            "Data necessary to adjust or handle the claim, which may include:"
+          ],
+          "changed_words": 7
+        },
+        {
+          "removed": [
+            "Trip/order",
+            "Usage",
+            "User content"
+          ],
+          "added": [
+            "Trip/order info",
+            "Usage Data",
+            "Data from other sources",
+            "Autonomous vehicle recordings"
+          ],
+          "context_before": [
+            "Location"
+          ],
+          "context_after": [
+            "Merchants or restaurants. If you create or add a restaurant or merchant loyalty membership number to your user account, we share that data with the restaurant/merchant when you place an order with them."
+          ],
+          "changed_words": 11
+        },
+        {
+          "removed": [
+            "Delivery address"
+          ],
+          "added": [],
+          "context_before": [
+            "AccountContact"
+          ],
+          "context_after": [
+            "First and last name"
+          ],
+          "changed_words": 2
+        },
+        {
+          "removed": [
+            "Order",
+            "3. With Uber service providers and business partners",
+            "These include the third parties, or categories of third parties, listed below."
+          ],
+          "added": [
+            "Order infoDelivery address",
+            "3. With Uber service providers and business partners. These include the third parties, or categories of third parties, listed below."
+          ],
+          "context_before": [
+            "Restaurant/merchant loyalty membership info"
+          ],
+          "context_after": [
+            "Accountants, consultants, lawyers, and other professional service providers."
+          ],
+          "changed_words": 4
+        },
+        {
+          "removed": [
+            "Ad intermediaries, such as Criteo, Google, Rokt, The Trade Desk, TripleLift and others. We share data - including advertising or device identifier, hashed email address, approximate location, current trip or order information, and ad interaction data - with these intermediaries to enable their services and for such other purposes as are disclosed in their privacy notices. You may opt out from ad personalization here. For more information regarding these intermediaries’ privacy practices, including how to submit requests to them relating to their handling of personal data, please go to their privacy notices linked above."
+          ],
+          "added": [
+            "Ad intermediaries, such as Criteo, Google, Rokt, The Trade Desk, TripleLift and others. We share data—including advertising or device identifier, hashed email address, approximate location, current trip or order information, and ad interaction data—with these intermediaries to enable their services and for such other purposes as are disclosed in their privacy notices. You may opt out from ad personalization here. For more information regarding these intermediaries’ privacy practices, including how to submit requests to them relating to their handling of personal data, please go to their privacy notices linked above.",
+            "AI model developers to whom Uber sells recordings of your calls with Uber customer support for use in training their own models.* You may opt out of the “sale” or “sharing” of your personal information here."
+          ],
+          "context_before": [
+            "Uber will not sell or share your phone number with any third party to send you marketing or promotional text messages. Specifically, text messaging originator opt-in data and consent will not be shared with any third parties. This excludes service providers who assist us solely in executing and delivering our own text messaging services."
+          ],
+          "context_after": [
+            "Cloud storage providers."
+          ],
+          "changed_words": 44
+        },
+        {
+          "removed": [
+            "Third-party service providers and partners that integrate with Uber’s apps, including providers of bikes and scooters such as Lime and Tembici, providers of delivery services, such as iFood, and providers of third-party mobile applications.",
+            "Third-party vehicle suppliers (fleet and rental partners) and fleet depot operators."
+          ],
+          "added": [
+            "Third-party vehicle suppliers (fleet and rental partners)."
+          ],
+          "context_before": [
+            "Service providers that provide us with artificial intelligence and machine learning tools and services."
+          ],
+          "context_after": [
+            "Loyalty program partners that provide points or rewards on eligible rides and Uber Eats orders according to their respective terms."
+          ],
+          "changed_words": 40
+        },
+        {
+          "removed": [
+            "for as long as you maintain your Uber account (i.e., the life of your account) where it is necessary in order for Uber to provide its service. This includes account information, like your first and last name, email, phone number and payment information."
+          ],
+          "added": [
+            "for as long as you maintain your Uber account (i.e., the life of your account) where it is necessary in order for Uber to provide its services. This includes account information, like your first and last name, email, phone number and payment information."
+          ],
+          "context_before": [
+            "For example, we retain your data:"
+          ],
+          "context_after": [
+            "for 7 years from collection (unless you first delete your Uber account) if necessary for purposes of Uber’s tax, insurance, legal or regulatory requirements; subject to Uber’s legitimate interests in defending against, or asserting, legal claims; or where necessary for purposes such as research and development."
+          ],
+          "changed_words": 2
+        },
+        {
+          "removed": [
+            "Trip/Order"
+          ],
+          "added": [
+            "Trip/Order Information"
+          ],
+          "context_before": [
+            "The sooner of life of account or 7 years"
+          ],
+          "context_after": [
+            "The sooner of life of account or 7 years"
+          ],
+          "changed_words": 1
+        },
+        {
+          "removed": [
+            "Where Uber does not need to retain your data in order for Uber to provide its services, or for purposes of our tax, insurance, legal or regulatory requirements, we will delete your data once no longer necessary for the purposes for which we collected it. Such periods vary depending on the type of data, and the purposes for which we collected it. For example, we generally delete certain information that we use to display personalized marketing and advertising to you after approximately one year, if not sooner."
+          ],
+          "added": [
+            "Where Uber does not need to retain your data in order for Uber to provide its services, or for purposes of our tax, insurance, legal or regulatory requirements, we will delete your data once no longer necessary for the purposes for which we collected it. Such periods vary depending on the type of data, and the purposes for which we collected it."
+          ],
+          "context_before": [
+            "The sooner of life of account or 7 years"
+          ],
+          "context_after": [
+            "You may request that we delete your account through the Privacy menus in the Uber app, or through Uber’s website (Riders and Order Recipients here; Guest Users here)."
+          ],
+          "changed_words": 25
+        },
+        {
+          "removed": [
+            "Most mobile device platforms (such as iOS and Android) have defined certain types of device data that apps cannot access without the device owner’s permission, and these platforms have different methods for how that permission can be obtained."
+          ],
+          "added": [
+            "Most mobile device platforms (such as iOS and Android) have defined certain types of device data that apps cannot access without the device owner’s permission, and these platforms have different methods for how that permission can be obtained. You should check the available settings on your device, or check with your provider."
+          ],
+          "context_before": [
+            "2. Device permissions"
+          ],
+          "context_after": [
+            "3. In-app ratings pages"
+          ],
+          "changed_words": 14
+        },
+        {
+          "removed": [
+            "4. Marketing and advertising choices",
+            "Personalized marketing communications from UberYou can choose whether Uber may personalize marketing communications (such as emails, push notifications and in-app messages) about Uber products and services here or in the Ads and Data menu in Uber’s Privacy Center."
+          ],
+          "added": [
+            "4. Marketing, promotions and advertising choices",
+            "Personalized offers, promotions and marketing communications from Uber.You can choose whether Uber may personalize offers, promotions, ads and other marketing communications (such as emails, push notifications and in-app messages) about products and services available on Uber here or in the Ads and Data menu in Uber’s Privacy Center."
+          ],
+          "context_before": [
+            "You can find your average rating in the Account section of the Uber app, and also access a breakdown of your average rating in Uber’s Privacy Center."
+          ],
+          "context_after": [
+            "You may also choose here whether to receive any marketing emails or push notifications from Uber."
+          ],
+          "changed_words": 17
+        },
+        {
+          "removed": [
+            "Uber provides a variety of ways to learn about, control, and submit questions and comments about Uber’s handling of your data. In addition to the methods indicated below, you may also submit data requests via our Privacy Inquiry Form here, including if you are a Guest User or do not have an Uber account. You may also have additional rights regarding your data based on where you live. Please see the Overview section above for more information."
+          ],
+          "added": [
+            "Uber provides a variety of ways to learn about, control, and submit questions and comments about Uber’s handling of your data. In addition to the methods indicated below, you may also submit data requests via our Privacy Inquiry Form here. You may also have additional rights regarding your data based on where you live. Please see the “Overview” section above for more information."
+          ],
+          "context_before": [
+            "5. User data requests"
+          ],
+          "context_after": [
+            "Data access and portabilityDepending on where you are located, you may have the right to access your data and to portability of your data."
+          ],
+          "changed_words": 18
+        },
+        {
+          "removed": [
+            "Uber Technologies, Inc. is the sole controller of the data processed by Uber when you use Uber’s services globally, except where it is a joint controller with other Uber affiliates.",
+            "Uber Technologies, Inc. (“UTI”) is controller of the data processed by Uber when you use Uber’s services globally, except that:"
+          ],
+          "added": [
+            "Uber Technologies, Inc. is the sole controller of the data processed by Uber when you use Uber’s services globally, except where it is a joint controller with other Uber affiliates, or as otherwise described in the country-specific links in Section I above.",
+            "Uber Technologies, Inc. (\"UTI\") is the controller of the data processed by Uber when you use Uber's services globally, except where it is a joint controller with other Uber affiliates, as described below, or where another Uber entity is identified as the controller or joint-controller in the country-specific links in Section I above. In particular:"
+          ],
+          "context_before": [
+            "A. Data controllers and Data Protection Officer"
+          ],
+          "context_after": [
+            "UTI and UBR Pagos Mexico, S.A. de C.V., are controllers of the data of users of Uber’s payment and e-money services in Mexico."
+          ],
+          "changed_words": 55
+        },
+        {
+          "removed": [],
+          "added": [
+            "You may contact UTI by mail at 1725 3rd Street, San Francisco, CA 94158, United States."
+          ],
+          "context_before": [
+            "UTI and TYG Turkey Elektronik Ticaret Hizmetleri ve Yatırımları A.Ş. are joint controllers of the data processed when you use Uber Eats services in Türkiye."
+          ],
+          "context_after": [
+            "You may also contact Uber's Data Protection Officer at uber.com/privacy-dpo, or by mail to Uber B.V. (Burgerweeshuispad 301, 1076 HR Amsterdam, the Netherlands) regarding issues relating to Uber's processing of your personal data and your data protection rights."
+          ],
+          "changed_words": 16
+        },
+        {
+          "removed": [
+            "Data protection laws in some countries and areas, including the EEA, UK, Switzerland, Brazil, Türkiye and Nigeria, only allow Uber to use your data when certain circumstances defined under those laws apply. This is called having a “legal basis” for using your data. The applicability of these legal bases may depend on your location. The chart below indicates the legal bases that Uber has under those laws when they do apply, and it uses your data for the purposes described in this notice."
+          ],
+          "added": [
+            "Data protection laws in some countries and areas, including the EEA, UK, Switzerland, Brazil, Chile, Ecuador, Türkiye and Nigeria, only allow Uber to use your data when certain circumstances defined under those laws apply. This is called having a “legal basis” for using your data. The applicability of these legal bases may depend on your location. The chart below indicates the legal bases that Uber has under those laws when they do apply, and the data uses for which Uber relies on such legal bases."
+          ],
+          "context_before": [
+            "Legal obligation"
+          ],
+          "context_after": [
+            "Legal basis"
+          ],
+          "changed_words": 20
+        },
+        {
+          "removed": [
+            "Customer support"
+          ],
+          "added": [
+            "Providing customer support"
+          ],
+          "context_before": [
+            "Creating or updating your account"
+          ],
+          "context_after": [
+            "Enabling communications between you and your driver or delivery person"
+          ],
+          "changed_words": 3
+        },
+        {
+          "removed": [],
+          "added": [
+            "Sending non-marketing communications"
+          ],
+          "context_before": [
+            "Providing you with trip or delivery updates, generating receipts, and informing you of changes to our terms, services or policies"
+          ],
+          "context_after": [
+            "Consent"
+          ],
+          "changed_words": 3
+        },
+        {
+          "removed": [
+            "This legal basis applies when we notify you of how we will collect and use your data, and you voluntarily agree to that use of your data (in some cases, by enabling that collection and use through a device or Uber setting)."
+          ],
+          "added": [
+            "This legal basis applies when we notify you of how we will collect, share and use your data, and you voluntarily agree to that use of your data (in some cases, by enabling that collection and use through a device or Uber setting)."
+          ],
+          "context_before": [
+            "Consent"
+          ],
+          "context_after": [
+            "Where we rely on consent, you have the right to withdraw your consent at any time, in which case we will cease that collection and use of your data."
+          ],
+          "changed_words": 3
+        },
+        {
+          "removed": [],
+          "added": [
+            "Using cookies and similar technologies, as described in our Cookie Notice"
+          ],
+          "context_before": [
+            "Personalizing ads relating to products and services offered by other companies"
+          ],
+          "context_after": [
+            "Processing health data, or other sensitive data, depending on the region you live in"
+          ],
+          "changed_words": 11
+        },
+        {
+          "removed": [
+            "This legal basis applies when Uber has a legitimate interest for using your data (such as for purposes of safety, security, and fraud prevention and detection), its processing of data is necessary for that purpose, and the benefit of such purpose is not outweighed by risks to your privacy (such as because you would not expect Uber’s use of your data, or because it would prevent you from exercising your rights).",
+            "Displaying ads that are targeted based on data about your current trip or delivery request",
+            "Measuring the effectiveness of the marketing communications and ads",
+            "Non-marketing communications",
+            "Personalizing marketing communications and ads relating to Uber products and services, and those offered by other companies"
+          ],
+          "added": [
+            "This legal basis applies when Uber has a legitimate purpose for using your data (such as for purposes of safety, security, and fraud prevention and detection), its processing of data is necessary for that purpose, and the benefit of such purpose is not outweighed by risks to your privacy (such as because you would not expect Uber’s use of your data, or because it would prevent you from exercising your rights).",
+            "Displaying ads that are targeted based on limited, contextual, data such as your current trip or delivery request",
+            "Measuring the effectiveness of marketing communications and ads",
+            "Personalizing marketing communications and ads relating to products and services offered on the Uber apps and websites (including merchants’ products and listings on the Uber app)",
+            "Personalizing promotions and discounts for products and services offered on the Uber apps and websites (such as merchants’ products and listing on the Uber app)"
+          ],
+          "context_before": [
+            "Legitimate interests"
+          ],
+          "context_after": [
+            "Predicting and helping avoid pairings of users that may result in increased risk of conflict"
+          ],
+          "changed_words": 56
+        },
+        {
+          "removed": [
+            "Verifying your account, identity or compliance with safety requirements"
+          ],
+          "added": [
+            "Verifying your account, identity or compliance with safety requirements and Community Guidelines"
+          ],
+          "context_before": [
+            "Research and development"
+          ],
+          "context_after": [
+            "Legal obligation"
+          ],
+          "changed_words": 3
+        },
+        {
+          "removed": [
+            "Access. You have the right to access your personal data that is subject to Uber’s DPF certification. For information on how to exercise this right, please see “Choice and transparency” above.",
+            "Onward transfer. Uber is responsible for the transfer of personal data, subject to its certification to third parties. For information regarding the parties to whom Uber may transfer personal data, please see “Data sharing and disclosure\" above."
+          ],
+          "added": [
+            "Access. You have the right to access your personal data that is subject to Uber’s DPF certification. For information on how to exercise this right, please see “Choice and transparency” section above.",
+            "Onward transfer. Uber is responsible for the transfer of personal data, subject to its certification to third parties. For information regarding the parties to whom Uber may transfer personal data, please see “Data sharing and disclosure” section above."
+          ],
+          "context_before": [
+            "Scope. Uber’s DPF certification applies to personal data originating from the EEA, UK or Switzerland."
+          ],
+          "context_after": [
+            "Request from law enforcement. Uber is required under applicable law to share user data, including that which may be subject to Uber’s certification, pursuant to legal process or governmental request, including from law enforcement."
+          ],
+          "changed_words": 4
+        },
+        {
+          "removed": [
+            "You can learn more about the EU-US DPF and Swiss-US DPF here, and view Uber’s certification, including the scope of data subject to our certification, here."
+          ],
+          "added": [
+            "You can learn more about the EU-US DPF, the UK Extension to the EU-US DPF, and Swiss-US DPF here, and view Uber’s certification, including the scope of data subject to our certification, here."
+          ],
+          "context_before": [
+            "Questions and disputes. In compliance with the EU-US DPF, the UK Extension to the EU-US DPF, and the Swiss-US DPF, Uber commits to cooperate and comply respectively with the advice of the panel established by the EU data protection authorities (DPAs) and the UK Information Commissioner’s Office (ICO) and the Swiss Federal Data Protection and Information Commissioner (FDPIC) with regard to unresolved complaints concerning our handling of personal data received in reliance on the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF and the Swiss-U.S. DPF. You may contact Uber here with questions regarding our compliance with these Principles. You may also refer a complaint to your local data protection authority, and Uber will work with that authority to resolve that complaint. In certain circumstances, the DPF provides the right to invoke binding arbitration to resolve complaints not resolved by other means, as described in Annex I to the DPF Principles."
+          ],
+          "context_after": [
+            "D. Updates to this Privacy Notice"
+          ],
+          "changed_words": 9
+        },
+        {
+          "removed": [],
+          "added": [
+            "Previous version of the Privacy Notice"
+          ],
+          "context_before": [
+            "Use of our services after an update constitutes consent to the updated notice to the extent permitted by law."
+          ],
+          "context_after": [],
+          "changed_words": 6
+        }
+      ],
+      "ai": {
+        "headline": "Uber now sells recordings of customer support calls to AI developers",
+        "summary": "Uber's privacy policy now says it sells recordings of your calls with Uber customer support to AI model developers, who may use them to train their own models. The policy says you can opt out of the \"sale\" or \"sharing\" of your personal information through a link it provides. This is a new use of user content to train AI, so it is rated major even though an opt-out is offered.",
+        "severity": "major",
+        "categories": [
+          "ai_training",
+          "data_sharing",
+          "your_content"
+        ],
+        "what_you_can_do": "You may opt out of the \"sale\" or \"sharing\" of your personal information via the link in the policy.",
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "venmo",
+      "doc": "privacy",
+      "date": "2026-12-05",
+      "source": "daily",
+      "file": "policies/venmo/privacy.txt",
+      "changed_words": 31,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "Privacy Statement",
+            "User Agreement",
+            "Venmo Long Form Disclosure",
+            "Licenses",
+            "Consent",
+            "Cookies",
+            "Helpful Information",
+            "Approved Business Account Addendum",
+            "Mastercard Cardholder Agreement",
+            "Venmo Mastercard Privacy Policy",
+            "Cryptocurrency Terms & Conditions",
+            "Open Source Attribution"
+          ],
+          "context_before": [
+            "Venmo Legal Agreements"
+          ],
+          "context_after": [
+            "DATE EFFECTIVE: November 17, 2025"
+          ],
+          "changed_words": 31
+        }
+      ],
+      "ai": {
+        "headline": "Venmo adds a list of related legal agreements to its privacy page",
+        "summary": "Venmo's privacy policy page now includes a list of related legal documents, such as the User Agreement, Cryptocurrency Terms & Conditions, and Venmo Mastercard Privacy Policy. This appears to be a navigation or reference change, and the text provided does not show any new rules about how your data is used.",
+        "severity": "minor",
+        "categories": [
+          "legal"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    }
+  ]
+}
