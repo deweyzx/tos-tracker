@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-06",
+  "changes": [
+    {
+      "company": "snapchat",
+      "doc": "privacy",
+      "date": "2026-12-06",
+      "source": "daily",
+      "file": "policies/snapchat/privacy.txt",
+      "changed_words": 1,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "Privacy"
+          ],
+          "context_before": [],
+          "context_after": [
+            "Privacy Policy"
+          ],
+          "changed_words": 1
+        }
+      ],
+      "ai": {
+        "headline": "Snapchat adds a \"Privacy\" heading above its Privacy Policy title",
+        "summary": "Snapchat added the word \"Privacy\" above the \"Privacy Policy\" heading. This is a formatting change only and does not change what happens to users' data or rights.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "tiktok",
+      "doc": "privacy",
+      "date": "2026-12-06",
+      "source": "daily",
+      "file": "policies/tiktok/privacy.txt",
+      "changed_words": 2,
+      "hunks": [
+        {
+          "removed": [
+            "{\"region\":\"US-TTP2\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "added": [
+            "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "context_before": [
+            "{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\",\"domain\":\"https://mon16-normal-useast5.tiktokv.us\",\"pluginPathPrefix\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}"
+          ],
+          "context_after": [
+            "{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}"
+          ],
+          "changed_words": 2
+        }
+      ],
+      "ai": {
+        "headline": "TikTok's privacy page region setting changed from US-TTP2 to US-TTP",
+        "summary": "The only change in this page is a internal region code in the page's configuration data, changed from \"US-TTP2\" to \"US-TTP\". The text provided does not describe any new rules, data uses, or user rights, so this appears to be a technical or website-only update with no clear effect on users.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "tiktok",
+      "doc": "terms",
+      "date": "2026-12-06",
+      "source": "daily",
+      "file": "policies/tiktok/terms.txt",
+      "changed_words": 2,
+      "hunks": [
+        {
+          "removed": [
+            "{\"region\":\"US-TTP2\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "added": [
+            "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "context_before": [
+            "{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\",\"domain\":\"https://mon16-normal-useast5.tiktokv.us\",\"pluginPathPrefix\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}"
+          ],
+          "context_after": [
+            "{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}"
+          ],
+          "changed_words": 2
+        }
+      ],
+      "ai": {
+        "headline": "TikTok's terms page region code changed from US-TTP2 to US-TTP",
+        "summary": "The only change in this diff is a region identifier in the page's embedded technical settings, changed from \"US-TTP2\" to \"US-TTP.\" The text provided does not describe any change to the terms themselves, so it does not appear to affect users' data, rights, or obligations.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "venmo",
+      "doc": "privacy",
+      "date": "2026-12-06",
+      "source": "daily",
+      "file": "policies/venmo/privacy.txt",
+      "changed_words": 31,
+      "hunks": [
+        {
+          "removed": [
+            "Privacy Statement",
+            "User Agreement",
+            "Venmo Long Form Disclosure",
+            "Licenses",
+            "Consent",
+            "Cookies",
+            "Helpful Information",
+            "Approved Business Account Addendum",
+            "Mastercard Cardholder Agreement",
+            "Venmo Mastercard Privacy Policy",
+            "Cryptocurrency Terms & Conditions",
+            "Open Source Attribution"
+          ],
+          "added": [],
+          "context_before": [
+            "Venmo Legal Agreements"
+          ],
+          "context_after": [
+            "DATE EFFECTIVE: November 17, 2025"
+          ],
+          "changed_words": 31
+        }
+      ],
+      "ai": {
+        "headline": "Venmo removes its list of legal document links from privacy page",
+        "summary": "Venmo removed a list of links to related legal documents (such as the User Agreement, Privacy Statement, and Cryptocurrency Terms) from the top of its privacy policy page. No new wording was added in this change, so it does not appear to change how Venmo handles your data or rights, though the linked documents themselves may still exist elsewhere.",
+        "severity": "minor",
+        "categories": [
+          "legal"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    }
+  ]
+}
