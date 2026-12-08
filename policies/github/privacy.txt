@@ -1,6 +1,6 @@
 In this article
 GitHub General Privacy Statement
-Copy markdown
+Copy markdownCopy markdownUse with any LLMView as Markdown (opens in new tab)Open page in another tabAsk Copilot (opens in new tab)Open directly in Copilot Chat
 In this article
 GitHub Privacy Statement
 Welcome to the GitHub Privacy Statement. This is where we describe how we handle your “Personal Data”, which is information that is directly linked or can be linked to you. It applies to the Personal Data that GitHub, Inc. or GitHub B.V., processes as the “Data Controller” when you interact with websites, applications, and services that display this Statement (collectively, “Services”). This Statement does not apply to services or products that do not display this Statement, such as Previews, where relevant.
