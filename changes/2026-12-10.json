@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-10",
+  "changes": [
+    {
+      "company": "shein",
+      "doc": "privacy",
+      "date": "2026-12-10",
+      "source": "daily",
+      "file": "policies/shein/privacy.txt",
+      "changed_words": 44,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "Get Extra 30% Off!",
+            "Register",
+            "I agree to the Terms & Conditions and acknowledge that I have read the Privacy & Cookie Policy.",
+            "I'd like to receive exclusive offers and SHEIN news by email. I understand I can contact SHEIN to unsubscribe at anytime."
+          ],
+          "context_before": [
+            "Confirm My Choices"
+          ],
+          "context_after": [],
+          "changed_words": 44
+        }
+      ],
+      "ai": {
+        "headline": "Shein adds email marketing opt-in to its registration form",
+        "summary": "Shein's sign-up form now includes a box for receiving exclusive offers and SHEIN news by email, along with a note that you can unsubscribe at any time. This appears to be a sign-up prompt rather than a change to how your data is handled.",
+        "severity": "minor",
+        "categories": [
+          "advertising"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "shein",
+      "doc": "terms",
+      "date": "2026-12-10",
+      "source": "daily",
+      "file": "policies/shein/terms.txt",
+      "changed_words": 44,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "Get Extra 30% Off!",
+            "Register",
+            "I agree to the Terms & Conditions and acknowledge that I have read the Privacy & Cookie Policy.",
+            "I'd like to receive exclusive offers and SHEIN news by email. I understand I can contact SHEIN to unsubscribe at anytime."
+          ],
+          "context_before": [
+            "Confirm My Choices"
+          ],
+          "context_after": [],
+          "changed_words": 44
+        }
+      ],
+      "ai": {
+        "headline": "SHEIN's sign-up form now offers email marketing and a 30% discount",
+        "summary": "SHEIN's registration form now includes an option to receive exclusive offers and SHEIN news by email, with the text noting you can unsubscribe at any time. The added text is a sign-up prompt, not a change to how SHEIN uses your data.",
+        "severity": "minor",
+        "categories": [
+          "advertising",
+          "account"
+        ],
+        "what_you_can_do": "Leave the email offers box unticked at sign-up if you do not want marketing emails, or contact SHEIN to unsubscribe.",
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "snapchat",
+      "doc": "privacy",
+      "date": "2026-12-10",
+      "source": "daily",
+      "file": "policies/snapchat/privacy.txt",
+      "changed_words": 1,
+      "hunks": [
+        {
+          "removed": [
+            "Privacy"
+          ],
+          "added": [],
+          "context_before": [],
+          "context_after": [
+            "Privacy Policy"
+          ],
+          "changed_words": 1
+        }
+      ],
+      "ai": {
+        "headline": "Snapchat removes the word \"Privacy\" from its privacy policy heading",
+        "summary": "Snapchat removed the word \"Privacy\" from the heading above \"Privacy Policy,\" and nothing was added in its place. The change appears to be a cosmetic heading edit and does not change what the policy says about users' data or rights.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "tiktok",
+      "doc": "privacy",
+      "date": "2026-12-10",
+      "source": "daily",
+      "file": "policies/tiktok/privacy.txt",
+      "changed_words": 2,
+      "hunks": [
+        {
+          "removed": [
+            "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "added": [
+            "{\"region\":\"US-TTP2\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "context_before": [
+            "{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\",\"domain\":\"https://mon16-normal-useast5.tiktokv.us\",\"pluginPathPrefix\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}"
+          ],
+          "context_after": [
+            "{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}"
+          ],
+          "changed_words": 2
+        }
+      ],
+      "ai": {
+        "headline": "TikTok's privacy policy page region code changed from US-TTP to US-TTP2",
+        "summary": "The only change in this excerpt is a region code in the page's configuration data, changing from \"US-TTP\" to \"US-TTP2\". The text shown does not describe any change to how user data is collected, shared, or used, so it does not appear to change anything for users.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "tiktok",
+      "doc": "terms",
+      "date": "2026-12-10",
+      "source": "daily",
+      "file": "policies/tiktok/terms.txt",
+      "changed_words": 2,
+      "hunks": [
+        {
+          "removed": [
+            "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "added": [
+            "{\"region\":\"US-TTP2\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "context_before": [
+            "{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\",\"domain\":\"https://mon16-normal-useast5.tiktokv.us\",\"pluginPathPrefix\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}"
+          ],
+          "context_after": [
+            "{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}"
+          ],
+          "changed_words": 2
+        }
+      ],
+      "ai": {
+        "headline": "TikTok changes a regional code in its terms page setup",
+        "summary": "The only change in this diff is a region code in the page's technical settings, changing from \"US-TTP\" to \"US-TTP2\". The text does not explain what the new code means for users, and no rights, data uses, or obligations are described in the changed text.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    }
+  ]
+}
