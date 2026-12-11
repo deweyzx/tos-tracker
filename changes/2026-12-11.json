@@ -1,0 +1,610 @@
+{
+  "date": "2026-12-11",
+  "changes": [
+    {
+      "company": "anthropic",
+      "doc": "privacy",
+      "date": "2026-12-11",
+      "source": "daily",
+      "file": "policies/anthropic/privacy.txt",
+      "changed_words": 135,
+      "hunks": [
+        {
+          "removed": [
+            "Identity and Contact Data: Anthropic collects identifiers, including your name, email address, and phone number when you sign up for an Anthropic account, or to receive information on our Services. We may also collect or generate indirect identifiers (e.g., “USER12345”)."
+          ],
+          "added": [
+            "Identity and Contact Data: Anthropic collects identifiers, including your name, email address, and phone number when you sign up for an Anthropic account, or to receive information on our Services. We may also collect or generate indirect identifiers (e.g., “USER12345”). Some of our Services may also allow you to create a username, upload a profile picture, or share other information as part of a profile, which may be visible to other users or the public depending on the Service and your settings."
+          ],
+          "context_before": [
+            "Personal data you provide to us directly"
+          ],
+          "context_after": [
+            "Payment Information: We shall collect your payment information if you choose to purchase access to Anthropic’s Services."
+          ],
+          "changed_words": 42
+        },
+        {
+          "removed": [
+            "Inputs and Outputs: You are able to interact with our Services in a variety of formats, including but not limited to chat, coding, agentic sessions (where Claude performs multi-step tasks or takes actions on your behalf), and connected services. The content you submit to the Services through these interactions, including via third-party applications, services, and content you choose to upload, integrate or interact with using our Services, are your “Inputs”. Inputs generate responses and actions (“Outputs”). If you include personal data or reference external content in your Inputs, we will collect that information and it may be reproduced in your Outputs. Depending on the permissions you grant Claude, some Outputs may result in actions with effects outside the Services, such as sending communications, modifying files, or interacting with third-party services on your behalf."
+          ],
+          "added": [
+            "Inputs and Outputs: You are able to interact with our Services in a variety of formats, including but not limited to chat, coding, agentic sessions (where Claude performs multi-step tasks or takes actions on your behalf), and connected services. The content you submit to the Services through these interactions, including via third-party applications, services, and content you choose to upload, integrate or interact with using our Services, are your “Inputs”. Inputs generate responses and actions (“Outputs”). If you include personal data or reference external content in your Inputs, we will collect that information and it may be reproduced in your Outputs. Depending on the permissions you grant Claude, some Outputs may result in actions with effects outside the Services, such as sending communications, modifying files, or interacting with third-party services on your behalf. If you interact with audio features, such as dictation, your speech is converted to a text Input. By default, we don’t keep your audio and delete the recording after converting the speech to text. You can choose to share the audio recordings and voice chat data from your dictation sessions with Anthropic to improve Anthropic AI models. Audio sharing is off unless you turn it on."
+          ],
+          "context_before": [
+            "Payment Information: We shall collect your payment information if you choose to purchase access to Anthropic’s Services."
+          ],
+          "context_after": [
+            "Feedback on your use of our Services: We appreciate feedback, including ideas and suggestions for improvement or rating an Output in response to an Input (\"Feedback\"). If you rate an Output in response to an Input—for example, by using the thumbs up/thumbs down icon—we may store the entire related conversation as part of your Feedback. You can learn more about how we use Feedback here."
+          ],
+          "changed_words": 66
+        },
+        {
+          "removed": [
+            "When you provide Inputs—including by uploading files, granting Claude access to third-party services, or instructing Claude to retrieve or act on information—you are responsible for ensuring you have the necessary rights, permissions, or authority to do so."
+          ],
+          "added": [
+            "When you provide Inputs—including by uploading files, granting Claude access to third-party services, sharing audio, or enabling Claude to retrieve or act on information—you are responsible for ensuring you have the necessary rights, permissions, or authority to do so."
+          ],
+          "context_before": [
+            "Verification Data: In certain circumstances, we may ask you to verify your age or identity. If you choose to do so, data we will collect includes, depending on the method: an image of your government-issued identity document and the information appearing on it (such as your ID number and date of birth); your image in photo or video form, facial geometry templates (which may be considered ‘biometric data’ in some jurisdictions); and the result of the verification (for example, whether your age meets the applicable threshold)."
+          ],
+          "context_after": [
+            "Personal data we receive automatically from your use of the Services"
+          ],
+          "changed_words": 4
+        },
+        {
+          "removed": [
+            "We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings. Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (ii) you've explicitly reported the materials to us (for example via our feedback mechanisms)."
+          ],
+          "added": [
+            "We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings. Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations or account are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (ii) you've explicitly reported the materials to us (for example via our feedback mechanisms). We may use automated systems, including AI models, to review activity across your conversations and account for potential harm."
+          ],
+          "context_before": [
+            "To enforce our Terms of Service and similar terms and agreements, including our Usage Policy."
+          ],
+          "context_after": [
+            "Please see Section 10 below for details of our legal bases for processing your personal data."
+          ],
+          "changed_words": 21
+        },
+        {
+          "removed": [
+            "Claude may retrieve content and data from Third-Party Services you interact with. This data becomes part of your Inputs."
+          ],
+          "added": [
+            "Claude may retrieve content and data from Third-Party Services you connect or interact with. This data becomes part of your Inputs."
+          ],
+          "context_before": [
+            "Third-Party Websites, Integrations, and Services: Our Services allow you to connect to and interact with third-party applications, services, and content (“Third-Party Services”) via the Services and through integrations you enable, such as Connectors, plugins, webhooks, and external APIs. When you connect to or interact with Third-Party Services:Claude may send your Inputs, Outputs, and instructions to Third-Party Services to perform actions on your behalf (such as reading files, sending messages, or retrieving information). The Third-Party Service receives this data directly and processes it according to its own privacy policy."
+          ],
+          "context_after": [
+            "Some integrations or features may allow Claude to access Third-Party Services on an ongoing basis until you disable the feature or disconnect the integration in your settings."
+          ],
+          "changed_words": 2
+        }
+      ],
+      "ai": {
+        "headline": "Anthropic adds profile fields and voice dictation data sharing to privacy policy",
+        "summary": "Anthropic now says some Services let you create a username, upload a profile picture, or add other profile info that may be visible to other users or the public, depending on the Service and your settings. It also adds that dictated speech is turned into text and audio is deleted by default, but you can choose to share audio and voice chat data to help improve Anthropic AI models; this sharing is off unless you turn it on. Anthropic also now says it may use automated systems, including AI models, to review activity across your conversations and account for potential harm, and that flagged conversations or accounts (not just conversations) can be used for model improvement even if you opt out.",
+        "severity": "major",
+        "categories": [
+          "ai_training",
+          "data_collection",
+          "your_content",
+          "account"
+        ],
+        "what_you_can_do": "Turn on or leave off the option to share audio recordings and voice chat data from dictation sessions for AI model improvement (off by default), in your account settings.",
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "canva",
+      "doc": "privacy",
+      "date": "2026-12-11",
+      "source": "daily",
+      "file": "policies/canva/privacy.txt",
+      "changed_words": 1786,
+      "hunks": [
+        {
+          "removed": [
+            "This Privacy Policy was last updated on December 07, 2026. See previous versions of the Privacy Policy in our Policy Archives.⁠(opens in a new tab or window)"
+          ],
+          "added": [
+            "This Privacy Policy was last updated on December 11, 2026. See previous versions of the Privacy Policy in our Policy Archives.⁠(opens in a new tab or window)"
+          ],
+          "context_before": [
+            "Privacy Policy"
+          ],
+          "context_after": [
+            "The highlighted text is aimed to give a plain English summary of our Privacy Policy. Please ensure you read the main text, as the plain English summary is just a summary and doesn’t capture all of the terms."
+          ],
+          "changed_words": 2
+        },
+        {
+          "removed": [
+            "Canva Education: Please note that references to utilizing third-party information for offers and advertising in this Section 1(c) do not apply to students using Canva Education. We do not serve advertising to students using Canva Education."
+          ],
+          "added": [],
+          "context_before": [
+            "If you prefer not to have your information used for this purpose, you can opt out at any time by contacting us here⁠(opens in a new tab or window)."
+          ],
+          "context_after": [
+            "Summary: We may obtain information about you from third-party sources so that we can understand your interests and personalize our communications and promotions to you. You can opt out at any time."
+          ],
+          "changed_words": 36
+        },
+        {
+          "removed": [
+            "Canva Education: Please note that references to utilizing cookies for advertising in this Section 1(e) do not apply to students using \"Canva Education\" - we do not serve advertising to students using Canva Education."
+          ],
+          "added": [],
+          "context_before": [
+            "You can control or reset your cookies and similar technologies through your web browser, which will allow you to customize your cookie preferences and to refuse all cookies or to indicate when a cookie is being sent. However, some features of the Service may not function properly if the ability to accept cookies is disabled. For more information on how we use cookies and other technologies and how you can control them, please read our Cookies Policy⁠(opens in a new tab or window)."
+          ],
+          "context_after": [
+            "Summary: We use cookies to help you use Canva and for other business purposes. For more information about how we use cookies and how you can control them, please see our Cookies Policy"
+          ],
+          "changed_words": 34
+        },
+        {
+          "removed": [
+            "Canva Education: Please note that references to advertising in this Section 1(i) do not apply to students using Canva Education - we do not serve advertising to students using Canva Education."
+          ],
+          "added": [],
+          "context_before": [
+            "- from our partners or your payment provider."
+          ],
+          "context_after": [
+            "Summary: Canva may collect and use your location data for personalization, analytics, advertising and tax purposes."
+          ],
+          "changed_words": 31
+        },
+        {
+          "removed": [
+            "For Service improvement (including analytics and machine learning): We may analyze your activity, content, media uploads and related data in your account to improve the service and train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service. You can manage the use of your data for training AI to improve our Service in the privacy controls page under your privacy settings⁠(opens in a new tab or window). You can manage your Memories in your AI personalization settings⁠(opens in a new tab or window)."
+          ],
+          "added": [
+            "For Service improvement (including analytics and machine learning): We may analyze your activity, content, media uploads and related data in your account to improve the service and train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service. You can manage the use of your data for training AI to improve our Service in the privacy controls page under your privacy settings⁠(opens in a new tab or window)."
+          ],
+          "context_before": [
+            "For data analytics: We use information about you to help us improve the Canva Service and our users’ experience, including by monitoring aggregate metrics such as total number of visitors, traffic, and demographic patterns."
+          ],
+          "context_after": [
+            "These activities include, but are not limited to:"
+          ],
+          "changed_words": 16
+        },
+        {
+          "removed": [
+            "Customizing the Service for you: We use and combine the information you provide us and information about you that we collect automatically and receive from other sources (including information we receive on and off our Service) and combine it with information about the behavior of other users to make sure that your use of the Service is customized to your needs. For example, to recommend templates, ingredients and fonts that are likely to be useful to you in a design, we may use information derived from your prior behavior on our Service, the use of these elements by other people working on similar designs and other inferred information. We may also analyze your activity, content, media uploads and related data in your account, including your recent designs and prompts, to customize the Service for you. We use this information to generate and store that data as Memories that you can manage, as well as to understand your creative style, preferences, and needs to customize your own experience of the Service."
+          ],
+          "added": [
+            "Customizing the Service for you: We use and combine the information you provide us and information about you that we collect automatically and receive from other sources (including information we receive on and off our Service) and combine it with information about the behavior of other users to make sure that your use of the Service is customized to your needs. For example, to recommend templates, ingredients and fonts that are likely to be useful to you in a design, we may use information derived from your prior behavior on our Service, the use of these elements by other people working on similar designs and other inferred information. We may also analyze your activity, content, media uploads and related data in your account, including your recent designs and prompts, to customize the Service for you. We use this information to generate and store that data as Memories that you can manage, as well as to understand your creative style, preferences, and needs to customize your own experience of the Service. You can manage this customization in your AI personalization settings⁠(opens in a new tab or window)."
+          ],
+          "context_before": [
+            "search terms and corresponding search interaction data to deliver the most relevant design result."
+          ],
+          "context_after": [
+            "To communicate with you about the Service: We use your contact information to get in touch with you and to send communications about critical elements of the Service. For example, we may send you emails about technical issues, security alerts or administrative matters."
+          ],
+          "changed_words": 16
+        },
+        {
+          "removed": [
+            "For advertising purposes: We use information about you, including cookies information and other information we (and our third-party partners) collect from you automatically about your use of the Service, to serve, personalize and measure the effectiveness of advertising on the Service and third-party sites and platforms. This includes showing you advertising we think you might find interesting as well as displaying advertising to potential new users that have similar interests. Please note that we do not serve advertising to students using Canva Education. For more details about how we use your information for advertising purposes, please see Section 4 “Advertising”."
+          ],
+          "added": [
+            "For advertising purposes: We use information about you, including cookies information and other information we (and our third-party partners) collect from you automatically about your use of the Service, to serve, personalize and measure the effectiveness of advertising on the Service and third-party sites and platforms. This includes showing you advertising we think you might find interesting as well as displaying advertising to potential new users that have similar interests."
+          ],
+          "context_before": [
+            "To promote and drive engagement with the Canva Service: We use your contact information to get in touch with you about taking part in our surveys or about features and offers relating to the Service that we think you would be interested in. We also use information we collect about you to make sure that you get the most relevant offers and promotions based on your use of the Service, and your preferences. You can opt-out of these communications as described below."
+          ],
+          "context_after": [
+            "Customer happiness: We use information about you, information that we collect from within your account, information that you provide to our customer happiness team, and information about your interactions with the Service to resolve technical issues you experience with the Service, and to ensure that we can repair and improve the Service for all Canva users."
+          ],
+          "changed_words": 30
+        },
+        {
+          "removed": [
+            "Canva Education: Please note that references to advertising in this Section 2 do not apply to students using Canva Education - we do not serve advertising to students using Canva Education. We will not use User Content of Canva Education for AI training."
+          ],
+          "added": [],
+          "context_before": [
+            "In carrying out some of the purposes described above, we and our service providers may use computer programs, including rules-based and machine learning systems, to assist with decision making. This includes decisions relating to the Service (such as decisions about sign-up and payments), for customer happiness (such as refunds and cancellations), for safety, security, fraud and abuse measures (such as restricting, suspending or terminating accounts and removing or restricting content) and where required by law (such as acting on compliance and screening checks). These programs may use your personal information, including account information, payment information, content within your account and information from verification, fraud and screening providers."
+          ],
+          "context_after": [
+            "Summary: Canva uses information about you for different reasons, including to provide, customize and improve the Service."
+          ],
+          "changed_words": 43
+        },
+        {
+          "removed": [
+            "Canva Education: Please note that this Section 4 does not apply to students using Canva Education – we do not serve advertising to students using Canva Education."
+          ],
+          "added": [],
+          "context_before": [
+            "The Canva Privacy Policy does not apply to, and we cannot control the activities of, third-party advertisers. Please consult the respective privacy policies of such advertisers or contact such advertisers for more information."
+          ],
+          "context_after": [
+            "Summary: If we have ads on our site we might use some of your info to show you appropriate ads. We may also use some of that info to send you relevant ads on other sites, like Facebook or Google."
+          ],
+          "changed_words": 27
+        },
+        {
+          "removed": [
+            "Following termination or deactivation of your user account, Canva will retain your profile information and User Content for a commercially reasonable time, and for as long as we have a valid purpose to do so. In particular, Canva will retain your information for the purpose of complying with its legal and audit obligations, and for backup and archival purposes."
+          ],
+          "added": [
+            "Following termination or deactivation of your user account, Canva will retain your profile information and User Content for a commercially reasonable time, and for as long as we have a valid purpose to do so. If you use Canva Education, retention and deletion of student personal information in Canva Education are described in the Canva Education Privacy Notice⁠(opens in a new tab or window). In particular, Canva will retain your information for the purpose of complying with its legal and audit obligations, and for backup and archival purposes."
+          ],
+          "context_before": [
+            "8. How long we keep your information"
+          ],
+          "context_after": [
+            "Summary: We retain your profile information and user content for the purpose of providing our Service to you and to comply with our legal and regulatory obligations."
+          ],
+          "changed_words": 29
+        },
+        {
+          "removed": [
+            "9. Canva Education",
+            "In this policy, a child is considered a person under the age of 13 years old (or the minimum legal age in the child’s country to be able to provide lawful consent to the processing of their personal data where the age is higher than 13 years old).",
+            "The Service and our content are not directed at children. Children are not permitted to sign up by themselves for the Service.",
+            "Other than as part of Canva Education (set out below), Canva does not knowingly collect or solicit personal information from children. If we learn that we have collected personal information from a child without verification of parental consent where this is required, we will delete that information as quickly as possible. If you believe that we might have any information from or about a child, please contact us here⁠(opens in a new tab or window).",
+            "Canva Education: Children who are students may use our Canva Education⁠(opens in a new tab or window) service under the supervision of their teacher. For the purposes of the Canva Education product, a “Student” means an individual enrolled in a K-12 school (or primary or secondary school for countries who do not use the K-12 designation) invited to use Canva Education by a Teacher or administrator. Canva's collection of student data is authorized by participating educational institutions obtaining parental consent or providing consent on behalf of the parent, if applicable, or as a proxy for the parent in certain circumstances. We will share student data with our third party service providers who have security, privacy, and data retention policies consistent with our policies and solely to the extent necessary for them to perform a business or technology support function for us. This may include data processing, account management or providing us with usage analytics. Canva does not sell student data.",
+            "The following third party service providers will process student data for the sole purpose of delivering the Canva Education service. If a school deletes their Canva Education account, or requests the deletion of personally identifiable information associated with a student’s account, Canva will direct these services to delete any such information they hold:",
+            "Provider (Purpose)",
+            "Amazon Web Services (data storage, service emails)",
+            "Amplitude (Analysis of aggregated user behaviour data)",
+            "Atlassian (user support)",
+            "Ada (chatbot for user support)",
+            "Appbot (user support)",
+            "Braze (email communications)",
+            "Canva Solutions, Inc. (user support)",
+            "Concentrix (user support)",
+            "Elastic (data logging)",
+            "Jira (user support)",
+            "Loggly (logging)",
+            "Looker (Analysis of aggregated user behaviour data)",
+            "Mode (Analysis of aggregated user behaviour data)",
+            "MongoDB (Atlas) (data storage)",
+            "Scene Group Ltd (Cavalry Software (as defined in the Cavalry by Canva Terms) and user support)",
+            "Sentry (error monitoring)",
+            "Serif (Europe) Limited (Affinity Software (as defined in the Affinity Additional Terms) and user support)",
+            "SheerID (teacher verification)",
+            "Slack (platform support)",
+            "Snowflake (data storage)",
+            "Zendesk (user support)",
+            "OpenAI (Canva AI products)",
+            "Annually, at or around the end of the school year, if a student account has not been logged into by a student for more than 12 months, we will send an email to the email address associated with that account to notify the student that their account will be deleted unless they log into such account. If the student does not log in to their account within 3 months following the receipt of that email, we will delete that account.",
+            "Upon termination of a school’s Canva Education account, we will delete all student accounts associated with that school.",
+            "Educational institutions will have direct control of student data at all times. If an educational institution wishes to inspect, review, amend or delete data we have collected from a student, they may contact us here⁠(opens in a new tab or window) or to any of the contact details provided in section 14 below. Such a request must come from the email address that owns or is the Team Owner of the Canva Education account. To protect children’s privacy and security, we will take reasonable steps to help verify the educational institution’s identity before granting access to any personal information.",
+            "If you are part of a Canva Education Team, whether this is at a classroom or school level(“School Team”),the educational institution your Team is employed by or part of(“District Team”), may request to add your School Team to its District Team. Such a request must come from the email address that owns or is the Team Owner of the District. To protect children’s privacy and security, we will take reasonable steps to help verify the district's identity and relationship to the School Team before granting access to any personal information. If your Team is added to a District Team, then any information or content that you created in the School Team or activity you have taken within the School may be shared with the Team Owner of the District. If requested by the Team Owner of the District, Canva may re-assign ownership of any User Content you post in the School Team to District Team. You should ensure that any personal information, intellectual property or confidential information that you’d like to maintain ownership over is retained or moved to a separate personal account with an email address not issued by your employer.",
+            "Canva and its service providers may communicate directly with students for technical support purposes where requested by the student or their teacher. Canva may also send emails in relation to product changes, privacy changes and other service-related emails to students and teachers.",
+            "Students may use Canva Sites (as defined in our Terms of Use⁠(opens in a new tab or window)) if the functionality is enabled by their teacher, school or school district. These will not be indexed by search engines by default, meaning that they cannot be found by Google or another browser search and could only be accessed by people with the specific link. However, this default can be switched off by teachers so that the sites are indexed by search engines.",
+            "All designs in a Canva Education account are private by default so that only people specifically added to the design, can access it, except where an educational institution that owns the account requests access (e.g., for security and/or incident investigation purposes). A student may make their design public so that anyone with the link can access, view or edit it. But it will only be accessible to anonymous, non-logged in users if a teacher turns on anonymous collaboration (which is switched off by default). This might occur to facilitate collaboration with students that are not registered with Canva or have forgotten their password. This will allow them to view or edit a design.",
+            "(U.S. only): Canva Education has been certified compliant with the Children’s Online Privacy Protection Act (COPPA) and the Family Educational Rights and Privacy Act (FERPA) by iKeepSafe⁠(opens in a new tab or window). Teachers and parents may contact us on +1 855 228 9195 (toll free) with inquiries concerning our Privacy Policy and use of children’s information.",
+            "COPPA data retention schedule (U.S. children under 13 using Canva Education). For personal information collected online from children under 13 in the United States through Canva Education, our written data retention policy (as required by COPPA) is set out in our COPPA Data Retention Schedule for Canva Education⁠(opens in a new tab or window), which forms part of this Privacy Policy.",
+            "Summary: We’ve created a safe space for children, who are supervised by teachers, to use Canva. Our main Service at canva.com is not intended for children."
+          ],
+          "added": [
+            "9. Children and Canva Education (K-12)",
+            "9.1 Children under 13 and Canva's general service",
+            "Canva’s general service is not directed to children under 13, and children under 13 may not access or use the Service other than through Canva Education. In some countries, the minimum age to access or use the Service may be higher. Please see the Age Requirement in our Terms of Use.",
+            "We do not knowingly collect personal information from children under 13 through the general service. If we learn that we have collected personal information from a child under 13 through the general service, we will delete it as soon as reasonably practicable.",
+            "If you believe a child under 13 has provided personal information to Canva through the general service, please contact us at privacy@canva.com.",
+            "For children using Canva through Canva Education, please see Section 9.2 below and the Canva Education Privacy Notice⁠(opens in a new tab or window).",
+            "9.2 Canva Education (K-12) privacy practices",
+            "Capitalized terms used in this Section 9 but not defined in this Privacy Policy have the meanings given in the Canva Education Privacy Notice.",
+            "Canva Education is provided to Educational Institutions and their authorized users (including K-12 students and Authorized Staff).",
+            "Students (including children under 13) may only use Canva through Canva Education in a school-managed environment, as authorized by the relevant Educational Institution.",
+            "Our privacy practices for students in Canva Education are described in the Canva Education Privacy Notice⁠(opens in a new tab or window). That Notice explains how we collect, use, disclose and retain the personal information of students using Canva Education.",
+            "For Authorized Staff, this Privacy Policy applies to their use of Canva Education (in the same way as it applies to other users’ use of the general Canva service), except to the extent that the Canva Education Privacy Notice specifies that it applies to the personal information of Authorized Staff. If there is any inconsistency between this Privacy Policy and the Canva Education Privacy Notice in relation to Canva Education, the Notice applies.",
+            "9.3 Canva Campus (higher education)",
+            "Canva Campus (higher education) is not covered by this Section 9 or the Canva Education Privacy Notice. Canva Campus is governed by this Privacy Policy.",
+            "Summary: We’ve created a safe space for children, who are supervised by teachers, to use Canva through Canva Education. Our main Service at canva.com is not directed to children under 13. For details about student privacy, please read the Canva Education Privacy Notice⁠(opens in a new tab or window)."
+          ],
+          "context_before": [
+            "Summary: We retain your profile information and user content for the purpose of providing our Service to you and to comply with our legal and regulatory obligations."
+          ],
+          "context_after": [
+            "10. Links to other websites and services"
+          ],
+          "changed_words": 1455
+        },
+        {
+          "removed": [
+            "Canva Education: We do not sell or share personal information of students using Canva Education."
+          ],
+          "added": [],
+          "context_before": [
+            "You may opt out of the “selling or sharing” of your personal information, which may include us sharing your information with third party advertising partners as described in section 4 \"Advertising\" or providing your employer with information confirming whether or not you use Canva using their email domain, as described in section 3(d) \"Your employer\". You can opt out by following the instructions on the “Do not sell or share my personal information” banner, or by contacting us here⁠(opens in a new tab or window)."
+          ],
+          "context_after": [
+            "Summary: Certain U.S. state laws give resident users certain rights with respect to their personal information"
+          ],
+          "changed_words": 15
+        },
+        {
+          "removed": [
+            "Children using Canva Education: If we make any material changes to the way we collect, use, store and/or share personal information about children using Canva Education, we will notify students and their teachers or educational institution of the updated privacy policy by email and/or notification on the Service."
+          ],
+          "added": [],
+          "context_before": [
+            "We may update this policy from time to time to reflect our current practice and ensure compliance with applicable laws. When we post changes to this policy, we will revise the “Last Updated” date at the top of this policy. If we make any material changes to the way we collect, use, store and/or share your personal information, we will notify you on our website or by sending an email to the email address associated with your Canva account. We recommend that you check this page from time to time to inform yourself of any changes."
+          ],
+          "context_after": [
+            "Summary: We won’t make any major changes to our Privacy Policy without giving notice – but it’s still a good idea to visit this page every now and then."
+          ],
+          "changed_words": 48
+        },
+        {
+          "removed": [],
+          "added": [
+            "Canva Education Privacy Notice"
+          ],
+          "context_before": [
+            "Other policies"
+          ],
+          "context_after": [
+            "Canva’s Electronic Signature Feature Terms"
+          ],
+          "changed_words": 4
+        }
+      ],
+      "ai": {
+        "headline": "Canva expands AI training and ad uses, and moves Education rules to a separate notice",
+        "summary": "Canva removed its promise that student and Canva Education users would not see ads or have their data used for AI training or sold, and moved those student protections into a separate Canva Education Privacy Notice. The main policy also now says Canva may use your activity, content, and uploads to train its AI models, with the AI training opt-out still listed in privacy settings.",
+        "severity": "major",
+        "categories": [
+          "ai_training",
+          "advertising",
+          "children",
+          "data_collection"
+        ],
+        "what_you_can_do": "You can manage the use of your data for training AI in the privacy controls page under your privacy settings.",
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "google",
+      "doc": "privacy",
+      "date": "2026-12-11",
+      "source": "daily",
+      "file": "policies/google/privacy.txt",
+      "changed_words": 166,
+      "hunks": [
+        {
+          "removed": [
+            "In some circumstances, Google also collects information about you from publicly accessible sources. For example, if your name appears in your local newspaper, Google’s Search engine may index that article and display it to other people if they search for your name. We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google’s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to protect against abuse. We also receive information from partners to provide advertising and research services on their behalf."
+          ],
+          "added": [
+            "In some circumstances, Google also collects information about you from publicly accessible sources. For example, if your name appears in your local newspaper, Google’s Search engine may index that article and display it to other people if they search for your name. We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google’s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to protect against abuse. We also receive information from partners to provide advertising and research services on their behalf. We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences."
+          ],
+          "context_before": [
+            "The types of location data we collect and how long we store it depend in part on your device and account settings. For example, you can turn your Android device’s location on or off using the device’s settings app. You can also turn on Timeline if you want to create a private map of where you go with your signed-in devices. Depending on your settings, your searches and other activity from Google services, which may also include location information, are saved as history to your Google Account. For example, activity from services like Search, Maps, and Shopping is saved to Search Services History, and your activity on some other Google sites and apps is saved to Web & App Activity. Learn more about how we use location information."
+          ],
+          "context_after": [
+            "We use various technologies to collect and store information, including cookies, pixel tags, local storage, such as browser web storage or application data caches, databases, and server logs."
+          ],
+          "changed_words": 23
+        },
+        {
+          "removed": [
+            "We also use your information to ensure our services are working as intended, such as tracking outages or troubleshooting issues that you report to us. And we use your information to make improvements to our services — for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services.Develop new services"
+          ],
+          "added": [
+            "We also use your information to ensure our services are working as intended, such as tracking outages or troubleshooting issues that you report to us. And we use your information to make improvements to our services — for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services. Where possible, we anonymize your information before using it for these purposes.Develop new services"
+          ],
+          "context_before": [
+            "We use your information to deliver our services, like processing the terms you search for in order to return results or helping you share content by suggesting recipients from your contacts.Maintain & improve our services"
+          ],
+          "context_after": [
+            "We use the information we collect in existing services to help us develop new ones. For example, understanding how people organized their photos in Picasa, Google’s first photos app, helped us design and launch Google Photos."
+          ],
+          "changed_words": 14
+        },
+        {
+          "removed": [
+            "We’ll share personal information outside of Google when we have your consent. For example, if you use Google Home to make a reservation through a booking service, we’ll get your permission before sharing your name or phone number with the restaurant. We also provide you with controls to review and manage third party apps and sites you have given access to data in your Google Account. We’ll ask for your explicit consent to share any sensitive personal information."
+          ],
+          "added": [
+            "We’ll share personal information outside of Google when we have your consent. For example, if you use Google Home to make a reservation through a booking service, we’ll get your permission before sharing your name or phone number with the restaurant. Or if you direct us to, we’ll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising. We provide you with controls to review and manage third party apps and sites you have given access to data in your Google Account. We’ll ask for your explicit consent to share any sensitive personal information."
+          ],
+          "context_before": [
+            "With your consent"
+          ],
+          "context_after": [
+            "With domain administrators"
+          ],
+          "changed_words": 26
+        },
+        {
+          "removed": [
+            "Protect against harm to the rights, property or safety of Google, our users, or the public."
+          ],
+          "added": [
+            "Protect against harm to the rights, property or safety of Google, our users (including taking measures to ensure age-appropriate experiences), or the public."
+          ],
+          "context_before": [
+            "Detect, prevent, or otherwise address fraud, security, or technical issues."
+          ],
+          "context_after": [
+            "We may share non-personally identifiable information publicly and with our partners — like publishers, advertisers, developers, or rights holders. For example, we share information publicly to show trends about the general use of our services. We also allow specific partners to collect information from your browser or device for advertising and measurement purposes using their own cookies or similar technologies."
+          ],
+          "changed_words": 9
+        },
+        {
+          "removed": [
+            "Internet, network, and other activity information such as your search terms; views and interactions with content and ads; Chrome browsing history you’ve synced with your Google Account; information about the interaction of your apps, browsers, and devices with our services (like IP address, crash reports, and system activity); and activity on third-party sites and apps that use our services. You can review and control activity data stored in your Google Account in My Activity."
+          ],
+          "added": [
+            "Internet, network, and other activity information such as your search terms; views and interactions with content and ads; Chrome browsing history you’ve synced with your Google Account; information about the interaction of your apps, browsers, and devices with our services (like IP address, crash reports, and system activity or other unique identifiers); and activity on third-party sites and apps that use our services. You can review and control activity data stored in your Google Account in My Activity."
+          ],
+          "context_before": [
+            "Biometric information if you choose to provide it, such as fingerprints in Google’s product development studies."
+          ],
+          "context_after": [
+            "Geolocation data, such as may be determined by GPS, IP address, and other data from sensors on or around your device, depending in part on your device and account settings. Depending on these settings, this may include precise location data, for example GPS data for Android features like navigation or finding your phone. Learn more about Google’s use of location information."
+          ],
+          "changed_words": 6
+        },
+        {
+          "removed": [
+            "Third parties with your consent, such as services that integrate with Google’s services. You can review and manage third party apps and sites with access to data in your Google Account. See more details about when Google shares your information."
+          ],
+          "added": [
+            "Third parties with your consent, such as services that integrate with Google’s services, or for advertising on certain YouTube content where you direct us. You can review and manage third party apps and sites with access to data in your Google Account. See more details about when Google shares your information."
+          ],
+          "context_before": [
+            "Other people with whom you choose to share your information, like docs or photos, videos or comments on YouTube, or health information through Fitbit’s social features and third party applications."
+          ],
+          "context_after": [
+            "Service providers, trusted businesses, or persons that process information on Google’s behalf, based on our instructions and in compliance with our Privacy Policy and any other appropriate confidentiality and security measures."
+          ],
+          "changed_words": 13
+        },
+        {
+          "removed": [],
+          "added": [
+            "Consumer Health Privacy Notice"
+          ],
+          "context_before": [
+            "The following privacy notices provide additional information about some Google services:"
+          ],
+          "context_after": [
+            "Payments"
+          ],
+          "changed_words": 4
+        },
+        {
+          "removed": [
+            "Like other technology and communications companies, Google regularly receives requests from governments and courts around the world to disclose user data. Respect for the privacy and security of data you store with Google underpins our approach to complying with these legal requests. Our legal team reviews each and every request, regardless of type, and we frequently push back when a request appears to be overly broad or doesn’t follow the correct process. Learn more in our Transparency Report."
+          ],
+          "added": [
+            "Like other technology and communications companies, Google regularly receives requests from governments and courts around the world to disclose user data. Respect for the privacy and security of data you store with Google underpins our approach to complying with these legal requests. For more information about how Google responds to such requests, see our data disclosure policies."
+          ],
+          "context_before": [
+            "legal process, or enforceable governmental request"
+          ],
+          "context_after": [
+            "make improvements"
+          ],
+          "changed_words": 47
+        },
+        {
+          "removed": [],
+          "added": [
+            "Louisiana Data Privacy Act",
+            "Oklahoma Senate Bill 546"
+          ],
+          "context_before": [
+            "Rhode Island Data Transparency and Privacy Protection Act (RIDTPPA)"
+          ],
+          "context_after": [
+            "use the information we collect across our services"
+          ],
+          "changed_words": 8
+        },
+        {
+          "removed": [],
+          "added": [
+            "violations",
+            "This includes identifying and addressing illegal activity, such as activity involving child sexual abuse material."
+          ],
+          "context_before": [
+            "For example, we collect information about views and interactions with ads so we can provide aggregated reports to advertisers, like telling them whether we served their ad on a page and whether the ad was likely seen by a viewer. We may also measure other interactions, such as how you move your mouse over an ad or if you interact with the page on which the ad appears."
+          ],
+          "context_after": [
+            "your activity on other sites and apps"
+          ],
+          "changed_words": 16
+        }
+      ],
+      "ai": {
+        "headline": "Google adds age-range data from third parties and new YouTube partner sharing",
+        "summary": "Google says it may now receive information such as your general age range from third parties to provide age-appropriate experiences. It also says that if you direct it to, it will share information with partners on certain YouTube content for advertising, and that it will anonymize information before using it for product improvements where possible.",
+        "severity": "major",
+        "categories": [
+          "data_collection",
+          "data_sharing",
+          "children",
+          "advertising"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "shein",
+      "doc": "privacy",
+      "date": "2026-12-11",
+      "source": "daily",
+      "file": "policies/shein/privacy.txt",
+      "changed_words": 44,
+      "hunks": [
+        {
+          "removed": [
+            "Get Extra 30% Off!",
+            "Register",
+            "I agree to the Terms & Conditions and acknowledge that I have read the Privacy & Cookie Policy.",
+            "I'd like to receive exclusive offers and SHEIN news by email. I understand I can contact SHEIN to unsubscribe at anytime."
+          ],
+          "added": [],
+          "context_before": [
+            "Confirm My Choices"
+          ],
+          "context_after": [],
+          "changed_words": 44
+        }
+      ],
+      "ai": {
+        "headline": "SHEIN removes sign-up consent text from its privacy page",
+        "summary": "SHEIN removed the registration sign-up wording that asked users to agree to the Terms and Privacy Policy and to receive offers by email. The change appears to be a removal of sign-up form text only, with no new rules about how user data is used.",
+        "severity": "minor",
+        "categories": [
+          "account",
+          "advertising"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "shein",
+      "doc": "terms",
+      "date": "2026-12-11",
+      "source": "daily",
+      "file": "policies/shein/terms.txt",
+      "changed_words": 44,
+      "hunks": [
+        {
+          "removed": [
+            "Get Extra 30% Off!",
+            "Register",
+            "I agree to the Terms & Conditions and acknowledge that I have read the Privacy & Cookie Policy.",
+            "I'd like to receive exclusive offers and SHEIN news by email. I understand I can contact SHEIN to unsubscribe at anytime."
+          ],
+          "added": [],
+          "context_before": [
+            "Confirm My Choices"
+          ],
+          "context_after": [],
+          "changed_words": 44
+        }
+      ],
+      "ai": {
+        "headline": "Shein removes sign-up promo and email opt-in text from its terms page",
+        "summary": "Shein removed a sign-up box from its terms page that included a \"Get Extra 30% Off\" offer, agreement to the Terms & Conditions and Privacy & Cookie Policy, and an option to receive marketing emails. The text removed here is only a web page element and does not add or change any rules about how user data is used.",
+        "severity": "minor",
+        "categories": [
+          "advertising"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    }
+  ]
+}
