@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-12",
+  "changes": [
+    {
+      "company": "canva",
+      "doc": "privacy",
+      "date": "2026-12-12",
+      "source": "daily",
+      "file": "policies/canva/privacy.txt",
+      "changed_words": 5,
+      "hunks": [
+        {
+          "removed": [
+            "Canva’s Electronic Signature Feature Terms"
+          ],
+          "added": [],
+          "context_before": [
+            "Canva Education Privacy Notice"
+          ],
+          "context_after": [
+            "Print Marketplace Seller Terms"
+          ],
+          "changed_words": 5
+        }
+      ],
+      "ai": {
+        "headline": "Canva removes link to its Electronic Signature Feature Terms from privacy page",
+        "summary": "Canva removed a reference to its Electronic Signature Feature Terms from the privacy policy's list of linked documents. The text shows only this removal, with nothing added in its place, so it does not by itself change how user data is handled.",
+        "severity": "minor",
+        "categories": [
+          "legal"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "snapchat",
+      "doc": "privacy",
+      "date": "2026-12-12",
+      "source": "daily",
+      "file": "policies/snapchat/privacy.txt",
+      "changed_words": 1,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "Privacy"
+          ],
+          "context_before": [],
+          "context_after": [
+            "Privacy Policy"
+          ],
+          "changed_words": 1
+        }
+      ],
+      "ai": {
+        "headline": "Snapchat adds a \"Privacy\" heading to its Privacy Policy page",
+        "summary": "Snapchat added the word \"Privacy\" above the existing \"Privacy Policy\" title. This is a formatting change only and does not change what happens to users' data or rights.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "venmo",
+      "doc": "privacy",
+      "date": "2026-12-12",
+      "source": "daily",
+      "file": "policies/venmo/privacy.txt",
+      "changed_words": 31,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "Privacy Statement",
+            "User Agreement",
+            "Venmo Long Form Disclosure",
+            "Licenses",
+            "Consent",
+            "Cookies",
+            "Helpful Information",
+            "Approved Business Account Addendum",
+            "Mastercard Cardholder Agreement",
+            "Venmo Mastercard Privacy Policy",
+            "Cryptocurrency Terms & Conditions",
+            "Open Source Attribution"
+          ],
+          "context_before": [
+            "Venmo Legal Agreements"
+          ],
+          "context_after": [
+            "DATE EFFECTIVE: November 17, 2025"
+          ],
+          "changed_words": 31
+        }
+      ],
+      "ai": {
+        "headline": "Venmo updates its legal agreements menu with a list of linked documents",
+        "summary": "Venmo's legal agreements section now shows a list of related documents, including the Privacy Statement, User Agreement, Cryptocurrency Terms, and others. The added text appears to be a navigation list of links rather than new rules, so it does not appear to change how your data or money is handled.",
+        "severity": "minor",
+        "categories": [
+          "legal"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    }
+  ]
+}
