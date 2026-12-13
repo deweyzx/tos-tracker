@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-13",
+  "changes": [
+    {
+      "company": "venmo",
+      "doc": "privacy",
+      "date": "2026-12-13",
+      "source": "daily",
+      "file": "policies/venmo/privacy.txt",
+      "changed_words": 31,
+      "hunks": [
+        {
+          "removed": [
+            "Privacy Statement",
+            "User Agreement",
+            "Venmo Long Form Disclosure",
+            "Licenses",
+            "Consent",
+            "Cookies",
+            "Helpful Information",
+            "Approved Business Account Addendum",
+            "Mastercard Cardholder Agreement",
+            "Venmo Mastercard Privacy Policy",
+            "Cryptocurrency Terms & Conditions",
+            "Open Source Attribution"
+          ],
+          "added": [],
+          "context_before": [
+            "Venmo Legal Agreements"
+          ],
+          "context_after": [
+            "DATE EFFECTIVE: November 17, 2025"
+          ],
+          "changed_words": 31
+        }
+      ],
+      "ai": {
+        "headline": "Venmo removes its legal agreements link list from privacy page",
+        "summary": "Venmo's privacy page no longer displays a list of related legal documents, such as the User Agreement, Privacy Statement, and Cryptocurrency Terms. The text provided shows only removed links with no new rules added, so this appears to be a navigation change rather than a change to how your data is handled.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "venmo",
+      "doc": "terms",
+      "date": "2026-12-13",
+      "source": "daily",
+      "file": "policies/venmo/terms.txt",
+      "changed_words": 31,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "Privacy Statement",
+            "User Agreement",
+            "Venmo Long Form Disclosure",
+            "Licenses",
+            "Consent",
+            "Cookies",
+            "Helpful Information",
+            "Approved Business Account Addendum",
+            "Mastercard Cardholder Agreement",
+            "Venmo Mastercard Privacy Policy",
+            "Cryptocurrency Terms & Conditions",
+            "Open Source Attribution"
+          ],
+          "context_before": [
+            "Venmo Legal Agreements"
+          ],
+          "context_after": [
+            "User Agreement"
+          ],
+          "changed_words": 31
+        }
+      ],
+      "ai": {
+        "headline": "Venmo adds a list of legal agreements and links to its terms page",
+        "summary": "Venmo's terms page now shows a list of its legal agreements and documents, including the Privacy Statement, User Agreement, Cryptocurrency Terms, and Venmo Mastercard Privacy Policy. This looks like a navigation or layout change; the text provided does not show any new rules for users.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    }
+  ]
+}
