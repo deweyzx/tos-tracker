@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-21",
+  "changes": [
+    {
+      "company": "tiktok",
+      "doc": "privacy",
+      "date": "2026-12-21",
+      "source": "daily",
+      "file": "policies/tiktok/privacy.txt",
+      "changed_words": 55,
+      "hunks": [
+        {
+          "removed": [
+            "If we become aware that a Child’s personal information has been collected outside of this separate experience for Children, we will delete this information in accordance with applicable law and terminate the Child’s account. If you believe there is a user of the Services who is below the age of 13 (excluding any users of this separate experience for Children), please contact us at https://www.tiktok.com/legal/report/feedback."
+          ],
+          "added": [
+            "If we become aware that a Child’s personal information has been collected outside of this separate experience for Children, we will delete this information and terminate the Child’s account, except where retention is necessary for age assurance purposes or otherwise required by applicable law. For example, TikTok may retain limited information collected from the Child solely to develop and use tools that help infer a user's age, or where retention is needed to comply with legal obligations.",
+            "If you believe there is a user of the Services who is below the age of 13 (excluding any users of this separate experience for Children), please contact us at https://www.tiktok.com/legal/report/feedback."
+          ],
+          "context_before": [
+            "The privacy of children is important to us. We provide a separate experience for users under age 13 (“Child” or “Children”) (as well as users who are 13 years old in Florida) in the United States, in which we collect and process only limited information. Please see our Children’s Privacy Policy to learn more."
+          ],
+          "context_after": [
+            "As a parent or guardian, you can also request to delete the account of your Child or to download their data, by contacting us at https://www.tiktok.com/legal/report/privacy. Depending on your state of residence, you may also have the ability to exercise these rights over your teen’s account, or to exercise other rights in connection with your Child or teen by contacting us at https://www.tiktok.com/legal/report/privacy. We will address these requests in accordance with applicable law."
+          ],
+          "changed_words": 55
+        }
+      ],
+      "ai": {
+        "headline": "TikTok may keep some data from children under 13 for age checks",
+        "summary": "TikTok now says that when it finds a child's data was collected outside the separate under-13 experience, it may keep limited information from that child to build and use tools that estimate users' ages, or where needed to comply with law, instead of deleting everything. Previously it said it would delete this data and terminate the account without exception.",
+        "severity": "moderate",
+        "categories": [
+          "children",
+          "data_collection"
+        ],
+        "what_you_can_do": "As a parent or guardian, you can request to delete your child's account or download their data by contacting TikTok at https://www.tiktok.com/legal/report/privacy.",
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "venmo",
+      "doc": "privacy",
+      "date": "2026-12-21",
+      "source": "daily",
+      "file": "policies/venmo/privacy.txt",
+      "changed_words": 31,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "Privacy Statement",
+            "User Agreement",
+            "Venmo Long Form Disclosure",
+            "Licenses",
+            "Consent",
+            "Cookies",
+            "Helpful Information",
+            "Approved Business Account Addendum",
+            "Mastercard Cardholder Agreement",
+            "Venmo Mastercard Privacy Policy",
+            "Cryptocurrency Terms & Conditions",
+            "Open Source Attribution"
+          ],
+          "context_before": [
+            "Venmo Legal Agreements"
+          ],
+          "context_after": [
+            "DATE EFFECTIVE: November 17, 2025"
+          ],
+          "changed_words": 31
+        }
+      ]
+    },
+    {
+      "company": "venmo",
+      "doc": "terms",
+      "date": "2026-12-21",
+      "source": "daily",
+      "file": "policies/venmo/terms.txt",
+      "changed_words": 31,
+      "hunks": [
+        {
+          "removed": [
+            "Privacy Statement",
+            "User Agreement",
+            "Venmo Long Form Disclosure",
+            "Licenses",
+            "Consent",
+            "Cookies",
+            "Helpful Information",
+            "Approved Business Account Addendum",
+            "Mastercard Cardholder Agreement",
+            "Venmo Mastercard Privacy Policy",
+            "Cryptocurrency Terms & Conditions",
+            "Open Source Attribution"
+          ],
+          "added": [],
+          "context_before": [
+            "Venmo Legal Agreements"
+          ],
+          "context_after": [
+            "User Agreement"
+          ],
+          "changed_words": 31
+        }
+      ],
+      "ai": {
+        "headline": "Venmo reorganizes its legal links list; no new rules added",
+        "summary": "Venmo removed a long list of links from its Legal Agreements section, including the Privacy Statement, Cryptocurrency Terms, and Mastercard Cardholder Agreement. This looks like a menu or page reorganization rather than new rules, and the removed text was only a list of links with no new terms added.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "x",
+      "doc": "terms",
+      "date": "2026-12-21",
+      "source": "daily",
+      "file": "policies/x/terms.txt",
+      "changed_words": 7,
+      "hunks": [
+        {
+          "removed": [
+            "Pre-Filing Notice and Informal Dispute Resolution. Before either you or we initiate an arbitration, the party asserting a dispute must first send the other party an individualized written Notice of Dispute. Any Notice of Dispute to us must be sent by mail to SpaceX Super Intelligence LLC, Attn: Legal Department, 800 W Cesar Chavez St., Austin, TX 78701, USA; any Notice of Dispute to you will be sent to the email address or physical address associated with your account (or, if none, the most recent contact information we have on file for you). The Notice of Dispute must include: (a) the claimant’s full name, physical address, email address, and any username or account information associated with the Service; (b) a description of the nature and factual basis of the claim or dispute; and (c) the specific relief sought, including any monetary amount. The Notice of Dispute must be personally signed by the claimant (if an individual) or by an authorized representative (for SpaceX Super Intelligence). After receipt of a complete Notice of Dispute, you and we agree to negotiate in good faith for sixty (60) days to try to resolve the dispute informally. During that sixty (60) day period, if either party requests, the parties shall hold an individualized telephone or videoconference to discuss the dispute; each party’s counsel may participate in the conference, and the claimant shall also participate personally if requested. Any applicable statutes of limitations (including the limitations periods in this Section 6) and any arbitration filing-fee deadlines shall be tolled while the parties engage in this informal dispute-resolution process. Completing this sixty (60) day notice and informal dispute-resolution process is a condition precedent to initiating arbitration. If either party initiates arbitration without first satisfying this condition precedent, a court of competent jurisdiction may enforce it (including by enjoining the filing or prosecution of an arbitration demand), and in any Mass Arbitration the JAMS Process Administrator may also determine whether this condition precedent has been met and how to proceed if it has not."
+          ],
+          "added": [
+            "Pre-Filing Notice and Informal Dispute Resolution. Before either you or we initiate an arbitration, the party asserting a dispute must first send the other party an individualized written notice of dispute (“Notice of Dispute”). Any Notice of Dispute to us must be sent by mail to SpaceX Super Intelligence LLC, Attn: Legal Department, 800 W Cesar Chavez St., Austin, TX 78701, USA; any Notice of Dispute to you will be sent to the email address or physical address associated with your account (or, if none, the most recent contact information we have on file for you). The Notice of Dispute must include: (a) the claimant’s full name, physical address, email address, and any username or account information associated with the Service; (b) a description of the nature and factual basis of the claim or dispute; and (c) the specific relief sought, including any monetary amount. The Notice of Dispute must be personally signed by the claimant (if an individual) or by an authorized representative (for SpaceX Super Intelligence). After receipt of a complete Notice of Dispute, you and we agree to negotiate in good faith for sixty (60) days to try to resolve the dispute informally. During that sixty (60) day period, if either party requests, the parties shall hold an individualized telephone or videoconference to discuss the dispute; each party’s counsel may participate in the conference, and the claimant shall also participate personally if requested. Any applicable statutes of limitations (including the limitations periods in this Section 6) and any arbitration filing-fee deadlines shall be tolled while the parties engage in this informal dispute-resolution process. Completing this sixty (60) day notice and informal dispute-resolution process is a condition precedent to initiating arbitration. If either party initiates arbitration without first satisfying this condition precedent, a court of competent jurisdiction may enforce it (including by enjoining the filing or prosecution of an arbitration demand), and in any Mass Arbitration the JAMS Process Administrator may also determine whether this condition precedent has been met and how to proceed if it has not."
+          ],
+          "context_before": [
+            "The parties agree that any arbitration shall be conducted on an individual basis only, and not as a class, collective, or representative action. The arbitrator shall have no authority to consolidate claims or to preside over any form of class, collective, or representative proceeding, provided that, if twenty-five (25) or more similar Demands for Arbitration are filed against us or our corporate affiliates by individual claimants represented by the same law firm or law firms acting in coordination, you and we agree that the JAMS Mass Arbitration Procedures and Guidelines, as in effect when the first such Demands are filed (the “Mass Arbitration Procedures”), shall apply and that such Demands shall constitute a “Mass Arbitration” under the Mass Arbitration Procedures. In a Mass Arbitration, JAMS may designate a Process Administrator, and the Process Administrator and arbitrator(s) may administer, coordinate, batch, or consolidate such Demands for procedural, administrative, scheduling, arbitrator-appointment, information-exchange, and hearing purposes as provided in the Mass Arbitration Procedures, and fees shall be assessed under the applicable JAMS Mass Arbitration Fee Schedule, subject to the JAMS Consumer Minimum Standards. Any such coordination or consolidation shall not constitute a class, collective, or representative proceeding; each claimant’s claims shall be decided on their individual merits, and any relief shall be awarded only to the individual claimant."
+          ],
+          "context_after": [
+            "For the avoidance of doubt, the choice of law, forum selection, and arbitration provisions of this section shall apply regardless of whether a dispute or any claims contained therein are based in contract, tort, statute, common law, or otherwise, and the choice of law, forum selection, and arbitration provisions of this section shall apply to pending and future disputes and shall apply to your dispute regardless of when the conduct relating to the dispute arose or occurred. The choice of law, forum selection, and arbitration provisions of this section shall also extend to disputes involving our U.S. corporate affiliates, including but not limited to any U.S. SpaceX Super Intelligence, Cursor, or SpaceX entities, who are intended third-party beneficiaries of this paragraph and who also consent to jurisdiction and venue in the courts specified in this section and to the arbitration provision in this section."
+          ],
+          "changed_words": 7
+        }
+      ],
+      "ai": {
+        "headline": "X adds mass arbitration procedures for claims filed in large groups",
+        "summary": "If 25 or more similar arbitration demands are filed against X or its affiliates by individuals represented by the same or coordinating law firms, the JAMS Mass Arbitration Procedures will apply, letting the arbitrator and a Process Administrator batch, coordinate, or consolidate those claims for procedural purposes. Each claim is still decided individually, and the existing individual-only arbitration rule and pre-filing notice requirements remain in place.",
+        "severity": "major",
+        "categories": [
+          "legal",
+          "your_rights"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    }
+  ]
+}
