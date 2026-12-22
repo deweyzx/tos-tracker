@@ -70,7 +70,17 @@
           ],
           "changed_words": 31
         }
-      ]
+      ],
+      "ai": {
+        "headline": "Venmo adds a list of related legal agreements to its privacy page",
+        "summary": "Venmo's privacy policy page now includes a list of its related legal agreements, such as the User Agreement, Cryptocurrency Terms, and Venmo Mastercard Cardholder Agreement. This appears to be a navigation or reference change, and the text provided does not show any new rules about how user data is used.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
     },
     {
       "company": "venmo",

@@ -3,14 +3,14 @@ Before you scroll, read this
 It’s really hard to make everyone happy with a Privacy Policy. Most people who use X want something short and easy to understand. While we wish we could fit everything you need to know into a post, our regulators ask us to meet our legal obligations by describing them all in a lot of detail.
 With that in mind, we’ve written our Privacy Policy as simply as possible to empower you to make informed decisions when you use X by making sure you understand and have control over the information we collect, how it’s used, and when it’s shared.
 So if you skip reading every word of the Privacy Policy, at least know this:
-‎>x<‎ is a public platform
+‎>x<‎‎ is a public platform
 Learn what’s viewable & searchable
 We collect some data
 about you
 Learn what we collect & how
 Affiliate services may have their own policies
 Learn about affiliates
-We use your data to make ‎>x<‎ better
+We use your data to make ‎>x<‎‎ better
 Learn how we make your info work
 You can control your experience
 Learn how to update your settings
@@ -26,7 +26,7 @@ Payment information. In order to purchase ads or other offerings provided as par
 Preferences. When you set your preferences using your settings, we collect that information so that we can respect your preferences.
 Biometric information. Based on your consent, we may collect and use your biometric information for safety, security, and identification purposes.
 Job applications / recommendations. We may collect and use your personal information (such as your biographical information, employment history, educational history, employment preferences, skills and abilities, and job search activity and engagement, in addition to the information we already collect as disclosed in the “Information we collect when you use X” section of our Privacy Policy below) to recommend potential jobs to you, to share with potential employers when you apply for a job, to enable connections for professional opportunities, and to show you more relevant advertising.
-1.2 Information we collect when you use ‎>x<‎
+1.2 Information we collect when you use ‎>x<‎‎
 When you use our services, we collect information about how you use our products and services. We use that information to provide you with products and services, to help keep X more secure and respectful for everyone, and more relevant to you.
 Usage information. We collect information about your activity on X, including:
 Posts and other content you post (including the date, application, and version of X) and information about your broadcast activity (e.g., Spaces), including broadcasts you’ve created and when you created them, your lists, bookmarks, and Communities you are a part of.
@@ -125,17 +125,17 @@ To submit a request related to access, modification, or deletion of your informa
 We provide X to people all over the world and provide many of the same privacy tools and controls to all of our users regardless of where they live. However, your experience may be slightly different than users in other countries to ensure X respects local requirements.
 6.1 We have specific legal bases to use your information
 X has carefully considered the legal reasons it is permitted to collect, use, share and otherwise process your information. If you want to dig in to learn more and better understand the nuances, we’d encourage you to check out this additional information about data processing. And no, we don’t sell your personal information.
-6.2 We move your data to make ‎>x<‎ work for you
+6.2 We move your data to make ‎>x<‎‎ work for you
 Just as you use X to seamlessly participate in global conversations with people in countries all over the world, X must move information across borders and to different countries around the world to support the safe and reliable service you depend on. For example, if you live in Europe and are having a conversation with someone in the United States, information has to move between those countries to provide that experience – it’s what you expect from us.
 We also use data centers and cloud providers, and engage our affiliates and third-party partners and service providers located in many parts of the world to help us provide our services. Before we move data between countries we look at the risks that may be presented to the data and rely on standard contractual clauses (SCCs), where applicable, to ensure your data rights are protected. To request a copy of the SCCs, please contact us here. If data will be shared with a third party, we require them to maintain the same protections over your data that we provide directly.
 X is a participant in the EU-US Data Privacy Framework (DPF), the Swiss-US DPF and the UK Extension to the EU-US DPF. X complies with the DPF Principles for all its processing of personal data received from the European Union, Switzerland and the UK, in reliance on the EU-US DPF, Swiss-US DPF and UK Extension to the EU-US DPF, respectively. If you have an inquiry or complaint related to our participation in the DPF, please contact us here. As part of our participation in the DPF, if you have a dispute with us about our adherence to the DPF Principles, we will seek to resolve it through our internal complaint resolution process, alternatively through the US-based independent dispute resolution body JAMS, and under certain conditions, through the DPF Arbitration Process following the procedures and subject to the conditions described in Annex 1 to the DPF Principles. DPF participants are subject to the investigatory and enforcement powers of the US Federal Trade Commission and other authorized statutory bodies. Under certain circumstances, participants may be liable for the transfer of personal data from the EU, Switzerland and the UK to third parties outside the EU, Switzerland and the UK. Learn more about the EU-US DPF, the Swiss-US DPF and the UK Extension to the EU-US DPF here.
-7. ‎>x<‎'s Audience
+7. ‎>x<‎‎'s Audience
 8. Changes To This Privacy Policy
 The most current version of this Privacy Policy governs our processing of your personal data and we may revise this Privacy Policy from time to time as needed.
 If we do revise this Privacy Policy and make changes that are determined by us to be material, we will provide you notice and an opportunity to review the revised Privacy Policy before you continue to use X.
 9. General
 The X Privacy Policy is written in English but is made available in multiple languages through translations. X strives to make the translations as accurate as possible to the original English version. However, in case of any discrepancies or inconsistencies, the English language version of the X Privacy Policy shall take precedence. You acknowledge that English shall be the language of reference for interpreting and constructing the terms of the X Privacy Policy.
-10. How To Contact ‎>x<‎
+10. How To Contact ‎>x<‎‎
 We want to hear from you if you have thoughts or questions about this Privacy Policy. You can contact us via our Privacy Policy Inquiries page or by writing to us at the appropriate address below. Information about our handling of California Consumer Privacy Act (CCPA) requests is available here. Information about our handling of “Consumer Health Data” and associated requests as defined under Washington State’s My Health My Data Act and other similar state laws is available here. For Oregon residents, more information about our handling of personal information described in this Privacy Policy and associated requests and appeals under Oregon’s Consumer Privacy Act (OCPA) is available here.
 If you live in the United States or any other country outside of the European Union, EFTA States, or the United Kingdom, the data controller responsible for your personal data is X Corp., with an address of:
 X Corp.
