@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-23",
+  "changes": [
+    {
+      "company": "reddit",
+      "doc": "terms",
+      "date": "2026-12-23",
+      "source": "daily",
+      "file": "policies/reddit/terms.txt",
+      "changed_words": 15,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "Eesti Keel - Eesti"
+          ],
+          "context_before": [
+            "Deutsch – Deutschland"
+          ],
+          "context_after": [
+            "Español - España"
+          ],
+          "changed_words": 4
+        },
+        {
+          "removed": [],
+          "added": [
+            "Irish"
+          ],
+          "context_before": [
+            "Hrvatski – Hrvatska"
+          ],
+          "context_after": [
+            "Italiano - Italia"
+          ],
+          "changed_words": 1
+        },
+        {
+          "removed": [],
+          "added": [
+            "Latviešu valoda - Latvija",
+            "Lietuvių (Lietuva)"
+          ],
+          "context_before": [
+            "Italiano - Italia"
+          ],
+          "context_after": [
+            "Magyar – Magyarország"
+          ],
+          "changed_words": 6
+        },
+        {
+          "removed": [],
+          "added": [
+            "Maltese"
+          ],
+          "context_before": [
+            "Magyar – Magyarország"
+          ],
+          "context_after": [
+            "Nederlands - Nederland"
+          ],
+          "changed_words": 1
+        },
+        {
+          "removed": [],
+          "added": [
+            "Slovenščina - Slovenija"
+          ],
+          "context_before": [
+            "Slovenčina - Slovensko"
+          ],
+          "context_after": [
+            "Suomi – Suomi"
+          ],
+          "changed_words": 3
+        }
+      ],
+      "ai": {
+        "headline": "Reddit adds several European language options to its terms page",
+        "summary": "Reddit's terms now list additional language and country options, including Estonian, Irish, Latvian, Lithuanian, Maltese, and Slovenian. These changes only affect the list of available languages and do not change any rules about user data, content, or rights.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "shein",
+      "doc": "terms",
+      "date": "2026-12-23",
+      "source": "daily",
+      "file": "policies/shein/terms.txt",
+      "changed_words": 2,
+      "hunks": [
+        {
+          "removed": [
+            "As we ask others to respect our intellectual property rights, we respect the intellectual property rights of others. If you believe that material located on or linked to by the Services violates your copyright, trademark, or other intellectual property rights, please submit your complaint through our online intellectual property complaint portal. Alternatively, you may send a notice of claimed infringement to us_legal@sheingroup.com with the subject “Takedown Request.” Any such notice must include the following information:"
+          ],
+          "added": [
+            "As we ask others to respect our intellectual property rights, we respect the intellectual property rights of others. If you believe that material located on or linked to by the Services violates your copyright, trademark, or other intellectual property rights, please submit your complaint through our online intellectual property complaint portal. Alternatively, you may send a notice of claimed infringement to ip@sheingroup.com with the subject “Takedown Request.” Any such notice must include the following information:"
+          ],
+          "context_before": [
+            "15.1 Notice Requirements"
+          ],
+          "context_after": [
+            "A physical or electronic signature of a person authorized to act on behalf of the owner of the intellectual property right that has been allegedly infringed."
+          ],
+          "changed_words": 2
+        }
+      ],
+      "ai": {
+        "headline": "Shein changes the email address for copyright takedown requests",
+        "summary": "Shein's Terms now direct intellectual property takedown notices to ip@sheingroup.com instead of us_legal@sheingroup.com. The rest of the process is unchanged, so this is a contact detail update only.",
+        "severity": "minor",
+        "categories": [
+          "legal"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "telegram",
+      "doc": "privacy",
+      "date": "2026-12-23",
+      "source": "daily",
+      "file": "policies/telegram/privacy.txt",
+      "changed_words": 1,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "Premium"
+          ],
+          "context_before": [
+            "Safety"
+          ],
+          "context_after": [
+            "Telegram Privacy Policy"
+          ],
+          "changed_words": 1
+        }
+      ],
+      "ai": {
+        "headline": "Telegram adds a \"Premium\" label to its Privacy Policy page",
+        "summary": "Telegram's privacy policy now includes the word \"Premium\" in its title area, with no change to the rules described in the excerpt provided. Based on this excerpt alone, nothing about how your data is used has changed.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "telegram",
+      "doc": "terms",
+      "date": "2026-12-23",
+      "source": "daily",
+      "file": "policies/telegram/terms.txt",
+      "changed_words": 1,
+      "hunks": [
+        {
+          "removed": [],
+          "added": [
+            "Premium"
+          ],
+          "context_before": [
+            "Safety"
+          ],
+          "context_after": [
+            "Terms of Service"
+          ],
+          "changed_words": 1
+        }
+      ],
+      "ai": {
+        "headline": "Telegram adds a \"Premium\" heading to its Terms of Service",
+        "summary": "Telegram's Terms of Service now include a \"Premium\" heading between \"Safety\" and \"Terms of Service.\" The change shown is only the heading itself, with no new rules or wording included, so it does not show what Premium terms say.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "tiktok",
+      "doc": "privacy",
+      "date": "2026-12-23",
+      "source": "daily",
+      "file": "policies/tiktok/privacy.txt",
+      "changed_words": 2,
+      "hunks": [
+        {
+          "removed": [
+            "{\"region\":\"US-TTP2\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "added": [
+            "{\"region\":\"US-TTP\",\"locale\":\"en\",\"isCookieBannerDisabled\":false}"
+          ],
+          "context_before": [
+            "{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\",\"domain\":\"https://mon16-normal-useast5.tiktokv.us\",\"pluginPathPrefix\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}"
+          ],
+          "context_after": [
+            "{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}"
+          ],
+          "changed_words": 2
+        }
+      ],
+      "ai": {
+        "headline": "TikTok's privacy page region setting changed from US-TTP2 to US-TTP",
+        "summary": "The only change in this document is a page configuration value (a region code in the website's code, changed from \"US-TTP2\" to \"US-TTP\"). It is a technical setting for how the page loads and does not describe any change to how TikTok handles users' data, rights, or content.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    }
+  ]
+}
