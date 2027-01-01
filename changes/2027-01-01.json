@@ -1,0 +1,961 @@
+{
+  "date": "2027-01-01",
+  "changes": [
+    {
+      "company": "amazon",
+      "doc": "privacy",
+      "date": "2027-01-01",
+      "source": "daily",
+      "file": "policies/amazon/privacy.txt",
+      "changed_words": 337,
+      "hunks": [
+        {
+          "removed": [
+            "Get to Know Us",
+            "Careers",
+            "Amazon Newsletter"
+          ],
+          "added": [
+            "Customer Service"
+          ],
+          "context_before": [
+            "Back to top"
+          ],
+          "context_after": [
+            "About Amazon"
+          ],
+          "changed_words": 9
+        },
+        {
+          "removed": [
+            "Accessibility",
+            "Sustainability",
+            "Press Center",
+            "Investor Relations",
+            "Amazon Devices",
+            "Amazon Science",
+            "Make Money with Us",
+            "Sell on Amazon",
+            "Sell apps on Amazon",
+            "Supply to Amazon",
+            "Protect & Build Your Brand",
+            "Become an Affiliate",
+            "Become a Delivery Driver",
+            "Start a Package Delivery Business",
+            "Advertise Your Products",
+            "Self-Publish with Us",
+            "Become an Amazon Hub Partner",
+            "›See More Ways to Make Money",
+            "Amazon Payment Products",
+            "Amazon Visa",
+            "Amazon Store Card",
+            "Amazon Secured Card",
+            "Amazon Business Card",
+            "Shop with Points",
+            "Credit Card Marketplace",
+            "Reload Your Balance",
+            "Gift Cards",
+            "Amazon Currency Converter",
+            "Let Us Help You",
+            "Your Account",
+            "Your Orders",
+            "Shipping Rates & Policies",
+            "Amazon Prime",
+            "Returns & Replacements",
+            "Manage Your Content and Devices",
+            "Recalls and Product Safety Alerts",
+            "Registry & Gift List",
+            "Help",
+            "English",
+            "United States",
+            "Amazon Music",
+            "Stream millions",
+            "of songs",
+            "Amazon Ads",
+            "Reach customers",
+            "wherever they",
+            "spend their time",
+            "6pm",
+            "Score deals",
+            "on fashion brands",
+            "AbeBooks",
+            "Books, art",
+            "& collectibles",
+            "ACX",
+            "Audiobook Publishing",
+            "Made Easy",
+            "Sell on Amazon",
+            "Start a Selling Account",
+            "Veeqo",
+            "Shipping Software",
+            "Inventory Management",
+            "Amazon Business",
+            "Everything For",
+            "Your Business",
+            "Amazon Fresh",
+            "Groceries & More",
+            "Right To Your Door",
+            "AmazonGlobal",
+            "Ship Orders",
+            "Internationally",
+            "Home Services",
+            "Experienced Pros",
+            "Happiness Guarantee",
+            "Amazon Web Services",
+            "Scalable Cloud",
+            "Computing Services",
+            "Audible",
+            "Listen to Books & Original",
+            "Audio Performances",
+            "Box Office Mojo",
+            "Find Movie",
+            "Box Office Data",
+            "Goodreads",
+            "Book reviews",
+            "& recommendations",
+            "IMDb",
+            "Movies, TV",
+            "& Celebrities",
+            "IMDbPro",
+            "Get Info Entertainment",
+            "Professionals Need",
+            "Kindle Direct Publishing",
+            "Indie Digital & Print Publishing",
+            "Made Easy",
+            "Amazon Photos",
+            "Unlimited Photo Storage",
+            "Free With Prime",
+            "Prime Video Direct",
+            "Video Distribution",
+            "Made Easy",
+            "Shopbop",
+            "Designer",
+            "Fashion Brands",
+            "Amazon Resale",
+            "Great Deals on",
+            "Quality Used Products",
+            "Whole Foods Market",
+            "America’s Healthiest",
+            "Grocery Store",
+            "Woot!",
+            "Deals and",
+            "Shenanigans",
+            "Zappos",
+            "Shoes &",
+            "Clothing",
+            "Ring",
+            "Smart Home",
+            "Security Systems",
+            "eero WiFi",
+            "Stream 4K Video",
+            "in Every Room",
+            "Blink",
+            "Smart Security",
+            "for Every Home",
+            "Neighbors App",
+            "Real-Time Crime",
+            "& Safety Alerts",
+            "PillPack",
+            "Pharmacy Simplified",
+            "Amazon Renewed",
+            "Refurbished tech",
+            "you can trust"
+          ],
+          "added": [],
+          "context_before": [
+            "About Amazon"
+          ],
+          "context_after": [
+            "Conditions of Use"
+          ],
+          "changed_words": 316
+        },
+        {
+          "removed": [],
+          "added": [
+            "Consumer Health Data Privacy Disclosure"
+          ],
+          "context_before": [
+            "Conditions of Use"
+          ],
+          "context_after": [
+            "Privacy Notice"
+          ],
+          "changed_words": 5
+        },
+        {
+          "removed": [
+            "Consumer Health Data Privacy Disclosure"
+          ],
+          "added": [
+            "Product Recalls"
+          ],
+          "context_before": [
+            "Privacy Notice"
+          ],
+          "context_after": [
+            "Your Ads Privacy Choices"
+          ],
+          "changed_words": 7
+        }
+      ],
+      "ai": {
+        "headline": "Amazon's privacy page swaps some footer links; no new data rules",
+        "summary": "Amazon's privacy page changed only its footer navigation: \"Customer Service\" replaced a few links, a long list of site links was removed, \"Consumer Health Data Privacy Disclosure\" and \"Product Recalls\" were swapped in and out. These are menu and link changes, not new rules about how your data is used.",
+        "severity": "minor",
+        "categories": [
+          "other"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "dropbox",
+      "doc": "privacy",
+      "date": "2027-01-01",
+      "source": "daily",
+      "file": "policies/dropbox/privacy.txt",
+      "changed_words": 416,
+      "hunks": [
+        {
+          "removed": [
+            "Dropbox’s Privacy Policy will be changing effective January 1, 2027. Click here to review."
+          ],
+          "added": [],
+          "context_before": [],
+          "context_after": [
+            "If your organization signed a Dropbox Business, Dropbox Services, or Dropbox Enterprise Agreement with Dropbox, that Agreement may have modified the privacy policy below. Please contact your organization’s Admin for details."
+          ],
+          "changed_words": 14
+        },
+        {
+          "removed": [
+            "Posted: May 30, 2025"
+          ],
+          "added": [
+            "Posted: September 1, 2026"
+          ],
+          "context_before": [
+            "Dropbox Privacy Policy"
+          ],
+          "context_after": [
+            "You can see the previous Privacy Policy here."
+          ],
+          "changed_words": 6
+        },
+        {
+          "removed": [
+            "We collect and use the following information to provide, improve, protect, and promote our Services."
+          ],
+          "added": [
+            "What we collect and bases for processing your data. We collect information as described in the following categories. These categories of information are used to provide, improve, protect, and promote our Services. We collect and use the personal data described in these categories in order to provide you with the Services in a reliable and secure manner. We also collect and use personal data for our legitimate business needs. To the extent we process your personal data for other purposes, we ask for your consent in advance or require that our partners obtain such consent. For more information on the details of how we use your data to improve and promote the Services, the lawful bases for processing your data, the categories of personal data included, and how we use artificial intelligence and machine learning, please see our FAQ."
+          ],
+          "context_before": [
+            "What & Why"
+          ],
+          "context_after": [
+            "Account information. We collect, and associate with your account, the information you provide to us when you do things such as sign up for your account, upgrade to a paid plan, and set up two-factor authentication (like your name, email address, phone number, payment info, and physical address)."
+          ],
+          "changed_words": 128
+        },
+        {
+          "removed": [
+            "Your Stuff. Our Services are designed as a simple and personalized way for you to store your files, documents, photos, comments, messages, data from connected services, and so on (“Your Stuff”), collaborate with others, and work across multiple devices and services. To make that possible, we store, process, and transmit Your Stuff as well as information related to it. This related information includes your profile information that makes it easier to collaborate and share Your Stuff with others, as well as things like the size of the file, the time it was uploaded, collaborators, and usage activity."
+          ],
+          "added": [
+            "Your Stuff. Our Services are designed as a simple and personalized way for you to store your files, documents, photos, comments, messages, data from connected services, and so on (“Your Stuff”), collaborate with others, and work across multiple devices and services. To make that possible, we store, process, and transmit Your Stuff as well as information related to it. This related information includes your profile information that makes it easier to collaborate and share Your Stuff with others, as well as things like the size of the file, the time it was uploaded, collaborators, and usage activity. Please see our FAQ for more detail regarding how Your Stuff may be used to improve the Services."
+          ],
+          "context_before": [
+            "Account information. We collect, and associate with your account, the information you provide to us when you do things such as sign up for your account, upgrade to a paid plan, and set up two-factor authentication (like your name, email address, phone number, payment info, and physical address)."
+          ],
+          "context_after": [
+            "Contacts. You may choose to give us access to your contacts to make it easy for you, and your Dropbox Team if you’re a Dropbox Team user, to do things like share and collaborate on Your Stuff, send messages, and invite others to use the Services. If you do, we’ll store those contacts on our servers."
+          ],
+          "changed_words": 18
+        },
+        {
+          "removed": [
+            "Usage information. We collect information related to how you use the Services, including actions you take in your account (like sharing, editing, viewing, creating and moving files or folders, and sending and receiving electronic signature requests and other transactions). We use this information to provide, improve, and promote our Services, and protect Dropbox users. Please refer to our FAQ for more information about how we use this usage information."
+          ],
+          "added": [
+            "Usage information. We collect information related to how you use the Services, including actions you take in your account (like sharing, editing, viewing, creating and moving files or folders, and sending and receiving electronic signature requests and other transactions)."
+          ],
+          "context_before": [
+            "Contacts. You may choose to give us access to your contacts to make it easy for you, and your Dropbox Team if you’re a Dropbox Team user, to do things like share and collaborate on Your Stuff, send messages, and invite others to use the Services. If you do, we’ll store those contacts on our servers."
+          ],
+          "context_after": [
+            "Device information. We also collect information from and about the devices you use to access the Services. This includes things like IP addresses, the type of browser and device you use, the web page you visited before coming to our sites, and identifiers associated with your devices. Your devices (depending on their settings) may also transmit location information to the Services. For example, we use device information to detect abuse and identify and troubleshoot bugs."
+          ],
+          "changed_words": 30
+        },
+        {
+          "removed": [
+            "Cookies and other technologies. We use technologies like cookies and pixel tags to provide, improve, protect, and promote our Services. For example, cookies help us with things like remembering your username for your next visit, understanding how you are interacting with our Services, and improving them based on that information. You can set your browser to not accept cookies, but this may limit your ability to use the Services. If our systems receive a DNT:1 signal from your browser, we’ll respond to that signal as outlined here. We may also use third-party service providers that set cookies and similar technologies to promote Dropbox services. You can learn more about how cookies and similar technologies work, as well as how to opt out of the use of them for advertising purposes, here."
+          ],
+          "added": [
+            "Cookies and other technologies. We use technologies like cookies and pixel tags as part of our Services. For example, cookies help us with things like remembering your username for your next visit, understanding how you are interacting with our Services, and improving them based on that information. You can set your browser to not accept cookies, but this may limit your ability to use the Services. If our systems receive a DNT:1 signal from your browser, we’ll respond to that signal as outlined here. We may also use third-party service providers that set cookies and similar technologies to promote Dropbox services. You can learn more about how cookies and similar technologies work, as well as how to opt out of the use of them for advertising purposes, here."
+          ],
+          "context_before": [
+            "Device information. We also collect information from and about the devices you use to access the Services. This includes things like IP addresses, the type of browser and device you use, the web page you visited before coming to our sites, and identifiers associated with your devices. Your devices (depending on their settings) may also transmit location information to the Services. For example, we use device information to detect abuse and identify and troubleshoot bugs."
+          ],
+          "context_after": [
+            "Recipient and viewer analytics. When you view content included in portions of our Services that provide analytics to content owners, we collect information including your identifying and device information, such as email addresses, IP addresses, and device identifiers of devices you use to view the content. We also collect information on how you interact with the viewed content, such as the date and time you view the content, the number of times and length of time you view the content, and which portions of the content you view."
+          ],
+          "changed_words": 9
+        },
+        {
+          "removed": [
+            "Bases for processing your data. We collect and use the personal data described above in order to provide you with the Services in a reliable and secure manner. We also collect and use personal data for our legitimate business needs. To the extent we process your personal data for other purposes, we ask for your consent in advance or require that our partners obtain such consent. For more information on the lawful bases for processing your data, the categories of personal information included, and how we use artificial intelligence and machine learning, please see our FAQ."
+          ],
+          "added": [],
+          "context_before": [
+            "We sometimes contact people who don’t have a Dropbox account. For recipients in the EU, we or a third party will obtain consent before reaching out. If you receive an email and no longer wish to be contacted by Dropbox, you can unsubscribe and remove yourself from our contact list via the message itself."
+          ],
+          "context_after": [
+            "With Whom"
+          ],
+          "changed_words": 96
+        },
+        {
+          "removed": [
+            "Others working for and with Dropbox. Dropbox uses certain trusted third parties (for example, providers of customer support and IT services) for the business purposes of helping us provide, improve, protect, and promote our Services. These third parties will access your information to perform tasks on our behalf, and we’ll remain responsible for their handling of your information per our instructions. For a list of categories of trusted third parties that we use to process your personal data and more details on the categories of personal information that we’ve disclosed, please see our FAQ."
+          ],
+          "added": [
+            "Others working for and with Dropbox. Dropbox uses certain trusted third parties (for example, providers of customer support and IT services) for the business purposes of helping us provide, improve, protect, and promote our Services. These third parties will access your information to perform tasks on our behalf, and we’ll remain responsible for their handling of your information per our instructions. For a list of categories of trusted third parties that we use to process your personal data and more details on the categories of personal data that we’ve disclosed, please see our FAQ."
+          ],
+          "context_before": [
+            "We may share information as discussed below, but we won’t sell it to advertisers or other third parties."
+          ],
+          "context_after": [
+            "Other Dropbox Companies. Dropbox shares infrastructure, systems, and technology with other Dropbox Companies to provide, improve, protect, and promote Dropbox Company Services. We process your information across the Dropbox Companies for these purposes, as permitted by applicable law and in accordance with their terms and policies. For more information on Dropbox Companies, Dropbox Company Services, and how your data is used, please see our FAQ."
+          ],
+          "changed_words": 2
+        },
+        {
+          "removed": [
+            "Team Admins. If you are a user of a Dropbox Team, your administrator may have the ability to access and control your Dropbox Team account. Please refer to your organization’s internal policies if you have questions about this. If you aren’t a Dropbox Team user but interact with a Dropbox Team user (for example, by joining a shared folder or accessing stuff shared by that user), members of that organization may be able to view information about you (such as your name, email address, and profile picture) and your interaction with the Dropbox Team user (such as your IP address). If you share Your Stuff with a Dropbox Team user, the administrator of the team account may have the ability to access and edit what you share."
+          ],
+          "added": [
+            "Team Admins. If you are a user of a Dropbox Team, your administrator may have the ability to access and control your Dropbox Team account. Please refer to your organization’s internal policies if you have questions about this. If you aren’t a Dropbox Team user but interact with a Dropbox Team user (for example, by joining a shared folder or accessing stuff shared by that user), members of that organization may be able to view information about you (such as your name, email address, and profile picture) and your interaction with the Dropbox Team user (such as your IP address). If you share Your Stuff with a Dropbox Team user, the administrator of the team account may have the ability to access and edit what you share. If you are on a Dropbox Team and have multiple accounts associated with the same email address, your Dropbox Team(s) administrator(s) may be able to view changes in account state for your other accounts, such as suspension, deletion, termination, account capture, or removal from another Dropbox Team."
+          ],
+          "context_before": [
+            "Other applications. You can choose to connect your Dropbox account with third-party services––for example, via Dropbox APIs. By doing so, you’re enabling Dropbox and those third parties to exchange information about you and data in your account so that Dropbox and those third parties can provide, improve, protect, and promote their services. Please remember that third parties’ use of your information will be governed by their own privacy policies and terms of service."
+          ],
+          "context_after": [
+            "Law & Order and the Public Interest. We may disclose your information to third parties if we determine that such disclosure is reasonably necessary to: (a) comply with any applicable law, regulation, legal process, or appropriate government request; (b) protect any person from death or serious bodily injury; (c) prevent fraud or abuse of Dropbox or our users; (d) protect Dropbox’s rights, property, safety, or interest; or (e) perform a task carried out in the public interest."
+          ],
+          "changed_words": 47
+        },
+        {
+          "removed": [
+            "User Controls. You can access, amend, download, and delete your personal information by logging into your Dropbox account and going to your account settings page. Learn more here about managing your account information generally, or click here to learn how to change your profile information."
+          ],
+          "added": [
+            "User Controls. You can access, amend, download, and delete your personal data by logging into your Dropbox account and going to your account settings page. Learn more here about managing your account information generally, or click here to learn how to change your profile information."
+          ],
+          "context_before": [
+            "For more information about how we enforce our Acceptable Use Policy and detect abusive behavior and content, please see our FAQ."
+          ],
+          "context_after": [
+            "Retention. When you sign up for an account with us, we’ll retain information you store on our Services for as long as your account exists or as long as we need it to provide you the Services. If you delete your account, we’ll initiate deletion of this information after 30 days. Learn more here. But please note: (1) there might be some latency in deleting this information from our servers and back-up storage; and (2) we may retain this information if necessary to comply with our legal obligations, resolve disputes, or enforce our agreements."
+          ],
+          "changed_words": 2
+        },
+        {
+          "removed": [
+            "Data Privacy Frameworks. Dropbox, Inc. complies with the EU-U.S. and Swiss-U.S. Data Privacy Frameworks, as well as the UK Extension to the EU-U.S. Data Privacy Framework, as set forth by the U.S. Department of Commerce regarding the processing of personal data transferred from the European Union, the European Economic Area, the United Kingdom, and Switzerland to the United States. Dropbox, Inc. has certified to the U.S. Department of Commerce that it adheres to the Principles of these Data Privacy Frameworks with respect to such data, but this does not include the FormSwift portion of the Services. If there is any conflict between this Privacy Policy and the Data Privacy Framework Principles, the Principles shall govern. In accordance with the Principles, Dropbox, Inc. shall remain liable for onward transfers if a processor processes personal data in a manner inconsistent with the Principles. To learn more about the Data Privacy Framework, and to view our certification, visit https://www.dataprivacyframework.gov."
+          ],
+          "added": [
+            "Data Privacy Frameworks. Dropbox, Inc. complies with the EU-U.S. and Swiss-U.S. Data Privacy Frameworks, as well as the UK Extension to the EU-U.S. Data Privacy Framework, as set forth by the U.S. Department of Commerce regarding the processing of personal data transferred from the European Union, the European Economic Area, the United Kingdom, and Switzerland to the United States. Dropbox, Inc. has certified to the U.S. Department of Commerce that it adheres to the Principles of these Data Privacy Frameworks with respect to such data. If there is any conflict between this Privacy Policy and the Data Privacy Framework Principles, the Principles shall govern. In accordance with the Principles, Dropbox, Inc. shall remain liable for onward transfers if a processor processes personal data in a manner inconsistent with the Principles. To learn more about the Data Privacy Framework, and to view our certification, visit https://www.dataprivacyframework.gov."
+          ],
+          "context_before": [
+            "Data Transfers. When transferring data from the European Union, the European Economic Area, the United Kingdom, and Switzerland, Dropbox relies upon a variety of legal mechanisms, such as contracts with our customers and affiliates, Standard Contractual Clauses, the EU-U.S. Data Privacy Framework, the UK Extension to the EU-U.S. Data Privacy Framework, the Swiss-U.S. Data Privacy Framework, and the European Commission's adequacy decisions about certain countries, as applicable."
+          ],
+          "context_after": [
+            "Dropbox, Inc. is subject to oversight by the U.S. Federal Trade Commission. JAMS is the US-based independent organization responsible for reviewing and resolving complaints about our Data Privacy Framework compliance—free of charge to you. We ask that you first submit any such complaints directly to us via privacy@dropbox.com. If you aren’t satisfied with our response, please contact JAMS at https://www.jamsadr.com/dpf-dispute-resolution. In the event your concern still isn’t addressed by JAMS, you may be entitled to a binding arbitration as set forth in Annex I of the Data Privacy Framework Principles."
+          ],
+          "changed_words": 13
+        },
+        {
+          "removed": [
+            "You can submit a data access request or request that your personal data be deleted by clicking here (if you have a Dropbox account) or here (if you don't have a Dropbox account). If you would like to object to the processing of your personal data, please email us at privacy@dropbox.com. For more information on how to control and access your personal data, please see our FAQ.",
+            "Dropbox as controller or processor. If you reside in North America (the United States, Canada, and Mexico), Dropbox, Inc. acts as your service provider. For all other users, Dropbox International Unlimited Company acts as a controller of your personal data. Outside of North America, if you are a Dropbox Team customer or use the Dropbox Sign or DocSend team portions of the Services, Dropbox acts as a processor of your data."
+          ],
+          "added": [
+            "You can submit a data access request or request that your personal data be deleted by clicking here (if you have a Dropbox account) or here (if you don't have a Dropbox account). If you would like to object to the processing of your personal data, please email us at privacy@dropbox.com. If you wish to appeal a decision made by Dropbox in response to your requests or objections, please email us at privacy@dropbox.com. For more information on how to control and access your personal data, please see our FAQ.",
+            "Dropbox as controller or processor. If you reside in North America (the United States, Canada, and Mexico), Dropbox, Inc. acts as your service provider. For all other users, Dropbox International Unlimited Company acts as a controller of your personal data. Outside of North America, if you are a Dropbox Team customer or use the Dropbox Sign or DocSend team portions of the Services, Dropbox International Unlimited Company acts as a processor of your data. If you have multiple accounts associated with the same email address, Dropbox will act as a controller or processor as set forth above for each account."
+          ],
+          "context_before": [
+            "Object to the processing of your personal data. Depending on the processing activity, you can request that we stop or limit processing of your personal data."
+          ],
+          "context_after": [
+            "Changes"
+          ],
+          "changed_words": 51
+        }
+      ],
+      "ai": {
+        "headline": "Dropbox updates privacy policy, adds AI and appeal rights language",
+        "summary": "Dropbox's privacy policy now says it uses information about your files and usage to improve its services, and points to an FAQ for how AI and machine learning are used. It also adds an appeal option for decisions on your data requests, lets team administrators see account changes for linked accounts with the same email, and moves some wording from \"personal information\" to \"personal data.\" The policy says it will change effective January 1, 2027.",
+        "severity": "major",
+        "categories": [
+          "ai_training",
+          "data_collection",
+          "your_content",
+          "your_rights"
+        ],
+        "what_you_can_do": "If you wish to appeal a decision Dropbox made on your data access, deletion, or objection request, you can email privacy@dropbox.com.",
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "dropbox",
+      "doc": "terms",
+      "date": "2027-01-01",
+      "source": "daily",
+      "file": "policies/dropbox/terms.txt",
+      "changed_words": 468,
+      "hunks": [
+        {
+          "removed": [
+            "Dropbox’s Terms of Service will be changing effective January 1, 2027. Click here to review the new terms."
+          ],
+          "added": [],
+          "context_before": [],
+          "context_after": [
+            "For users with a separate DocSend or Dropbox Sign account, the DocSend Terms of Service can be found here, and the Dropbox Sign Terms of Service can be found here."
+          ],
+          "changed_words": 18
+        },
+        {
+          "removed": [
+            "Posted: January 7, 2025"
+          ],
+          "added": [
+            "Posted: September 1, 2026"
+          ],
+          "context_before": [
+            "Dropbox Terms of Service"
+          ],
+          "context_after": [
+            "You can see your previous Terms here."
+          ],
+          "changed_words": 6
+        },
+        {
+          "removed": [],
+          "added": [
+            "Your Accounts",
+            "You may need to register for an account to access the Services, and we may create an account for you so that you can interact with the Services.",
+            "You may also choose to join or access multiple Dropbox Teams and/or non-Dropbox Team plans, which we may refer to as workspaces, using the same email address. For purposes of these Terms, each Dropbox Team or non-Dropbox Team workspace you join will be considered its own account. Your use of each account will be governed by the respective legal agreement applicable to that account type as set forth above.",
+            "Actions taken on one account, including suspension, deletion, termination, or removal from a Dropbox Team, may impact your access to or use of the Services. For example, if your Admin removes you from their team and deletes your account on that team, you may be unable to access your other accounts until you change the email address for those accounts."
+          ],
+          "context_before": [
+            "Thanks for using Dropbox! Our mission is to create a more enlightened way of working, and help you and those you work with stay coordinated. We do so by providing an intuitive, unified platform and suite of apps and services that keep your content safe, accessible and in sync. These terms of service (“Terms”) cover your use and access to our services, client software and websites (\"Services\"). If you reside outside of the United States of America, Canada and Mexico (“North America”) your agreement is with Dropbox International Unlimited Company. If you reside in North America your agreement is with Dropbox, Inc. Our Privacy Policy explains how we collect and use your information while our Acceptable Use Policy outlines your responsibilities when using our Services. If you are a member of a paid multi-user team (or a trial of a paid multi-user team) where an admin has control of your account (\"Dropbox Team\"), your team will also be bound to the Dropbox Services Agreement or another agreement between Dropbox and your team, and you will continue to remain subject to these Terms. By using our Services, you’re agreeing to be bound by these Terms, our Privacy Policy, and Acceptable Use Policy."
+          ],
+          "context_after": [
+            "Your Stuff & Your Permissions"
+          ],
+          "changed_words": 159
+        },
+        {
+          "removed": [
+            "You may need to register for an account to access the Services, and we may create an account for you so that you can interact with the Services."
+          ],
+          "added": [],
+          "context_before": [
+            "When you use our Services, you provide us with things like your files, content, messages, contacts, connected services, and so on (“Your Stuff”). Your Stuff is yours. These Terms don’t give us any rights to Your Stuff except for the limited rights that enable us to offer the Services."
+          ],
+          "context_after": [
+            "Our Services include a suite of apps and websites. To help you stay productive, when you use the same account to access different parts of the suite, Your Stuff may come with you."
+          ],
+          "changed_words": 28
+        },
+        {
+          "removed": [
+            "You may use our Services only as permitted by applicable law, including export control laws and regulations. Finally, to use our Services, you must be at least 13 if you reside in the United States, and 16 if you reside anywhere else. If the law where you reside requires that you must be older in order for Dropbox to lawfully provide the Services to you without parental consent (including use of your personal data), then you must be that older age."
+          ],
+          "added": [
+            "You may use our Services only as permitted by applicable law, including export control laws and regulations. Finally, to use our Services, you must be at least 18. Dropbox may use and rely on information from third parties, including age signals from app stores, for the purpose of enforcing this restriction."
+          ],
+          "context_before": [
+            "Help us keep Your Stuff protected. Safeguard your password to the Services, and keep your account information current. Don’t share your account credentials or give others access to your account."
+          ],
+          "context_after": [
+            "Software"
+          ],
+          "changed_words": 74
+        },
+        {
+          "removed": [
+            "1800 Owens St",
+            "San Francisco, CA 94158"
+          ],
+          "added": [
+            "50 Hawthorne St.",
+            "San Francisco, CA 94105"
+          ],
+          "context_before": [
+            "Dropbox, Inc."
+          ],
+          "context_after": [
+            "copyright@dropbox.com"
+          ],
+          "changed_words": 8
+        },
+        {
+          "removed": [
+            "Cancellation. You may cancel your Paid Account at any time. Refunds are only issued if required by law. For example, users living in the European Union have the right to cancel their Paid Account subscriptions and obtain a refund within 14 days of signing up for, upgrading to, or renewing a Paid Account by clicking here."
+          ],
+          "added": [
+            "Cancellation. You may cancel your Paid Account at any time. Refunds are only issued in limited circumstances or if required by law. For example, users living in the European Union have the right to cancel their Paid Account subscriptions and obtain a refund within 14 days of signing up for, upgrading to, or renewing a Paid Account by clicking here."
+          ],
+          "context_before": [
+            "Billing. You can increase your storage space and add paid features to your account (turning your account into a “Paid Account”). We’ll automatically bill you from the date you convert to a Paid Account and on each periodic renewal until cancellation. If you’re on an annual plan, we’ll send you a notice email reminding you that your plan is about to renew within a reasonable period of time prior to the renewal date. You’re responsible for all applicable taxes, and we’ll charge tax when required to do so. Some countries have mandatory local laws regarding your cancellation rights, and this paragraph doesn’t override these laws."
+          ],
+          "context_after": [
+            "Downgrades. Your Paid Account will remain in effect until it's cancelled or terminated under these Terms. If you’re on a Dropbox Family plan, the Family manager may be able to downgrade your account at any time. If you don’t pay for your Paid Account on time, we reserve the right to suspend it or remove Paid Account features."
+          ],
+          "changed_words": 4
+        },
+        {
+          "removed": [
+            "Changes. We may change the fees in effect on renewal of your subscription, to reflect factors such as changes to our product offerings, changes to our business, or changes in economic conditions. We’ll give you no less than 30 days’ advance notice of these changes via a message to the email address associated with your account and you’ll have the opportunity to cancel your subscription before the new fee comes into effect."
+          ],
+          "added": [
+            "Changes. We may change the fees in effect on renewal of your subscription, to reflect factors such as changes to our product offerings, changes to our business, or changes in economic conditions. Unless a shorter notice period is necessitated by applicable law, we’ll give you no less than 30 days’ advance notice of these changes via a message to the email address associated with your account and you’ll have the opportunity to cancel your subscription before the new fee comes into effect."
+          ],
+          "context_before": [
+            "Downgrades. Your Paid Account will remain in effect until it's cancelled or terminated under these Terms. If you’re on a Dropbox Family plan, the Family manager may be able to downgrade your account at any time. If you don’t pay for your Paid Account on time, we reserve the right to suspend it or remove Paid Account features."
+          ],
+          "context_after": [
+            "Dropbox Teams"
+          ],
+          "changed_words": 12
+        },
+        {
+          "removed": [
+            "Email address. If you sign up for a Dropbox account with an email address provisioned by your organization, your organization may be able to block your use of Dropbox until you transition to an account on a Dropbox Team or you associate your Dropbox account with a personal email address."
+          ],
+          "added": [
+            "Email address. If you sign up for a Dropbox account with an email address provisioned by your organization, your organization may be able to block your use of Dropbox until you transition to an account on a Dropbox Team or you associate your Dropbox account with a personal email address. In addition, even if your organization does not block your use of Dropbox, we may block your use of Dropbox and require you to transition to an account on a Dropbox Team or associate your Dropbox account with a personal email address to continue using Dropbox. If you have multiple accounts associated with the same email address, and the email address was provisioned by your organization, you may be required to transition all of the accounts to a Dropbox Team or change the email address associated with those accounts."
+          ],
+          "context_before": [
+            "Dropbox Teams"
+          ],
+          "context_after": [
+            "Using Dropbox Teams. If you join a Dropbox Team, you must use it in compliance with your organization’s terms and policies. Please note that Dropbox Team accounts are subject to your organization's control. Your administrators may be able to access, disclose, restrict, or remove information in or from your Dropbox Team account. They may also be able to restrict or terminate your access to a Dropbox Team account. If you convert an existing Dropbox account into part of a Dropbox Team, your administrators may prevent you from later disassociating your account from the Dropbox Team."
+          ],
+          "changed_words": 89
+        },
+        {
+          "removed": [
+            "you don’t have a Paid Account and haven't accessed our Services for 12 consecutive months."
+          ],
+          "added": [
+            "you don’t have a Paid Account and haven't accessed our Services for 6 consecutive months."
+          ],
+          "context_before": [
+            "your use of the Services would cause a real risk of harm or loss to us or other users, or"
+          ],
+          "context_after": [
+            "We’ll provide you with reasonable advance notice via the email address associated with your account to remedy the activity that prompted us to contact you and give you the opportunity to export Your Stuff from our Services. If after such notice you fail to take the steps we ask of you, we’ll terminate or suspend your access to the Services."
+          ],
+          "changed_words": 2
+        },
+        {
+          "removed": [],
+          "added": [
+            "If you have multiple accounts associated with the same email address, and we suspend or terminate your access to the Services, that action may apply to all associated accounts."
+          ],
+          "context_before": [
+            "we're prohibited from doing so by law."
+          ],
+          "context_after": [
+            "Once we suspend or terminate your access to the Services, you will not be able to access or export Your Stuff. Dropbox does not provide refunds if we suspend or terminate your access to the Services, unless required by law."
+          ],
+          "changed_words": 29
+        },
+        {
+          "removed": [
+            "Let’s Try to Sort Things Out First. We want to address your concerns without needing a formal legal case. Before filing a claim against Dropbox, you agree to try to resolve the dispute informally by sending us a written Notice of Dispute at dispute-notice@dropbox.com that includes your name, a detailed description of the dispute, and the relief you seek. We’ll try to resolve the dispute informally by contacting you via email. If a dispute is not resolved within 60 days after submission, you or Dropbox may bring a formal proceeding. If you reside in the EU, the European Commission provides for an online dispute resolution platform, which you can access here: https://ec.europa.eu/consumers/odr."
+          ],
+          "added": [
+            "Let’s Try to Sort Things Out First. We want to address your concerns without needing a formal legal case. Before filing a claim against Dropbox, you agree to try to resolve the dispute informally by sending us a written Notice of Dispute at dispute-notice@dropbox.com that includes your name, a detailed description of the dispute, and the relief you seek. We’ll try to resolve the dispute informally by contacting you via email. If a dispute is not resolved within 60 days after submission, you or Dropbox may bring a formal proceeding."
+          ],
+          "context_before": [
+            "Resolving Disputes"
+          ],
+          "context_after": [
+            "Judicial Forum for Disputes. You and Dropbox agree that any judicial proceeding to resolve claims relating to these Terms or the Services will be brought in the federal or state courts of San Francisco County, California, subject to the mandatory arbitration provisions below. Both you and Dropbox consent to venue and personal jurisdiction in such courts. If you reside in a country (for example, a member state of the European Union) with laws that give consumers the right to bring disputes in their local courts, this paragraph doesn’t affect those requirements. The venue and exclusive jurisdiction provision above does not apply to North Carolina consumers with respect to claims relating to or arising out of use of the Templates."
+          ],
+          "changed_words": 22
+        },
+        {
+          "removed": [
+            "If you don’t agree to the updates we make, please cancel your account and stop using the Services before the updated Terms become effective. Where applicable, we’ll offer you a prorated refund based on the amounts you have prepaid for Services and your account cancellation date. By continuing to use or access the Services after the updates come into effect, you agree to be bound by the revised Terms."
+          ],
+          "added": [
+            "If you don’t agree to the updates we make, please cancel and delete your account before the updated Terms become effective. Where applicable, we’ll offer you a prorated refund based on the amounts you have prepaid for Services and your account cancellation date. By maintaining an account after the updates come into effect, you agree to be bound by the revised Terms."
+          ],
+          "context_before": [
+            "If an update affects your use of the Services or your legal rights as a user of our Services, we’ll notify you prior to the update's effective date by sending an email to the email address associated with your account or via an in-product notification. These updated terms will be effective no less than 30 days from when we notify you."
+          ],
+          "context_after": [],
+          "changed_words": 17
+        }
+      ],
+      "ai": {
+        "headline": "Dropbox raises minimum age to 18 and tightens account and refund rules",
+        "summary": "Dropbox now requires users to be at least 18 (previously 13 in the US and 16 elsewhere), and may use age signals from app stores to enforce this. The terms also add that multiple accounts under one email can be affected together by suspension or termination, refunds are limited to special circumstances or legal requirements, and inactive free accounts may be closed after 6 months instead of 12.",
+        "severity": "major",
+        "categories": [
+          "account",
+          "children",
+          "legal",
+          "your_rights"
+        ],
+        "what_you_can_do": "If you want to stop using the Services before the updated Terms take effect, the Terms say you can cancel and delete your account; prorated refunds may apply to prepaid amounts.",
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "meta",
+      "doc": "privacy",
+      "date": "2027-01-01",
+      "source": "daily",
+      "file": "policies/meta/privacy.txt",
+      "changed_words": 51,
+      "hunks": [
+        {
+          "removed": [
+            "Read the United States Regional Privacy Notice for more details about how we handle Personal Information and how to exercise your rights."
+          ],
+          "added": [],
+          "context_before": [
+            "What is the Privacy Policy and what does it cover?"
+          ],
+          "context_after": [
+            "Highlights"
+          ],
+          "changed_words": 22
+        },
+        {
+          "removed": [
+            "Privacy notice for United States residents",
+            "You can learn more about the consumer privacy rights that may be available to you by reviewing the United States Regional Privacy Notice."
+          ],
+          "added": [],
+          "context_before": [
+            "We'll notify you before we make material changes to this Policy. You’ll have the opportunity to review the revised Policy before you choose to continue using our Products."
+          ],
+          "context_after": [
+            "How to contact Meta with questions"
+          ],
+          "changed_words": 29
+        }
+      ],
+      "ai": {
+        "headline": "Meta removes its separate privacy notice for United States residents",
+        "summary": "Meta removed the links to its United States Regional Privacy Notice, which explained consumer privacy rights for US users. The underlying rights and data practices are not described as changed in this text, but the dedicated US rights explanation is no longer linked from this policy.",
+        "severity": "moderate",
+        "categories": [
+          "your_rights",
+          "legal"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "meta",
+      "doc": "terms",
+      "date": "2027-01-01",
+      "source": "daily",
+      "file": "policies/meta/terms.txt",
+      "changed_words": 227,
+      "hunks": [
+        {
+          "removed": [
+            "We work constantly to improve our services and develop new features to make our Products better for you and our community. As a result, we may need to update these Terms from time to time to accurately reflect our services and practices, to promote a safe and secure experience on our Products and services, and/or to comply with applicable law. Unless otherwise required by law, we will notify you before we make changes to these Terms and give you an opportunity to review them before they go into effect. Once any updated Terms are in effect, you will be bound by them if you continue to access or use our Products.",
+            "We hope that you will continue using our Products, but if you do not agree to our updated Terms or wish to terminate your agreement to this contract, you can delete your account at any time and you must also stop accessing, or using Facebook and the other Meta Products."
+          ],
+          "added": [
+            "We work constantly to improve our services and develop new features to make our Products better for you and our community. As a result, we may need to update these Terms from time to time to accurately reflect our services and practices, to promote a safe and secure experience on our Products and services, and/or to comply with applicable law. We will only make any changes if the provisions are no longer appropriate or if they are incomplete, and only if the changes are reasonable and take due account of your interests or if the changes are required for safety and security purposes or to comply with applicable law.",
+            "We will notify you (for example, by email or through our Products) at least 30 days before we make changes to these Terms and give you an opportunity to review them before they go into effect, unless changes are required by law. Once any updated Terms are in effect, you will be bound by them if you continue to access or use our Products.",
+            "We hope that you will continue using our Products, but if you do not agree to our updated Terms, or wish to terminate your agreement to this contract, you can delete your account at any time and you must also stop accessing, or using Facebook and the other Meta Products."
+          ],
+          "context_before": [
+            "4.1 Updating our Terms"
+          ],
+          "context_after": [
+            "4.2 Account suspension or termination"
+          ],
+          "changed_words": 76
+        },
+        {
+          "removed": [
+            "We work hard to provide the best Products we can and to specify clear guidelines for everyone who uses them. Our Products, however, are provided \"as is,\" and we make no guarantees that they always will be safe, secure, or error-free, or that they will function without disruptions, delays, or imperfections. To the extent permitted by law, we also DISCLAIM ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. We do not control or direct what people and others do or say, and we are not responsible for their actions or conduct (whether online or offline) or any content they share (including offensive, inappropriate, obscene, unlawful, and other objectionable content).",
+            "We cannot predict when issues might arise with our Products. Accordingly, our liability shall be limited to the fullest extent permitted by applicable law, and under no circumstance will we be liable to you for any lost profits, revenues, information, or data, or consequential, special, indirect, exemplary, punitive, or incidental damages arising out of or related to these Terms or the Meta Products (however caused and on any theory of liability, including negligence), even if we have been advised of the possibility of such damages. Our aggregate liability arising out of or relating to these Terms or the Meta Products will not exceed the greater of $100 or the amount you have paid us in the past twelve months."
+          ],
+          "added": [
+            "We work hard to provide the best Products we can and to specify clear guidelines for everyone who uses them. Our Products, however, are provided \"as is,\" and to the extent permissible by law, we make no guarantees that they always will be safe, secure, or error-free, or that they will function without disruptions, delays, or imperfections. To the extent permitted by law, we also DISCLAIM ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. We do not control or direct what people and others do or say, and we are not responsible for their actions or conduct (whether online or offline) or any content they share (including offensive, inappropriate, obscene, unlawful, and other objectionable content).",
+            "We cannot predict when issues might arise with our Products. Accordingly, our liability shall be limited to the fullest extent permitted by applicable law. To the fullest extent permitted by applicable law under no circumstance will we be liable to you for any lost profits, revenues, information, or data, or consequential, special, indirect, exemplary, punitive, or incidental damages arising out of or related to these Terms or the Meta Products (however caused and on any theory of liability, including negligence), even if we have been advised of the possibility of such damages."
+          ],
+          "context_before": [
+            "4.3 Limits on liability"
+          ],
+          "context_after": [
+            "4.4 Disputes"
+          ],
+          "changed_words": 51
+        },
+        {
+          "removed": [
+            "You and Meta each agree that any claim, cause of action, or dispute between us that arises out of or relates to these Terms or your access or use of the Meta Products shall be resolved exclusively in the U.S. District Court for the Northern District of California or a state court located in San Mateo County. You also agree to submit to the personal jurisdiction of either of these courts for the purpose of litigating any such claim, and that the laws of the State of California will govern these Terms and any claim, cause of action, or dispute without regard to conflict of law provisions. Without prejudice to the foregoing, you agree that, in its sole discretion, Meta may bring any claim, cause of action, or dispute we have against you in any competent court in the country in which you reside that has jurisdiction over the claim."
+          ],
+          "added": [
+            "If you are a consumer, or where required by applicable law, the laws of the country in which you reside will apply to any claim, cause of action, or dispute you have against us that arises out of or relates to these Terms or the Meta Products, and you may resolve your claim in any competent court in that country that has jurisdiction over the claim. In all other cases, and for any claim, cause of action, or dispute that Meta files against you, you and Meta agree that any such claim, cause of action or dispute must be resolved exclusively in the U.S. District Court for the Northern District of California or a state court located in San Mateo County. You also agree that you submit to the personal jurisdiction of either of these courts for the purpose of litigating any such claim, and that the laws of the State of California will govern these Terms and any claim, cause of action, or dispute without regard to conflict of law provisions. Without prejudice to the foregoing, you agree that, in its sole discretion, Meta may bring any claim, cause of action, or dispute we have against you in any competent court in the country in which you reside that has jurisdiction over the claim."
+          ],
+          "context_before": [
+            "We try to provide clear rules so that we can limit or hopefully avoid disputes between you and us. If a dispute does arise, however, it's useful to know up front where it can be resolved and what laws will apply."
+          ],
+          "context_after": [
+            "4.5 Miscellaneous"
+          ],
+          "changed_words": 95
+        },
+        {
+          "removed": [
+            "No Third-party Beneficiaries: These Terms do not confer any third-party beneficiary rights. All of our rights and obligations under these Terms are freely assignable by us in connection with a merger, acquisition, or sale of assets, or by operation of law or otherwise.",
+            "User Name Change: We may need to change the username for your account in certain circumstances (for example, if someone else claims the username and it appears unrelated to the name you use in everyday life)."
+          ],
+          "added": [
+            "No Third-party Beneficiaries Terms: These Terms do not confer any third-party beneficiary rights. All of our rights and obligations under these Terms are freely assignable by us in connection with a merger, acquisition, or sale of assets, or by operation of law or otherwise.",
+            "User Name Change: We may change the username for your account in certain circumstances (for example, if someone else claims the username and it appears unrelated to the name you use in everyday life)."
+          ],
+          "context_before": [
+            "Legacy Contact: You may designate a person (called a legacy contact) to manage your account if it is memorialized. If you enable it in your settings, only your legacy contact or a person who you have identified in a valid will or similar legal document expressing clear consent to disclose your content to that person upon death or incapacity will be able to seek limited disclosure of information from your account after it is memorialized."
+          ],
+          "context_after": [
+            "Feedback: We always appreciate your feedback and other suggestions about our products and services. But we may use feedback and other suggestions without any restriction or obligation to compensate you, and we are under no obligation to keep them confidential."
+          ],
+          "changed_words": 5
+        }
+      ],
+      "ai": {
+        "headline": "Meta will give 30 days' notice before changing its Terms",
+        "summary": "Meta now promises to notify users at least 30 days before Terms changes take effect (by email or in its Products), and to make changes only when provisions are no longer appropriate or incomplete and the changes are reasonable, or needed for safety or legal reasons. The old wording had no specific notice period, and it said users could delete their account if they did not agree to updated Terms; the new wording drops that sentence.",
+        "severity": "moderate",
+        "categories": [
+          "your_rights"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "perplexity",
+      "doc": "privacy",
+      "date": "2027-01-01",
+      "source": "daily",
+      "file": "policies/perplexity/privacy.txt",
+      "changed_words": 91,
+      "hunks": [
+        {
+          "removed": [
+            "Our websites and online services are not meant for children under 13 years old, and we do not knowingly collect personal data from children under age 16 without parental consent. Children under 13 should not give us their personal data."
+          ],
+          "added": [
+            "Our websites and online services are intended only for individuals who are at least 18 years old and legally adults under the laws where they live. If the age of adulthood where you live is higher than 18, you must meet that higher age requirement.",
+            "We do not knowingly collect personal data from children under 18 except as needed to determine eligibility, block access, or comply with law. If you do not meet our age requirements, you should not give us your personal data."
+          ],
+          "context_before": [
+            "Children"
+          ],
+          "context_after": [
+            "Data Subject Rights Contact Information"
+          ],
+          "changed_words": 76
+        },
+        {
+          "removed": [],
+          "added": [
+            "Option 3: Email Perplexity’s Privacy Team",
+            "You may also contact our privacy team at privacy@perplexity.ai."
+          ],
+          "context_before": [
+            "You may also submit a privacy request to our team using our Data Request Form: https://perplexity.typeform.com/datarequest"
+          ],
+          "context_after": [
+            "Other Inquiries"
+          ],
+          "changed_words": 15
+        }
+      ],
+      "ai": {
+        "headline": "Perplexity raises minimum age to 18 and changes how it handles children's data",
+        "summary": "Perplexity's services are now intended only for adults aged 18 or older (or higher where local law sets a higher adult age), replacing the old rule for users under 13 and the parental-consent rule for under-16s. The company still may collect data from under-18s when needed to check eligibility, block access, or comply with law.",
+        "severity": "moderate",
+        "categories": [
+          "children",
+          "account"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "venmo",
+      "doc": "terms",
+      "date": "2027-01-01",
+      "source": "daily",
+      "file": "policies/venmo/terms.txt",
+      "changed_words": 31,
+      "hunks": [
+        {
+          "removed": [
+            "Privacy Statement",
+            "User Agreement",
+            "Venmo Long Form Disclosure",
+            "Licenses",
+            "Consent",
+            "Cookies",
+            "Helpful Information",
+            "Approved Business Account Addendum",
+            "Mastercard Cardholder Agreement",
+            "Venmo Mastercard Privacy Policy",
+            "Cryptocurrency Terms & Conditions",
+            "Open Source Attribution"
+          ],
+          "added": [],
+          "context_before": [
+            "Venmo Legal Agreements"
+          ],
+          "context_after": [
+            "User Agreement"
+          ],
+          "changed_words": 31
+        }
+      ],
+      "ai": {
+        "headline": "Venmo reorganizes its legal links list, with no new rules",
+        "summary": "Venmo removed a long list of links from its Legal Agreements section, such as the Privacy Statement, Cryptocurrency Terms, and Cardholder Agreement, with nothing added in their place. This looks like a menu or page layout change rather than new rules, so it does not appear to change what happens to your data or money.",
+        "severity": "minor",
+        "categories": [
+          "legal"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    },
+    {
+      "company": "walmart",
+      "doc": "privacy",
+      "date": "2027-01-01",
+      "source": "daily",
+      "file": "policies/walmart/privacy.txt",
+      "changed_words": 123,
+      "hunks": [
+        {
+          "removed": [
+            "Added information related to voice interactions in the “How Do We Collect Personal Information?” section."
+          ],
+          "added": [],
+          "context_before": [
+            "Notice of Changes"
+          ],
+          "context_after": [
+            "What Does This Privacy Notice Cover?"
+          ],
+          "changed_words": 15
+        },
+        {
+          "removed": [
+            "If you use the Walmart shopping voice assistant within the Walmart app, and consent to microphone and speech recognition, Walmart will have access to your microphone when the Walmart app is open and will continually listen for the key words “Hey, Walmart” to wake up your assistant. Walmart does not retain any information prior to recognizing the “Hey, Walmart” utterance, and only uses information collected after hearing that utterance for limited purposes such as providing the service, maintaining the quality or safety of the service, or fulfilling other internal business purposes, or our legal or compliance obligations."
+          ],
+          "added": [],
+          "context_before": [
+            "Makeup virtual try-on. Your device’s camera uses facial scanning technology to measure your unique features so we can virtually place makeup over the image of your face. Images created through makeup virtual try-on are not stored. This experience may require your measurements and images to be shared with our third-party service provider Perfect Corp."
+          ],
+          "context_after": [
+            "When you make a purchase or use our in-store services, such as services provided by our Auto Care Center or Bakery, we may also ask you for your phone number and collect other information related to your transaction. If you choose to provide us with your phone number, we may associate and store it with your Walmart account or other personal information we may already have about you, along with the information related to your transaction. In addition to using this information as described in the How Do We Use Personal Information? section above, we may also use it to provide you with a more personalized Walmart experience, including to improve and deliver tailored online ads, product recommendations, and promotions."
+          ],
+          "changed_words": 97
+        },
+        {
+          "removed": [
+            "California, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Texas, Tennessee, Utah, and Virginia have enacted comprehensive data privacy legislation. Depending on the state in which you reside, you may exercise certain privacy rights by going to the footer of our website or settings section of our app and selecting the “Your Privacy Choices” link."
+          ],
+          "added": [
+            "California, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Texas, Tennessee, Utah, and Virginia have enacted comprehensive data privacy legislation. Depending on the state in which you reside, you may exercise certain privacy rights by going to the footer of our website or settings section of our app and selecting the “Your Privacy Choices” link."
+          ],
+          "context_before": [
+            "US State Privacy Rights"
+          ],
+          "context_after": [
+            "Learn more about your state privacy rights by reviewing our FAQs."
+          ],
+          "changed_words": 2
+        },
+        {
+          "removed": [
+            "Customers from states that require a second form of submission, currently California, Texas, and Nebraska, may also exercise the privacy rights provided to them by their state by calling 1-800-Walmart (1-800-925-6278) and saying “Privacy”."
+          ],
+          "added": [
+            "Customers from states that require a second form of submission, currently California, Louisiana, Nebraska, Oklahoma, and Texas, may also exercise the privacy rights provided to them by their state by calling 1-800-Walmart (1-800-925-6278) and saying “Privacy”."
+          ],
+          "context_before": [
+            "Learn more about your state privacy rights by reviewing our FAQs."
+          ],
+          "context_after": [
+            "Based on your residency, you may be able to request to:"
+          ],
+          "changed_words": 6
+        },
+        {
+          "removed": [
+            "Access your personal information. You may have the right to obtain your personal information in a portable format that allows you to transmit the personal data to another entity. If you are a resident of Connecticut, Oregon, or Minnesota, you may receive additional information regarding certain disclosures we make to third parties, which we will provide in our response to your access request."
+          ],
+          "added": [
+            "Access your personal information. You may have the right to obtain your personal information in a portable format that allows you to transmit the personal data to another entity. If you are a resident of Connecticut, Delaware, Oregon, or Minnesota, you may receive additional information regarding certain disclosures we make to third parties, which we will provide in our response to your access request."
+          ],
+          "context_before": [
+            "Based on your residency, you may be able to request to:"
+          ],
+          "context_after": [
+            "Correct your personal information."
+          ],
+          "changed_words": 1
+        },
+        {
+          "removed": [
+            "© 2026 Walmart Inc. All Rights Reserved."
+          ],
+          "added": [
+            "© 2027 Walmart Inc. All Rights Reserved."
+          ],
+          "context_before": [
+            "Stock pricing delayed by 20 minutes."
+          ],
+          "context_after": [
+            "×"
+          ],
+          "changed_words": 2
+        }
+      ],
+      "ai": {
+        "headline": "Walmart drops \"Hey, Walmart\" voice assistant listening language from privacy notice",
+        "summary": "Walmart removed its description of the Walmart app's shopping voice assistant, which said the app would listen through the microphone for the \"Hey, Walmart\" wake phrase after you consent, and what data it keeps. The notice now only mentions voice interactions in a general way, so the details about how voice data is handled are no longer stated.",
+        "severity": "moderate",
+        "categories": [
+          "data_collection",
+          "your_content"
+        ],
+        "what_you_can_do": null,
+        "model": "claude-haiku-5-5"
+      }
+    }
+  ]
+}
